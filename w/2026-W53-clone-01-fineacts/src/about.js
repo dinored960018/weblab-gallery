@@ -1,0 +1,12 @@
+(()=>{const {$,$$,g,ST,SP,on,hov}=window.KS;
+if(on)g.matchMedia().add('(min-width:801px)',()=>{const k=$('.rep__k'),u=$('.rep ul'),d=()=>Math.max(0,u.scrollWidth-u.clientWidth);if(!d())return;
+g.timeline({scrollTrigger:{trigger:k,start:'center center',end:()=>'+='+1.35*d(),scrub:1,pin:k,anticipatePin:1,invalidateOnRefresh:true}}).to(u,{x:()=>-d(),ease:'none',duration:1}).to({},{duration:.35})});
+const tb=$$('.team__t button'),pn=$$('.team [role=tabpanel]');
+const set=i=>{tb.forEach((b,k)=>{b.setAttribute('aria-selected',k===i);b.tabIndex=k===i?0:-1});pn.forEach((p,k)=>p.hidden=k!==i);window.KS.photos(pn[i]);
+if(on)g.fromTo($$('.mem>p',pn[i]),{y:30,autoAlpha:0},{y:0,autoAlpha:1,duration:.667,stagger:.033,ease:'soft'});window.KS.refresh()};
+tb.forEach((b,i)=>{b.onclick=()=>set(i);b.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const k=(i+d+tb.length)%tb.length;tb[k].focus();set(k)}}});
+$$('.mem').forEach(m=>{const b=$('.mem__m',m),o=$('.mem__o',m);let s;const inn=()=>{if(on){s=s||new SP($('span',o),{type:'lines',aria:'none'});g.fromTo([...s.lines,$('b',o)],{y:20,opacity:0},{y:0,opacity:1,duration:.4,ease:'soft',stagger:.023,delay:.2,overwrite:true})}};
+m.addEventListener('pointerenter',e=>e.pointerType==='mouse'&&inn());b.onclick=()=>{const w=m.classList.contains('open');$$('.mem.open').forEach(x=>{x.classList.remove('open');$('.mem__m',x).setAttribute('aria-expanded','false')});if(!w){m.classList.add('open');b.setAttribute('aria-expanded','true');inn()}}});
+document.addEventListener('click',e=>{if(!e.target.closest('.mem'))$$('.mem.open').forEach(x=>{x.classList.remove('open');$('.mem__m',x).setAttribute('aria-expanded','false')})});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')$$('.mem.open').forEach(x=>{x.classList.remove('open');$('.mem__m',x).setAttribute('aria-expanded','false')})});
+})();

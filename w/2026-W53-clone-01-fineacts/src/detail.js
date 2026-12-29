@@ -1,0 +1,11 @@
+(()=>{const {$,$$,g,on,D}=window.KS;
+$$('.pd__k').forEach(t=>{const mn=()=>-(t.scrollWidth-t.parentElement.offsetWidth);if(on&&window.Draggable){const d=window.Draggable.create(t,{type:'x',inertia:!!window.InertiaPlugin,edgeResistance:.65,bounds:{minX:mn(),maxX:0},cursor:'grab',activeCursor:'grabbing'})[0];addEventListener('resize',()=>d.applyBounds({minX:mn(),maxX:0}));
+t.tabIndex=0;t.addEventListener('keydown',e=>{const k={ArrowLeft:1,ArrowRight:-1}[e.key];if(k){e.preventDefault();g.to(t,{x:Math.max(mn(),Math.min(0,(+g.getProperty(t,'x'))+k*t.children[0].offsetWidth)),duration:.5,ease:'soft',onUpdate:()=>d.update()})}})}});
+D.addEventListener('click',e=>{const b=e.target.closest('[data-dl]');if(!b)return;const a=D.createElement('a');a.href=b.dataset.dl;a.download=b.dataset.dl.split('/').pop();a.click()});
+const v=$('.vb video');if(v){const b=$('.vb button'),u=()=>{b.textContent=v.paused?'Play film':'Pause film'};b.onclick=()=>v.paused?v.play():v.pause();v.onplay=v.onpause=u;if(on)new IntersectionObserver(e=>{e[0].isIntersecting?v.play().catch(()=>{}):v.pause()},{threshold:.4}).observe(v)}
+const A=$$('.lg button');if(A.length){const lb=D.createElement('dialog');lb.className='lb';lb.setAttribute('aria-label','Image viewer');lb.innerHTML='<p></p><img alt=""><button class="x">Close</button><button class="pr">Previous</button><button class="nx">Next</button>';D.body.append(lb);const im=$('img',lb);let G=[],i=0;
+const set=k=>{i=(k+G.length)%G.length;im.classList.remove('big');im.src=G[i].dataset.src;im.alt=$('img',G[i]).alt;$('p',lb).textContent=(i+1)+' / '+G.length;if(on)g.fromTo(im,{opacity:0},{opacity:1,duration:.3})};
+A.forEach(a=>a.addEventListener('click',e=>{e.preventDefault();G=$$('button',a.closest('.lg'));set(G.indexOf(a));lb.showModal();D.body.style.overflow='hidden'}));
+lb.addEventListener('close',()=>{D.body.style.overflow='';G[i]&&G[i].focus()});lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+im.onclick=()=>im.classList.toggle('big');$('.x',lb).onclick=()=>lb.close();$('.pr',lb).onclick=()=>set(i-1);$('.nx',lb).onclick=()=>set(i+1);lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')set(i-1);if(e.key==='ArrowRight')set(i+1)})}
+})();

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>배달 구역 | 정오도시락</title>
+<meta name="description" content="서울 25개 구 · 성남 · 하남 · 구리 배달비와 시각.">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body data-rel="../" data-page="delivery">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="hdr-wrap"><!-- [조각: 블루보틀 공지 + 머리 80] -->
+  <div class="util"><p><b>1월 1일 (금) 휴무</b> <span>1월 2일 (토) 배달은 12월 31일 (목) 15:00에 마감합니다</span></p><p class="util-tel">단체 주문 <a href="tel:0200001200">02-0000-1200</a> <span>월~토 07:00~18:00</span></p></div>
+  <div class="hdr">
+    <a class="logo" href="../index.html"><svg viewBox="0 0 32 32" width="36" height="36" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#191613"/><circle cx="16" cy="16" r="10.5" fill="#FFC928"/><path d="M16 16V8.6" stroke="#191613" stroke-width="3" stroke-linecap="round"/><circle cx="16" cy="16" r="2.4" fill="#191613"/></svg>정오도시락</a>
+    <nav id="nav" aria-label="주요 메뉴"><ul><li><a href="../menu/index.html">메뉴</a></li><li><a href="../meeting/index.html">회의 · 세미나</a></li><li><a href="../event/index.html">행사 · 케이터링</a></li><li><a href="../site/index.html">현장 · 정기배송</a></li><li><a href="../delivery/index.html" aria-current="page">배달 구역</a></li><li><a href="../guide/index.html">주문 안내</a></li><li><a href="../kitchen/index.html">정오 이야기</a></li></ul></nav>
+    <button type="button" class="btn btn-o hdr-help" data-dock aria-expanded="false" aria-controls="dock">주문 도우미</button><a class="btn hdr-order" href="../order/index.html">견적 내기 <span class="count" data-count hidden></span></a>
+    <button type="button" class="burger" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span><span></span></button>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap page-h"><p class="page-k">배달 구역</p><h1>서울이면 어디든 갑니다.</h1><p>서울 25개 구와 성남 · 하남 · 구리. 성동구 조리장에서 출발합니다.</p></div>
+<section class="wrap zone"><form id="zone-form" onsubmit="return false"><h2>배달비 계산</h2><label for="z-gu">배달지</label><select id="z-gu"><option value="">구 · 시 선택</option><optgroup label="가까운 구역"><option>성동구</option><option>광진구</option><option>중구</option><option>동대문구</option></optgroup><optgroup label="서울 가운데"><option>강남구</option><option>서초구</option><option>송파구</option><option>용산구</option><option>종로구</option><option>마포구</option><option>성북구</option><option>서대문구</option><option>강동구</option><option>중랑구</option><option>영등포구</option></optgroup><optgroup label="서울 바깥쪽"><option>강서구</option><option>양천구</option><option>구로구</option><option>금천구</option><option>관악구</option><option>동작구</option><option>은평구</option><option>노원구</option><option>도봉구</option><option>강북구</option></optgroup><optgroup label="경기 가까운 시"><option>성남시</option><option>하남시</option><option>구리시</option></optgroup></select><label for="z-sum">음식값 <output id="z-sum-v">20만 원</output></label><input id="z-sum" type="range" min="10" max="100" step="5" value="20"></form><div id="z-out" aria-live="polite"></div></section>
+<section class="wrap sec" id="zones"><h2>구역별 배달비와 시각</h2><div class="tw" tabindex="0" role="group" aria-label="구역별 배달비와 시각"><table class="tbl tbl-wide"><caption class="sr">구역별 배달비와 시각</caption><thead><tr><th scope="col">구역</th><th scope="col">지역</th><th scope="col">배달비</th><th scope="col">무료 배달</th><th scope="col">배달 시각</th><th scope="col">차로 걸리는 시간</th></tr></thead><tbody><tr id="zone-a" data-z="a"><th scope="row">가까운 구역</th><td>성동구 · 광진구 · 중구 · 동대문구</td><td>10,000원</td><td>15만 원 이상</td><td>07:00~19:00</td><td>약 25분</td></tr><tr id="zone-b" data-z="b"><th scope="row">서울 가운데</th><td>강남구 · 서초구 · 송파구 · 용산구 · 종로구 · 마포구 · 성북구 · 서대문구 · 강동구 · 중랑구 · 영등포구</td><td>20,000원</td><td>30만 원 이상</td><td>07:30~19:00</td><td>약 45분</td></tr><tr id="zone-c" data-z="c"><th scope="row">서울 바깥쪽</th><td>강서구 · 양천구 · 구로구 · 금천구 · 관악구 · 동작구 · 은평구 · 노원구 · 도봉구 · 강북구</td><td>30,000원</td><td>60만 원 이상</td><td>08:00~18:30</td><td>약 65분</td></tr><tr id="zone-d" data-z="d"><th scope="row">경기 가까운 시</th><td>성남시 · 하남시 · 구리시</td><td>45,000원</td><td>없음</td><td>08:30~18:00</td><td>약 80분</td></tr></tbody></table></div></section>
+<section class="wrap sec" id="time"><h2>도착 시각 기준</h2><dl class="kv kv-w"><div><dt>도착 범위</dt><dd>지정 시각 30분 전부터 지정 시각까지</dd></div><div><dt>20분 넘게 늦음</dt><dd>배달비를 받지 않음</dd></div><div><dt>40분 넘게 늦음</dt><dd>배달비 없음 + 음식값의 20% 환불</dd></div><div><dt>09:00 전 도착</dt><dd>이른 배달 20,000원</dd></div><div><dt>토요일</dt><dd>토요일 배달 30,000원</dd></div><div><dt>받는 사람이 없을 때</dt><dd>15분 기다린 뒤 지정한 자리에 두고 사진 전송</dd></div></dl></section>
+</main>
+<section class="closing"><div class="wrap"><div><h2>내일 점심,<br>오늘 세 시까지만<br>알려 주세요.</h2><div class="row-btns"><a class="btn btn-l" href="../order/index.html">견적 내기</a><a class="btn btn-l btn-o" href="../order/index.html#handoff">상담 요청서 쓰기</a></div><p class="c-tel"><a href="tel:0200001200">02-0000-1200</a><span>월~토 07:00~18:00</span></p></div><div class="c-ph" aria-hidden="true"><img src="../assets/img/cut-jangeo.webp" width="900" height="900" alt="" class="is-cut" loading="lazy" decoding="async"><img src="../assets/img/cut-dakdari.webp" width="900" height="900" alt="" class="is-cut" loading="lazy" decoding="async"><img src="../assets/img/cut-bibim.webp" width="900" height="900" alt="" class="is-cut" loading="lazy" decoding="async"></div></div></section>
+<footer class="ftr"><!-- [조각: 엘로리아 4열 + 사업자 정보] -->
+  <div class="wrap ftr-cols">
+    <div><h2>주문</h2><ul><li><a href="../menu/index.html">메뉴 12가지</a></li><li><a href="../order/index.html">견적 내기</a></li><li><a href="../order/index.html#paste">부서별 명단 넣기</a></li><li><a href="../order/index.html#handoff">상담 요청서</a></li></ul></div>
+    <div><h2>용도</h2><ul><li><a href="../meeting/index.html">회의 · 세미나 도시락</a></li><li><a href="../event/index.html">행사 케이터링</a></li><li><a href="../site/index.html">현장 · 정기배송</a></li></ul></div>
+    <div><h2>안내</h2><ul><li><a href="../guide/index.html#deadline">주문 마감</a></li><li><a href="../guide/index.html#refund">취소와 환불</a></li><li><a href="../delivery/index.html">배달 구역</a></li><li><a href="../allergy/index.html">알레르기 · 원산지</a></li></ul></div>
+    <div><h2>연락</h2><ul><li>02-0000-1200</li><li>order@jeongo.example</li><li>월~토 07:00~18:00</li><li>휴무: 일요일 · 공휴일</li></ul></div>
+  </div>
+  <div class="wrap ftr-biz"><div><p>상호: 정오도시락 · 대표: 한여울 (가상 인물) · 사업자 등록번호: 000-00-01200 (가상 번호)</p><p>주소: 서울 성동구 정오로 12, 1층 (가상 주소)</p></div><p>가상 업체입니다. 주문 · 결제 · 전송 기능은 없습니다.</p></div>
+</footer>
+<a class="call" href="tel:0200001200" aria-label="전화 주문 02-0000-1200"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 3h4l1.6 4.6-2.3 1.7a13 13 0 0 0 5.4 5.4l1.7-2.3L21 14v4a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></a>
+<button type="button" class="dock-open-btn" data-dock aria-expanded="false" aria-controls="dock" aria-label="주문 도우미"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>주문 도우미</span></button>
+<div id="dock-scrim" aria-hidden="true"></div>
+<aside id="dock" aria-label="주문 도우미"><!-- [조각: twks 오른쪽 연락 패널] -->
+  <div class="dock-h"><div><h2>주문 도우미</h2><p>이 사이트의 표로만 답하는 규칙 기반 안내</p></div><button type="button" class="dock-x" id="dock-close" aria-label="도우미 닫기">×</button></div>
+  <div id="dock-log" tabindex="0" role="group" aria-label="대화 내용" hidden></div>
+  <div class="dock-f"><div class="chips" id="dock-quick"></div>
+    <form id="dock-form"><label class="sr" for="dock-q">질문</label><input id="dock-q" type="text" autocomplete="off" placeholder="예: 마포 배달비"><button type="submit" class="btn">묻기</button></form>
+    <button type="button" class="link-btn" id="dock-clear">대화 지우기</button></div>
+</aside>
+<div id="toast" hidden></div>
+<div id="live" class="sr" role="status" aria-live="polite"></div>
+<script src="../assets/data.js"></script>
+<script src="../assets/core.js"></script>
+<script src="../assets/assist.js"></script>
+<script src="../assets/site.js"></script>
+</body>
+</html>

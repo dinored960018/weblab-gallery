@@ -1,0 +1,4 @@
+(()=>{const {$,$$}=window.KS;$$('.fl input,.fl textarea').forEach(i=>{const f=i.closest('.fl'),u=()=>f.classList.toggle('has',!!i.value);i.addEventListener('input',()=>{u();if(i.getAttribute('aria-invalid')){i.removeAttribute('aria-invalid');const s=$('small',f);s.className='';s.textContent=s.dataset.h||''}});u()});
+$$('.fm').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();let bad;$$('[data-v]',f).forEach(i=>{const v=i.value.trim(),k=i.dataset.v,m=!v?'Please fill this in.':k==='mail'&&!/^\S+@\S+\.\S{2,}$/.test(v)?'That address looks unfinished.':'';const s=$('small',i.closest('.fl'));if(m){i.setAttribute('aria-invalid','true');s.className='er';s.textContent=m;bad=bad||i}});
+if(bad){bad.focus();return}const p=document.createElement('p');p.className='fm__ok';p.tabIndex=-1;p.textContent=f.dataset.ok;f.replaceChildren(p);p.focus();window.KS.refresh()}));
+})();
