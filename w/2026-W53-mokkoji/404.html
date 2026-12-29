@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>없는 주소 | 모꼬지찬합</title>
+<meta name="description" content="없는 주소입니다.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body data-rel="" data-page="404">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="hdr-wrap"><!-- [조각: 블루보틀 공지 30 + 머리 80] -->
+  <p class="notice"><span><b>1월 1일 (금) 휴무</b></span> <span>1월 2일 (토) 배달 마감: 12월 31일 (목) 15:00</span></p>
+  <div class="hdr">
+    <a class="logo" href="index.html"><svg viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><path d="M2 4h9v9H2zM13 4h13v9H13zM2 15h15v9H2zM19 15h7v9h-7z" fill="currentColor"/></svg>모꼬지찬합</a>
+    <nav id="nav" aria-label="주요 메뉴"><ul><li><a href="menu/index.html">메뉴</a></li><li><a href="meeting/index.html">회의</a></li><li><a href="event/index.html">행사</a></li><li><a href="site/index.html">현장</a></li><li><a href="delivery/index.html">배달 구역</a></li><li><a href="guide/index.html">주문 안내</a></li><li><a href="kitchen/index.html">조리장</a></li></ul></nav>
+    <a class="btn hdr-order" href="order/index.html">주문 견적 <span class="count" data-count hidden></span></a>
+    <button type="button" class="burger" aria-expanded="false" aria-controls="nav" aria-label="메뉴 열기"><span></span><span></span></button>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap nf"><h1>없는 주소입니다</h1><p>주소가 바뀌었거나 잘못 적혔습니다.</p><div class="row-btns"><a class="btn" href="index.html">처음으로</a><a class="btn btn-o" href="menu/index.html">메뉴 보기</a></div></div>
+</main>
+<footer class="ftr"><!-- [조각: 엘로리아 4열 + 사업자 정보] -->
+  <div class="wrap ftr-cols">
+    <div><h2>주문</h2><ul><li><a href="menu/index.html">메뉴 12가지</a></li><li><a href="order/index.html">주문 견적</a></li><li><a href="order/index.html#paste">부서별 명단 넣기</a></li><li><a href="order/index.html#handoff">상담 요청서</a></li></ul></div>
+    <div><h2>용도</h2><ul><li><a href="meeting/index.html">회의 도시락</a></li><li><a href="event/index.html">행사 케이터링</a></li><li><a href="site/index.html">현장 납품</a></li></ul></div>
+    <div><h2>안내</h2><ul><li><a href="guide/index.html#deadline">주문 마감</a></li><li><a href="guide/index.html#refund">취소와 환불</a></li><li><a href="delivery/index.html">배달 구역</a></li><li><a href="allergy/index.html">알레르기 · 원산지</a></li></ul></div>
+    <div><h2>연락</h2><ul><li>02-0000-0312</li><li>order@mokkoji.example</li><li>월~토 07:00~18:00</li><li>휴무: 일요일 · 공휴일</li></ul></div>
+  </div>
+  <div class="wrap ftr-biz"><div><p>상호: 모꼬지찬합 · 대표: 한여울 (가상 인물) · 사업자 등록번호: 000-00-00312 (가상 번호)</p><p>주소: 서울 성동구 모꼬지로 12, 1층 (가상 주소)</p></div><p>가상 업체입니다. 주문 · 결제 · 전송 기능은 없습니다.</p></div>
+</footer>
+<button type="button" class="dock-open-btn" data-dock aria-expanded="false" aria-controls="dock" aria-label="주문 도우미"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 5h16v11H11l-5 4v-4H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><span>주문 도우미</span></button>
+<div id="dock-scrim" aria-hidden="true"></div>
+<aside id="dock" aria-label="주문 도우미"><!-- [조각: twks 오른쪽 연락 패널] -->
+  <div class="dock-h"><div><h2>주문 도우미</h2><p>규칙 기반 안내 · 이 사이트의 표로만 답합니다</p></div><button type="button" class="dock-x" id="dock-close" aria-label="도우미 닫기">×</button></div>
+  <div id="dock-log" tabindex="0" role="group" aria-label="대화 내용" hidden></div>
+  <div class="dock-f"><div class="chips" id="dock-quick"></div>
+    <form id="dock-form"><label class="sr" for="dock-q">질문</label><input id="dock-q" type="text" autocomplete="off" placeholder="예: 마포 배달비"><button type="submit" class="btn">묻기</button></form>
+    <button type="button" class="link-btn" id="dock-clear">대화 지우기</button></div>
+</aside>
+<div id="toast" hidden></div>
+<div id="live" class="sr" role="status" aria-live="polite"></div>
+<script src="assets/data.js"></script>
+<script src="assets/core.js"></script>
+<script src="assets/assist.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
