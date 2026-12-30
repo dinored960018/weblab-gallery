@@ -14,9 +14,9 @@
 | 5 | 모작 | works/2026-W53/clone-04-quaker | The Quaker School at Horsham · CSSDA WOTD 2026-09-20 · quakerschool.org | 원본대로  끝 · The Kestrow School 30쪽 |
 | 6 | 창작 EN | studio/2026-W53-paint | 동네 페인트 배합 가게. 이름 「Watching Paint Dry」, 제목 「We watch paint dry.」(지루함의 관용구를 가게의 일로 뒤집음) | 벽 한 면이 통째로 색 견본. 색을 누르면 화면 전체 색이 바뀌고 방 크기로 몇 통인지 나온다 | 끝 · Watching Paint Dry 12쪽 · 홈 19,083px |
 | 7 | 모작 | works/2026-W53/clone-05-polcode | Polcode · CSSDA WOTD 2026-12-29 · polcode.com | 원본대로 | |
-| 8 | 창작 KO | studio/2026-W53-print | 책 한 권부터 찍는 인쇄소. 이름 「한권공장」, 제목 「공장인데, 한 권만 찍습니다.」(사용자 승인 2026-12-30) | 파란 바탕에 배경을 딴 빈 책 한 권과 336px 제목. 부수를 올리면 책이 쌓이고 권당 값이 내려간다 | |
+| 8 | 창작 KO | studio/2026-W53-print | 책 한 권부터 찍는 인쇄소. 이름 「한권공장」, 제목 「공장인데, 한 권만 찍습니다.」(사용자 승인 2026-12-30) | 파란 바탕에 배경을 딴 빈 책 한 권과 336px 제목. 부수를 올리면 책이 쌓이고 권당 값이 내려간다 | 끝 · 한권공장 11쪽 · 홈 24,652px |
 | 9 | 모작 | works/2026-W53/clone-06-arboresens | Arboresens · CSSDA WOTD 2026-12-28 · arboresens.fr (프랑스어) | 원본대로 | |
-| 10 | 창작 EN | studio/2026-W53-cheese | 치즈 가게 · 치즈 보드 | 배경을 딴 치즈 덩어리가 크게. 몇 명 오는지 넣으면 보드가 짜인다 | |
+| 10 | 창작 EN | studio/2026-W53-cheese | 치즈 가게. 이름 후보 「Board Meeting」, 제목 「Board meeting at eight.」(회의라는 말을 치즈 보드 모임으로 뒤집음. 승인 기다림) | 석판 바탕에 배경을 딴 블루치즈 한 조각과 222px 제목. 몇 명 오는지 넣으면 보드가 짜인다. 참석 · 안건 · 회의록 같은 회의 말을 치즈 순서 · 꺼내 두는 시간에 쓴다 | |
 | 11 | 모작 | works/2026-W53/clone-07-wondervision | Wonder Vision · CSSDA WOTD 2026-10-10 · wonder-vision.com | 원본대로 | |
 | 12 | 창작 KO | studio/2026-W53-storage | 짐 보관 창고. 이름 후보 「한칸창고」, 약속 「방이 하나 늘었습니다.」 | 문이 열린 보관 칸 그림. 짐을 넣으면 칸이 차고 맞는 크기가 정해진다 | |
 | 13 | 모작 | works/2026-W53/clone-08-viru | Viru · CSSDA WOTD 2026-09-27 · virugroup.com | 원본대로 | |

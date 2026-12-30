@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한권공장 | 책 한 권부터 찍는 인쇄소</title>
+<meta name="description" content="책 한 권부터 찍는 인쇄소. A5 120쪽 무선 제본 한 권 9,800원, 내일 출고. 가상의 가게입니다.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Pretendard-900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body data-page="home" data-rel="">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="hd" id="hd" data-ground="blue">
+  <a class="logo" href="index.html" aria-label="한권공장 첫 화면"><i aria-hidden="true"></i>한권공장</a>
+  <nav class="nav" aria-label="주 메뉴"><a href="books/index.html">만들 수 있는 책</a><a href="paper/index.html">종이와 제본</a><a href="price/index.html">가격</a><a href="files/index.html">파일 준비</a><a href="works/index.html">찍어 드린 책</a></nav>
+  <div class="hd-r">
+    <button class="hd-ask" type="button" id="ask-open" aria-haspopup="dialog" aria-controls="ask" aria-expanded="false">물어보기</button>
+    <a class="hd-cta" href="price/index.html">한 권 주문하기</a>
+    <button class="hd-menu" type="button" id="menu-open" aria-controls="mnav" aria-expanded="false">메뉴</button>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden>
+  <nav aria-label="전체 메뉴"><a href="books/index.html">만들 수 있는 책</a><a href="paper/index.html">종이와 제본</a><a href="price/index.html">가격</a><a href="files/index.html">파일 준비</a><a href="works/index.html">찍어 드린 책</a><a href="order/index.html">주문과 배송</a><a href="faq/index.html">자주 묻는 말</a><a href="about/index.html">가게 소개</a><a href="terms/index.html">약관</a></nav>
+  <button class="mnav-ask" type="button" data-ask aria-haspopup="dialog" aria-controls="ask" aria-expanded="false">물어보기</button>
+  <a class="mnav-cta" href="price/index.html">한 권 주문하기</a>
+</div>
+<main id="main">
+
+<section class="hero" data-ground="blue" aria-labelledby="h1">
+  <p class="kick">책 한 권부터 찍는 인쇄소, 한권공장입니다.</p>
+  <h1 id="h1"><span class="h1-a">공장인데,</span><b class="h1-b">한 권만</b><span class="h1-c">찍습니다.</span></h1>
+  <div class="hero-book" data-p>
+    <img class="hero-img" src="assets/img/book.webp" alt="표지가 비어 있는 책 한 권" width="653" height="1202">
+    <i class="mk a"></i><i class="mk b"></i><i class="mk c"></i><i class="mk d"></i>
+  </div>
+  <span class="cmyk" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+  <p class="ed">발행 부수 <span id="hero-ed">1 / 1</span></p>
+  <form class="bar" id="hero-bar" aria-label="빠른 견적">
+    <div class="f"><span class="f-l">판형</span><b class="f-v">A5</b></div>
+    <div class="f"><span class="f-l">쪽수</span><b class="f-v">120<small>쪽</small></b></div>
+    <div class="f f-step"><span class="f-l" id="hero-qty-l">부수</span><div class="step" role="group" aria-labelledby="hero-qty-l"><button type="button" data-step="-1" aria-label="부수 줄이기">−</button><output id="hero-qty" aria-live="polite">1</output><small>부</small><button type="button" data-step="1" aria-label="부수 늘리기">+</button></div></div>
+    <div class="out">
+      <p><span id="hero-note">무선 제본 · 내일 출고</span><b id="hero-price">9,800원</b></p>
+      <a class="go" id="hero-go" href="price/index.html?size=a5&amp;pages=120&amp;bind=musun&amp;qty=1">이대로 한 권 찍기</a>
+    </div>
+  </form>
+</section>
+
+<section class="lot" id="lot" data-ground="blue" aria-labelledby="lot-t">
+  <div class="lot-pin">
+    <canvas class="lot-cv" id="lot-cv" role="img" aria-label="부수만큼 늘어선 빈 책"></canvas>
+    <div class="lot-say">
+      <p class="lab">A5 · 120쪽 · 무선 제본을 몇 부 찍으시겠습니까</p>
+      <h2 id="lot-t" class="lot-h"><span class="lot-l on" data-at="1"><span>한 권은</span><span>책입니다.</span></span><span class="lot-l" data-at="10"><span>열 권은</span><span>선물입니다.</span></span><span class="lot-l" data-at="100"><span>백 권은</span><span>출판입니다.</span></span><span class="lot-l" data-at="300"><span>삼백 권까지</span><span>찍습니다.</span><small>그보다 많으면 큰 공장이 더 쌉니다. 숨기지 않습니다.</small></span></h2>
+    </div>
+    <div class="bar lot-bar">
+      <div class="f f-step"><span class="f-l" id="lot-qty-l">부수</span><div class="step" role="group" aria-labelledby="lot-qty-l"><button type="button" data-step="-1" aria-label="부수 줄이기">−</button><output id="lot-qty" aria-live="polite">1</output><small>부</small><button type="button" data-step="1" aria-label="부수 늘리기">+</button></div></div>
+      <div class="f f-jump" role="group" aria-label="부수 건너뛰기"><button type="button" data-lot="1" aria-pressed="true">1부</button><button type="button" data-lot="10" aria-pressed="false">10부</button><button type="button" data-lot="100" aria-pressed="false">100부</button><button type="button" data-lot="300" aria-pressed="false">300부</button></div>
+      <div class="out">
+        <p><span id="lot-note">내일 출고 · 부수 할인 없음</span><b><small>권당</small> <span id="lot-per" data-roll>9,800원</span></b></p>
+        <p class="lot-sum"><span>합계</span><b id="lot-total">9,800원</b></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="say say-min" data-ground="hot" aria-label="최소 주문">
+  <div class="say-in">
+    <p class="say-a" data-fill>최소 주문</p>
+    <p class="say-b" data-fill>1부.</p>
+    <p class="say-c">최대 주문은 300부입니다. 작은 공장이라 그렇습니다.</p>
+    <svg class="reg" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="9" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M20 2v36M2 20h36" stroke="currentColor" stroke-width="1.5"/></svg>
+  </div>
+</section>
+
+<section class="kinds" id="kinds" data-ground="paper" aria-labelledby="kinds-t" style="--n:6">
+  <div class="kinds-pin">
+    <h2 id="kinds-t" class="lab kinds-lab">만들 수 있는 책</h2>
+    <ol class="kinds-nav"><li><button type="button" data-kind="0" aria-current="true">소설 · 에세이</button></li><li><button type="button" data-kind="1">독립 잡지 · 소책자</button></li><li><button type="button" data-kind="2">포트폴리오</button></li><li><button type="button" data-kind="3">논문 · 보고서</button></li><li><button type="button" data-kind="4">사진집 · 기념 책</button></li><li><button type="button" data-kind="5">악보 · 교재</button></li></ol>
+    
+    <article class="kind on" data-i="0" style="--vw:63.1;--ar:1.655;--c:2">
+      <p class="kind-big" aria-hidden="true"><span style="--i:0">소</span><span style="--i:1">설</span></p>
+      <img class="kind-img" src="assets/img/open.webp" alt="표지가 비어 있는 소설 · 에세이 책" width="1423" height="860">
+      <div class="kind-t">
+        <h3><span class="sp " data-rv><span class="ln"><span class="w"><span style="--i:0">원고가</span></span> <span class="w"><span style="--i:1">책이</span></span> <span class="w"><span style="--i:2">되는</span></span> <span class="w"><span style="--i:3">가장</span></span> <span class="w"><span style="--i:4">짧은</span></span> <span class="w"><span style="--i:5">길.</span></span></span></span></h3>
+        <p>소설 · 에세이 · A5 · 120쪽 · 무선 제본</p>
+      </div>
+      <a class="kind-go" href="books/index.html#k-novel"><span>한 권</span><b>9,800원</b><i aria-hidden="true">→</i></a>
+    </article>
+    <article class="kind" data-i="1" style="--vw:59.1;--ar:1.450;--c:2">
+      <p class="kind-big" aria-hidden="true"><span style="--i:0">잡</span><span style="--i:1">지</span></p>
+      <img class="kind-img" src="assets/img/booklet.webp" alt="표지가 비어 있는 독립 잡지 · 소책자 책" width="1464" height="1010" loading="lazy" decoding="async">
+      <div class="kind-t">
+        <h3><span class="sp " data-rv><span class="ln"><span class="w"><span style="--i:0">창간호는</span></span> <span class="w"><span style="--i:1">원래</span></span> <span class="w"><span style="--i:2">몇</span></span> <span class="w"><span style="--i:3">부</span></span> <span class="w"><span style="--i:4">안</span></span> <span class="w"><span style="--i:5">찍습니다.</span></span></span></span></h3>
+        <p>독립 잡지 · 소책자 · B5 · 32쪽 · 중철</p>
+      </div>
+      <a class="kind-go" href="books/index.html#k-zine"><span>한 권</span><b>7,830원</b><i aria-hidden="true">→</i></a>
+    </article>
+    <article class="kind" data-i="2" style="--vw:62.4;--ar:1.620;--c:5">
+      <p class="kind-big" aria-hidden="true"><span style="--i:0">포</span><span style="--i:1">트</span><span style="--i:2">폴</span><span style="--i:3">리</span><span style="--i:4">오</span></p>
+      <img class="kind-img" src="assets/img/wide.webp" alt="표지가 비어 있는 포트폴리오 책" width="1584" height="978" loading="lazy" decoding="async">
+      <div class="kind-t">
+        <h3><span class="sp " data-rv><span class="ln"><span class="w"><span style="--i:0">면접은</span></span> <span class="w"><span style="--i:1">한</span></span> <span class="w"><span style="--i:2">곳인데</span></span> <span class="w"><span style="--i:3">백</span></span> <span class="w"><span style="--i:4">부를</span></span> <span class="w"><span style="--i:5">찍을</span></span> <span class="w"><span style="--i:6">수는</span></span> <span class="w"><span style="--i:7">없습니다.</span></span></span></span></h3>
+        <p>포트폴리오 · A4 · 40쪽 · 중철</p>
+      </div>
+      <a class="kind-go" href="books/index.html#k-folio"><span>한 권</span><b>10,200원</b><i aria-hidden="true">→</i></a>
+    </article>
+    <article class="kind" data-i="3" style="--vw:51.1;--ar:1.087;--c:2">
+      <p class="kind-big" aria-hidden="true"><span style="--i:0">논</span><span style="--i:1">문</span></p>
+      <img class="kind-img" src="assets/img/two.webp" alt="표지가 비어 있는 논문 · 보고서 책" width="1087" height="1000" loading="lazy" decoding="async">
+      <div class="kind-t">
+        <h3><span class="sp " data-rv><span class="ln"><span class="w"><span style="--i:0">심사</span></span> <span class="w"><span style="--i:1">위원은</span></span> <span class="w"><span style="--i:2">세</span></span> <span class="w"><span style="--i:3">분입니다.</span></span> <span class="w"><span style="--i:4">세</span></span> <span class="w"><span style="--i:5">부면</span></span> <span class="w"><span style="--i:6">됩니다.</span></span></span></span></h3>
+        <p>논문 · 보고서 · B5 · 160쪽 · 무선 제본</p>
+      </div>
+      <a class="kind-go" href="books/index.html#k-thesis"><span>3부</span><b>35,010원</b><i aria-hidden="true">→</i></a>
+    </article>
+    <article class="kind" data-i="4" style="--vw:52.3;--ar:1.137;--c:3">
+      <p class="kind-big" aria-hidden="true"><span style="--i:0">사</span><span style="--i:1">진</span><span style="--i:2">집</span></p>
+      <img class="kind-img" src="assets/img/hard.webp" alt="표지가 비어 있는 사진집 · 기념 책 책" width="1153" height="1014" loading="lazy" decoding="async">
+      <div class="kind-t">
+        <h3><span class="sp " data-rv><span class="ln"><span class="w"><span style="--i:0">세상에</span></span> <span class="w"><span style="--i:1">한</span></span> <span class="w"><span style="--i:2">권뿐인</span></span> <span class="w"><span style="--i:3">책도</span></span> <span class="w"><span style="--i:4">책입니다.</span></span></span></span></h3>
+        <p>사진집 · 기념 책 · A4 · 60쪽 · 양장</p>
+      </div>
+      <a class="kind-go" href="books/index.html#k-photo"><span>한 권</span><b>28,620원</b><i aria-hidden="true">→</i></a>
+    </article>
+    <article class="kind" data-i="5" style="--vw:44.3;--ar:0.815;--c:2">
+      <p class="kind-big" aria-hidden="true"><span style="--i:0">악</span><span style="--i:1">보</span></p>
+      <img class="kind-img" src="assets/img/ring.webp" alt="표지가 비어 있는 악보 · 교재 책" width="937" height="1149" loading="lazy" decoding="async">
+      <div class="kind-t">
+        <h3><span class="sp " data-rv><span class="ln"><span class="w"><span style="--i:0">보면대</span></span> <span class="w"><span style="--i:1">위에서</span></span> <span class="w"><span style="--i:2">저절로</span></span> <span class="w"><span style="--i:3">덮이면</span></span> <span class="w"><span style="--i:4">곤란합니다.</span></span></span></span></h3>
+        <p>악보 · 교재 · A4 · 80쪽 · 스프링 제본</p>
+      </div>
+      <a class="kind-go" href="books/index.html#k-score"><span>한 권</span><b>12,870원</b><i aria-hidden="true">→</i></a>
+    </article>
+  </div>
+</section>
+
+<section class="shots" aria-label="종이와 제본">
+  <figure class="shot" data-ground="paper">
+    <img class="shot-img" src="assets/img/paper-edge.jpg" alt="차곡차곡 쌓인 흰 종이의 옆면" width="1920" height="1348" loading="lazy" decoding="async">
+    <figcaption class="shot-c shot-c1"><p class="lab">종이</p><h2><span class="sp " data-rv><span class="ln"><span class="w"><span style="--i:0">넘길</span></span> <span class="w"><span style="--i:1">때</span></span></span><span class="ln"><span class="w"><span style="--i:2">손이</span></span> <span class="w"><span style="--i:3">먼저</span></span> <span class="w"><span style="--i:4">압니다.</span></span></span></span></h2><p>내지 세 가지, 표지 세 가지. 80g과 100g의 차이는 숫자보다 손끝에서 큽니다.</p></figcaption>
+  </figure>
+  <figure class="shot shot-dark" data-ground="ink">
+    <img class="shot-img" src="assets/img/block.jpg" alt="두꺼운 책의 배를 가까이에서 본 모습" width="1920" height="1280" loading="lazy" decoding="async">
+    <figcaption class="shot-c shot-c2"><p class="lab">책등</p><h2><span class="sp " data-rv><span class="ln"><span class="w"><span style="--i:0">120쪽은</span></span></span><span class="ln"><span class="w"><span style="--i:1">6.3mm입니다.</span></span></span></span></h2><p>쪽수를 2로 나누고 종이 한 장 두께를 곱합니다. 2.5mm가 넘어야 풀이 붙습니다.</p></figcaption>
+  </figure>
+  <figure class="shot shot-dark" data-ground="ink">
+    <img class="shot-img" src="assets/img/corner.jpg" alt="양장 책 모서리의 판지 표지와 속장" width="1920" height="1440" loading="lazy" decoding="async">
+    <figcaption class="shot-c shot-c3"><p class="lab">제본</p><h2><span class="sp " data-rv><span class="ln"><span class="w"><span style="--i:0">풀이거나,</span></span></span><span class="ln"><span class="w"><span style="--i:1">철심이거나,</span></span></span><span class="ln"><span class="w"><span style="--i:2">실이거나.</span></span></span></span></h2><p><a class="tl" href="paper/index.html">종이와 제본 고르기</a></p></figcaption>
+  </figure>
+</section>
+
+<section class="press" id="press" data-ground="ink" aria-labelledby="press-t">
+  <div class="press-pin">
+    <div class="press-hd"><h2 id="press-t" class="lab">파일이 책이 되는 길</h2><p class="press-n"><span id="press-i">01</span> / 06</p></div>
+    <div class="press-line" aria-hidden="true"><i id="press-dot"></i></div>
+    <ol class="press-track" id="press-track">
+      <li class="st" id="st-1">
+        <div class="st-v"><svg class="st-svg" viewBox="0 0 520 600" role="img" aria-label="재단선과 도련이 그려진 종이 한 장"><rect x="40" y="40" width="440" height="520" fill="#f4f3f0"/><rect x="70" y="70" width="380" height="460" fill="none" stroke="#e6007e" stroke-width="3"/><rect x="100" y="100" width="320" height="400" fill="none" stroke="#2540e8" stroke-width="3" stroke-dasharray="10 8"/><g stroke="#111318" stroke-width="3"><path d="M70 10v40M450 10v40M70 550v40M450 550v40M10 70h40M470 70h40M10 530h40M470 530h40"/></g><g fill="#111318"><rect x="130" y="150" width="200" height="26"/><rect x="130" y="200" width="260" height="10"/><rect x="130" y="224" width="260" height="10"/><rect x="130" y="248" width="180" height="10"/></g><circle cx="260" cy="20" r="9" fill="none" stroke="#111318" stroke-width="2"/><path d="M260 4v32M244 20h32" stroke="#111318" stroke-width="2"/></svg></div>
+        <div class="st-t"><p class="st-n" aria-hidden="true">01</p><h3>파일 검수</h3><p class="st-when">접수 후 한 시간</p><p>재단선과 도련, 쪽수, 해상도를 사람이 엽니다. 걸리는 데가 있으면 고칠 곳을 표시해 돌려드립니다.</p></div>
+      </li><li class="st" id="st-2">
+        <div class="st-v"><span class="st-proof"><img class="st-cut" src="assets/img/book.webp" alt="교정쇄로 먼저 찍은 책 한 권" width="653" height="1202" loading="lazy" decoding="async"><b>교정쇄</b></span></div>
+        <div class="st-t"><p class="st-n" aria-hidden="true">02</p><h3>교정쇄</h3><p class="st-when">고르신 분만</p><p>본 인쇄와 같은 종이에 한 부를 먼저 찍어 보냅니다. 색과 여백을 손으로 확인하는 마지막 기회입니다.</p></div>
+      </li><li class="st" id="st-3">
+        <div class="st-v"><img class="st-ph" src="assets/img/press.jpg" alt="종이를 한 장씩 물어 넘기는 인쇄기의 급지 바퀴" width="1920" height="1324" loading="lazy" decoding="async"></div>
+        <div class="st-t"><p class="st-n" aria-hidden="true">03</p><h3>인쇄</h3><p class="st-when">오후 두 시부터</p><p>디지털 인쇄기에는 판이 없습니다. 그래서 한 권을 찍어도 백 권을 찍어도 준비가 같습니다.</p></div>
+      </li><li class="st" id="st-4">
+        <div class="st-v"><img class="st-ph st-tall" src="assets/img/sewn.jpg" alt="실로 꿰맨 책등과 접지한 종이 묶음" width="1440" height="1920" loading="lazy" decoding="async"></div>
+        <div class="st-t"><p class="st-n" aria-hidden="true">04</p><h3>제본</h3><p class="st-when">풀이 마를 때까지</p><p>무선은 풀, 중철은 철심, 양장은 실. 책등 두께를 재고 표지를 그 폭에 맞춰 접습니다.</p></div>
+      </li><li class="st" id="st-5">
+        <div class="st-v"><img class="st-ph st-tall" src="assets/img/dark-stack.jpg" alt="재단한 종이 더미의 반듯한 모서리" width="1280" height="1920" loading="lazy" decoding="async"></div>
+        <div class="st-t"><p class="st-n" aria-hidden="true">05</p><h3>재단</h3><p class="st-when">세 면을 한 번씩</p><p>위, 아래, 배. 세 면을 3mm씩 잘라 내면 도련이 떨어져 나가고 책이 제 크기가 됩니다.</p></div>
+      </li><li class="st" id="st-6">
+        <div class="st-v"><img class="st-cut st-box" src="assets/img/box.webp" alt="책을 담아 보내는 흰 상자" width="1170" height="690" loading="lazy" decoding="async"></div>
+        <div class="st-t"><p class="st-n" aria-hidden="true">06</p><h3>포장 · 출고</h3><p class="st-when">오후 다섯 시 택배</p><p>모서리에 보호대를 끼우고 상자에 넣습니다. 한 권도 상자에 담아 보냅니다.</p></div>
+      </li>
+    </ol>
+    <div class="press-bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
+<section class="pz" id="pz" data-ground="blue" aria-labelledby="pz-t">
+  <div class="pz-top"><h2 id="pz-t" class="lab">가격</h2><p class="pz-s">네 가지만 정하면 값이 나옵니다.</p></div>
+  <p class="pz-num" aria-live="polite"><span class="pz-l">권당</span><b id="pz-per" data-roll>9,800</b><span class="pz-w">원</span></p>
+  <form class="bar pz-bar" id="pz-bar" aria-label="값 세기">
+    <div class="f" role="radiogroup" aria-labelledby="pz-size-l"><span class="f-l" id="pz-size-l">판형</span><div class="seg"><label><input type="radio" name="pz-size" value="b6"><span>B6</span></label><label><input type="radio" name="pz-size" value="a5" checked><span>A5</span></label><label><input type="radio" name="pz-size" value="b5"><span>B5</span></label><label><input type="radio" name="pz-size" value="a4"><span>A4</span></label></div></div>
+    <div class="f f-step"><span class="f-l" id="pz-pages-l">쪽수</span><div class="step" role="group" aria-labelledby="pz-pages-l"><button type="button" data-step="-1" aria-label="쪽수 줄이기">−</button><output id="pz-pages" aria-live="polite">120</output><small>쪽</small><button type="button" data-step="1" aria-label="쪽수 늘리기">+</button></div></div>
+    <div class="f" role="radiogroup" aria-labelledby="pz-bind-l"><span class="f-l" id="pz-bind-l">제본</span><div class="seg"><label><input type="radio" name="pz-bind" value="musun" checked><span>무선</span></label><label><input type="radio" name="pz-bind" value="jung"><span>중철</span></label><label><input type="radio" name="pz-bind" value="yang"><span>양장</span></label><label><input type="radio" name="pz-bind" value="ring"><span>스프링</span></label></div></div>
+    <div class="f f-step"><span class="f-l" id="pz-qty-l">부수</span><div class="step" role="group" aria-labelledby="pz-qty-l"><button type="button" data-step="-1" aria-label="부수 줄이기">−</button><output id="pz-qty" aria-live="polite">1</output><small>부</small><button type="button" data-step="1" aria-label="부수 늘리기">+</button></div></div>
+    <div class="out">
+      <p><span id="pz-note">A5 · 120쪽 · 무선 제본 · 1부 · 내일 출고 · 책등 6.3mm</span><b id="pz-total">합계 9,800원</b></p>
+      <a class="go" id="pz-go" href="price/index.html">견적서로 받기</a>
+    </div>
+  </form>
+  <p class="pz-warn" id="pz-warn" role="status" hidden></p>
+</section>
+
+<section class="wk" data-ground="paper" aria-labelledby="wk-t">
+  <div class="wk-h"><h2 id="wk-t"><span class="sp " data-rv><span class="ln"><span class="w"><span style="--i:0">빈</span></span> <span class="w"><span style="--i:1">책에</span></span></span><span class="ln"><span class="w"><span style="--i:2">찍어</span></span> <span class="w"><span style="--i:3">드린</span></span> <span class="w"><span style="--i:4">것들</span></span></span></span></h2><p>아래는 보기로 지어낸 책입니다. 부수는 그대로 받습니다.</p></div>
+  <ul class="wk-row">
+    <li class="wk-i wk-1" data-p>
+      <span class="bk " role="img" aria-label="표지에 「할머니 손맛 받아 적기」라고 찍힌 책"><span class="bk-in"><img src="assets/img/book.webp" alt="" width="653" height="1202" loading="lazy" decoding="async"><span class="bk-cv" style="transform:matrix3d(1.08419,0.179275,0,-0.000399,0.044147,1.714473,0,0.000176,0,0,1,0,10,14,0,1)" aria-hidden="true"><span class="cv cv-recipe"><b>손맛</b><i></i><em>할머니 손맛 받아 적기</em><u>받아 적은 사람 · 손녀</u></span></span></span></span>
+      <p class="wk-q"><b>1</b>부</p>
+      <h3>할머니 손맛 받아 적기</h3>
+      <p class="wk-s">요리 기록 · A5 · 96쪽 · 무선 제본</p>
+    </li><li class="wk-i wk-2" data-p>
+      <span class="bk " role="img" aria-label="표지에 「도시 하천의 수온 변화」라고 찍힌 책"><span class="bk-in"><img src="assets/img/book.webp" alt="" width="653" height="1202" loading="lazy" decoding="async"><span class="bk-cv" style="transform:matrix3d(1.08419,0.179275,0,-0.000399,0.044147,1.714473,0,0.000176,0,0,1,0,10,14,0,1)" aria-hidden="true"><span class="cv cv-thesis"><u>석사 학위 논문</u><em>도시 하천의 수온 변화</em><svg viewBox="0 0 320 120" aria-hidden="true"><path d="M0 100 40 84 80 92 120 60 160 66 200 38 240 44 280 16 320 22" fill="none" stroke="currentColor" stroke-width="5"/><path d="M0 119h320" stroke="currentColor" stroke-width="2"/></svg><s>2026</s></span></span></span></span>
+      <p class="wk-q"><b>3</b>부</p>
+      <h3>도시 하천의 수온 변화</h3>
+      <p class="wk-s">석사 논문 · B5 · 160쪽 · 무선 제본</p>
+    </li><li class="wk-i wk-3" data-p>
+      <span class="bk " role="img" aria-label="표지에 「월간 옥상 창간호」라고 찍힌 책"><span class="bk-in"><img src="assets/img/book.webp" alt="" width="653" height="1202" loading="lazy" decoding="async"><span class="bk-cv" style="transform:matrix3d(1.08419,0.179275,0,-0.000399,0.044147,1.714473,0,0.000176,0,0,1,0,10,14,0,1)" aria-hidden="true"><span class="cv cv-rooftop"><u>월간</u><b>옥상</b><em>창간호 · 빨래와 평상과 고양이</em><s>1</s></span></span></span></span>
+      <p class="wk-q"><b>40</b>부</p>
+      <h3>월간 옥상 창간호</h3>
+      <p class="wk-s">독립 잡지 · B5 · 32쪽 · 중철</p>
+    </li><li class="wk-i wk-4" data-p>
+      <span class="bk " role="img" aria-label="표지에 「첫 시집」라고 찍힌 책"><span class="bk-in"><img src="assets/img/book.webp" alt="" width="653" height="1202" loading="lazy" decoding="async"><span class="bk-cv" style="transform:matrix3d(1.08419,0.179275,0,-0.000399,0.044147,1.714473,0,0.000176,0,0,1,0,10,14,0,1)" aria-hidden="true"><span class="cv cv-poem"><i></i><em>첫 시집</em></span></span></span></span>
+      <p class="wk-q"><b>12</b>부</p>
+      <h3>첫 시집</h3>
+      <p class="wk-s">시집 · B6 · 88쪽 · 무선 제본</p>
+    </li>
+  </ul>
+  <p class="wk-more"><a class="tl" href="works/index.html">찍어 드린 책 여덟 권 보기</a></p>
+</section>
+
+<section class="fp" id="fp" data-ground="hot" aria-labelledby="fp-t">
+  <div class="fp-t">
+    <p class="lab">파일 준비</p>
+    <h2 id="fp-t"><span class="sp " data-rv><span class="ln"><span class="w"><span style="--i:0">3mm만</span></span></span><span class="ln"><span class="w"><span style="--i:1">더</span></span> <span class="w"><span style="--i:2">그려</span></span> <span class="w"><span style="--i:3">주십시오.</span></span></span></span></h2>
+    <p>종이 끝까지 닿는 그림은 사방 3mm씩 넘치게 그립니다. 이 여분을 도련이라고 부릅니다. 재단하면 잘려 나갑니다.</p>
+    <div class="fp-sw" role="group" aria-label="재단 전후 보기"><button type="button" data-cut="0" aria-pressed="true">재단 전</button><button type="button" data-cut="1" aria-pressed="false">재단 후</button></div>
+    <p><a class="tl" href="files/index.html">파일 준비 전부 보기</a></p>
+  </div>
+  <div class="fp-v" id="fp-v">
+    <svg viewBox="0 0 900 640" role="img" aria-label="펼친 두 쪽에 그린 재단선, 도련, 안전선">
+      <g class="fp-bleed"><rect x="60" y="50" width="780" height="540" fill="#2540e8"/><path d="M60 590 400 250 560 410 700 270 840 410V590Z" fill="#111318"/><circle cx="690" cy="170" r="54" fill="#f4f3f0"/></g>
+      <rect class="fp-cutmask" x="0" y="0" width="900" height="640" fill="none" stroke="#ffe14a" stroke-width="0"/>
+      <rect class="fp-trim" x="84" y="74" width="732" height="492" fill="none" stroke="#e6007e" stroke-width="3"/>
+      <rect class="fp-safe" x="124" y="114" width="652" height="412" fill="none" stroke="#f4f3f0" stroke-width="3" stroke-dasharray="12 9"/>
+      <path class="fp-fold" d="M450 74v492" stroke="#f4f3f0" stroke-width="2" stroke-dasharray="4 8"/>
+      <g class="fp-marks" stroke="#111318" stroke-width="3"><path d="M84 6v38M816 6v38M84 596v38M816 596v38M6 74h38M856 74h38M6 566h38M856 566h38"/><circle cx="450" cy="24" r="11" fill="none" stroke-width="2"/><path d="M450 6v36M432 24h36" stroke-width="2"/><circle cx="450" cy="616" r="11" fill="none" stroke-width="2"/><path d="M450 598v36M432 616h36" stroke-width="2"/></g>
+      <g class="fp-bars"><rect x="100" y="14" width="22" height="22" fill="#00a8e8"/><rect x="122" y="14" width="22" height="22" fill="#e6007e"/><rect x="144" y="14" width="22" height="22" fill="#ffe14a" stroke="#111318" stroke-width="1"/><rect x="166" y="14" width="22" height="22" fill="#111318"/></g>
+      <g class="fp-tags" font-family="Pretendard, sans-serif" font-weight="700" font-size="22"><text x="150" y="160" fill="#f4f3f0">안전선 · 글자는 이 안에</text><text x="96" y="100" fill="#f4f3f0">재단선</text><text x="606" y="622" fill="#111318">도련 3mm</text></g>
+    </svg>
+  </div>
+</section>
+
+<section class="end" data-ground="blue" aria-labelledby="end-t">
+  <h2 id="end-t"><span class="sp " data-rv><span class="ln"><span class="w"><span style="--i:0">이제</span></span></span><span class="ln"><span class="w"><span style="--i:1">한</span></span> <span class="w"><span style="--i:2">권만</span></span></span><span class="ln"><span class="w"><span style="--i:3">찍으십시오.</span></span></span></span></h2>
+  <div class="end-b" data-p><img class="end-img" src="assets/img/book.webp" alt="" width="653" height="1202" loading="lazy" decoding="async"><i class="mk a"></i><i class="mk b"></i><i class="mk c"></i><i class="mk d"></i></div>
+  <div class="end-go"><p>판형과 쪽수만 알면 됩니다. 값은 바로 나옵니다.</p><a class="go go-hot" href="price/index.html">한 권 주문하기</a></div>
+</section>
+</main>
+<footer class="ft" data-ground="ink">
+  <div class="ft-top">
+    <div class="ft-cols">
+      <div><h2>찍기 전에</h2><a href="books/index.html">만들 수 있는 책</a><a href="paper/index.html">종이와 제본</a><a href="price/index.html">가격</a><a href="files/index.html">파일 준비</a><a href="works/index.html">찍어 드린 책</a></div>
+      <div><h2>찍고 나서</h2><a href="order/index.html">주문과 배송</a><a href="faq/index.html">자주 묻는 말</a><a href="about/index.html">가게 소개</a><a href="terms/index.html">약관</a></div>
+      <div><h2>공장</h2><p>서울 중구 충무로 인쇄골목 (가상의 주소)</p><p>평일 9:00~18:00 · 당일 접수 마감 14:00</p><p>02-0000-0100 · han@hangwon.example</p></div>
+    </div>
+  </div>
+  <p class="ft-big" aria-hidden="true"><span>한</span><span>권</span><span>공</span><span>장</span></p>
+  <div class="ft-note">
+    <p><b>가상의 가게입니다.</b> 한권공장은 디자인 연습으로 만든 가게이고, 주소 · 전화번호 · 찍어 드린 책은 모두 지어낸 보기입니다. 이 사이트에서는 아무것도 보내지지 않고 결제도 없습니다.</p>
+    <p>견적과 도우미는 이 사이트의 표와 규칙으로만 셉니다(규칙 기반 안내). 사진: Unsplash · 글꼴: Pretendard(OFL)</p>
+  </div>
+</footer>
+<div class="ask" id="ask" role="dialog" aria-modal="false" aria-labelledby="ask-t" hidden>
+  <div class="ask-h"><h2 id="ask-t">물어보기</h2><button type="button" id="ask-close" aria-label="물어보기 닫기">닫기</button></div>
+  <p class="ask-note">이 사이트의 표와 규칙으로만 답합니다(규칙 기반 안내). 표에 없는 것은 모른다고 말씀드립니다.</p>
+  <div class="ask-log" id="ask-log" aria-live="polite"></div>
+  <div class="ask-chips" id="ask-chips"></div>
+  <form class="ask-f" id="ask-f"><label class="vh" for="ask-q">물어볼 말</label><input id="ask-q" autocomplete="off" placeholder="A5 120쪽 무선 제본 3부 내일까지"><button type="submit">묻기</button></form>
+</div>
+<script src="assets/data.js"></script>
+<script src="assets/price.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/home.js"></script>
+<script src="assets/tour.js"></script>
+</body>
+</html>
