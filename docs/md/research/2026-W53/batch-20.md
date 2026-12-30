@@ -9,8 +9,8 @@
 |--:|---|---|---|---|---|
 | 1 | 모작 | works/2026-W53/clone-02-rechabite | The Rechabite · CSSDA WOTD 2026-12-27 · therechabite.com.au | 원본대로 | |
 | 2 | 창작 KO | studio/2026-W53-bus | 전세버스 대절. 이름 후보 「출발버스」, 약속 「버스가 먼저 와 있습니다.」 | 도로 표지 초록 + 흰 글자. 배경을 딴 버스가 화면을 가로지르고, 인원을 바꾸면 차종과 좌석표가 바뀐다 | |
-| 3 | 모작 | works/2026-W53/clone-03-casamomo | Casa Momo · CSSDA WOTD 2026-11-17 · casamomo.at | 원본대로 | 끝 · Sala Nuno 18쪽 |
-| 4 | 창작 KO | studio/2026-W53-curtain | 커튼 · 블라인드 맞춤. 이름 후보 「딱맞는커튼」, 약속 「창문은 집마다 다릅니다.」 | 화면을 채운 창과 커튼. 끌어서 여닫고, 폭 · 높이를 넣으면 창 비율과 금액이 바뀐다. 리넨 · 햇빛 색 | |
+| 3 | 모작 | works/2026-W53/clone-03-casamomo | Casa Momo · CSSDA WOTD 2026-11-17 · casamomo.at · cssdesignawards.com/sites/casa-momo/50388/ | 원본대로 | 끝 · Sala Nuno 18쪽 |
+| 4 | 창작 KO | studio/2026-W53-curtain | 커튼 · 블라인드 맞춤. 이름 「창문양복점」, 제목 「창문도 치수를 잽니다.」(사용자 승인 2026-12-30) | 화면을 채운 창과 커튼. 끌어서 여닫고, 폭 · 높이를 넣으면 창 비율과 금액이 바뀐다. 리넨 · 햇빛 색 | 끝 · 창문양복점 15쪽 |
 | 5 | 모작 | works/2026-W53/clone-04-quaker | The Quaker School at Horsham · CSSDA WOTD 2026-09-20 · quakerschool.org | 원본대로 | |
 | 6 | 창작 EN | studio/2026-W53-paint | 동네 페인트 배합 가게 | 벽 한 면이 통째로 색 견본. 색을 누르면 화면 전체 색이 바뀌고 방 크기로 몇 통인지 나온다 | |
 | 7 | 모작 | works/2026-W53/clone-05-polcode | Polcode · CSSDA WOTD 2026-12-29 · polcode.com | 원본대로 | |

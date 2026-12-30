@@ -4,7 +4,7 @@
 
 - **원본 URL**: https://www.casamomo.at/ (`https://casamomo.at` 는 여기로 넘어온다, `lang="en"`, Framer 로 만든 사이트)
 - **어워드**: CSS Design Awards Website of the Day · **2026-11-17** (`research/2026-W53/batch-20.md` 3번에 적힌 값)
-- **어워드 링크**: 확인하지 못했다. 검색에서 CSSDA 의 해당 페이지가 나오지 않았다. 같은 사이트의 Awwwards 등록 페이지(https://www.awwwards.com/sites/casa-momo )만 찾았다.
+- **어워드 링크**: https://www.cssdesignawards.com/sites/casa-momo/50388/ (Website of the Day 2026-11-17, 제작 Lucas Roßmann). CSSDA 사이트 안 검색으로 찾아 페이지를 열어 확인했다.
 - **제작**: 꼬리말 표기 「Made with love by Nexene」
 - 심사 점수는 이 문서와 REVIEW 어디에도 적지 않는다. 확인해 둔 값이 없다.
 - **모작 날짜**: 2026-12-30 · 모작 이름: **Sala Nuno**. 가상 도시 Almadora 의 옛 시가지에서 집주인 Nuno 가 혼자 꾸려 가는 아파트 아홉 채다. 메일은 예약 도메인(`.example`), 전화는 가상 번호(`+00 555 …`)만 쓴다.
