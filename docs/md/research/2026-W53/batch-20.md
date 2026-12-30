@@ -12,7 +12,7 @@
 | 3 | 모작 | works/2026-W53/clone-03-casamomo | Casa Momo · CSSDA WOTD 2026-11-17 · casamomo.at · cssdesignawards.com/sites/casa-momo/50388/ | 원본대로 | 끝 · Sala Nuno 18쪽 |
 | 4 | 창작 KO | studio/2026-W53-curtain | 커튼 · 블라인드 맞춤. 이름 「창문양복점」, 제목 「창문도 치수를 잽니다.」(사용자 승인 2026-12-30) | 화면을 채운 창과 커튼. 끌어서 여닫고, 폭 · 높이를 넣으면 창 비율과 금액이 바뀐다. 리넨 · 햇빛 색 | 끝 · 창문양복점 15쪽 |
 | 5 | 모작 | works/2026-W53/clone-04-quaker | The Quaker School at Horsham · CSSDA WOTD 2026-09-20 · quakerschool.org | 원본대로  끝 · The Kestrow School 30쪽 |
-| 6 | 창작 EN | studio/2026-W53-paint | 동네 페인트 배합 가게. 이름 「Watching Paint Dry」, 제목 「We watch paint dry.」(지루함의 관용구를 가게의 일로 뒤집음) | 벽 한 면이 통째로 색 견본. 색을 누르면 화면 전체 색이 바뀌고 방 크기로 몇 통인지 나온다 | |
+| 6 | 창작 EN | studio/2026-W53-paint | 동네 페인트 배합 가게. 이름 「Watching Paint Dry」, 제목 「We watch paint dry.」(지루함의 관용구를 가게의 일로 뒤집음) | 벽 한 면이 통째로 색 견본. 색을 누르면 화면 전체 색이 바뀌고 방 크기로 몇 통인지 나온다 | 끝 · Watching Paint Dry 12쪽 · 홈 19,083px |
 | 7 | 모작 | works/2026-W53/clone-05-polcode | Polcode · CSSDA WOTD 2026-12-29 · polcode.com | 원본대로 | |
 | 8 | 창작 KO | studio/2026-W53-print | 책 한 권부터 찍는 인쇄소. 이름 「한권공장」, 제목 「공장인데, 한 권만 찍습니다.」(사용자 승인 2026-12-30) | 파란 바탕에 배경을 딴 빈 책 한 권과 336px 제목. 부수를 올리면 책이 쌓이고 권당 값이 내려간다 | |
 | 9 | 모작 | works/2026-W53/clone-06-arboresens | Arboresens · CSSDA WOTD 2026-12-28 · arboresens.fr (프랑스어) | 원본대로 | |
