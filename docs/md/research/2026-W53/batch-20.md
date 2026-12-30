@@ -11,10 +11,10 @@
 | 2 | 창작 KO | studio/2026-W53-bus | 전세버스 대절. 이름 후보 「출발버스」, 약속 「버스가 먼저 와 있습니다.」 | 도로 표지 초록 + 흰 글자. 배경을 딴 버스가 화면을 가로지르고, 인원을 바꾸면 차종과 좌석표가 바뀐다 | |
 | 3 | 모작 | works/2026-W53/clone-03-casamomo | Casa Momo · CSSDA WOTD 2026-11-17 · casamomo.at · cssdesignawards.com/sites/casa-momo/50388/ | 원본대로 | 끝 · Sala Nuno 18쪽 |
 | 4 | 창작 KO | studio/2026-W53-curtain | 커튼 · 블라인드 맞춤. 이름 「창문양복점」, 제목 「창문도 치수를 잽니다.」(사용자 승인 2026-12-30) | 화면을 채운 창과 커튼. 끌어서 여닫고, 폭 · 높이를 넣으면 창 비율과 금액이 바뀐다. 리넨 · 햇빛 색 | 끝 · 창문양복점 15쪽 |
-| 5 | 모작 | works/2026-W53/clone-04-quaker | The Quaker School at Horsham · CSSDA WOTD 2026-09-20 · quakerschool.org | 원본대로 | |
-| 6 | 창작 EN | studio/2026-W53-paint | 동네 페인트 배합 가게 | 벽 한 면이 통째로 색 견본. 색을 누르면 화면 전체 색이 바뀌고 방 크기로 몇 통인지 나온다 | |
+| 5 | 모작 | works/2026-W53/clone-04-quaker | The Quaker School at Horsham · CSSDA WOTD 2026-09-20 · quakerschool.org | 원본대로  끝 · The Kestrow School 30쪽 |
+| 6 | 창작 EN | studio/2026-W53-paint | 동네 페인트 배합 가게. 이름 「Watching Paint Dry」, 제목 「We watch paint dry.」(지루함의 관용구를 가게의 일로 뒤집음) | 벽 한 면이 통째로 색 견본. 색을 누르면 화면 전체 색이 바뀌고 방 크기로 몇 통인지 나온다 | |
 | 7 | 모작 | works/2026-W53/clone-05-polcode | Polcode · CSSDA WOTD 2026-12-29 · polcode.com | 원본대로 | |
-| 8 | 창작 KO | studio/2026-W53-print | 소량 인쇄소. 이름 후보 「백부인쇄」, 약속 「100부도 인쇄소에서 찍습니다.」 | 흰 종이 위 인쇄 견본 더미, 재단선 · 색 막대. 부수 · 종이 · 접지로 금액 | |
+| 8 | 창작 KO | studio/2026-W53-print | 책 한 권부터 찍는 인쇄소. 이름 「한권공장」, 제목 「공장인데, 한 권만 찍습니다.」(사용자 승인 2026-12-30) | 파란 바탕에 배경을 딴 빈 책 한 권과 336px 제목. 부수를 올리면 책이 쌓이고 권당 값이 내려간다 | |
 | 9 | 모작 | works/2026-W53/clone-06-arboresens | Arboresens · CSSDA WOTD 2026-12-28 · arboresens.fr (프랑스어) | 원본대로 | |
 | 10 | 창작 EN | studio/2026-W53-cheese | 치즈 가게 · 치즈 보드 | 배경을 딴 치즈 덩어리가 크게. 몇 명 오는지 넣으면 보드가 짜인다 | |
 | 11 | 모작 | works/2026-W53/clone-07-wondervision | Wonder Vision · CSSDA WOTD 2026-10-10 · wonder-vision.com | 원본대로 | |
@@ -32,7 +32,7 @@
 
 ## 만드는 사람에게
 
-1. 먼저 읽는다: `/home/user/weblab/CLAUDE.md` 와 거기 적힌 규격 전부(`/home/user/weblab-protocol/` 에 같은 파일이 있다), `research/notes/loop-checklist.md`, `/home/user/workspace/claude/skills/site-brand-build/SKILL.md`(창작), `/home/user/workspace/claude/skills/korean-web-copy/SKILL.md`(한국어 화면), 창작이면 **`research/notes/judgment.md`(판단 노트 — 반드시)** · `research/notes/parts.md` 와 `research/notes/ax-dx-features.md`.
+1. 먼저 읽는다: `/home/user/weblab/CLAUDE.md` 와 거기 적힌 규격 전부(`/home/user/weblab-protocol/` 에 같은 파일이 있다), `research/notes/loop-checklist.md`, `/home/user/workspace/claude/skills/site-brand-build/SKILL.md`(창작), 창작이면 **`research/notes/judgment.md`(판단 노트 — 반드시)** · `research/notes/parts.md` 와 `research/notes/ax-dx-features.md`.
 2. 짜임새의 본보기: 창작 `studio/2026-W53-jeongo/`, 모작 `works/2026-W53/clone-01-fineacts/`. 코드 방식(데이터 → build.mjs → 정적 HTML)만 따르고 **생김새는 따라 하지 않는다.**
 3. 페이지 수: 모작은 원본의 페이지 종류를 전부 만들고 12~30쪽, 창작은 10~20쪽. 쪽 수를 늘리는 것보다 홈과 주요 페이지를 원본만큼(창작은 실제 업체만큼) 다듬는 데 시간을 쓴다.
 4. 사진은 `scripts/fetch-stock.mjs`. 원래 크기로 열어 상표 · 글자가 있으면 버린다. 상품은 배경을 딴다.
@@ -41,6 +41,8 @@
 7. 원본 사이트에는 예의 있게 접속한다. 막으면 우회하지 않는다. User-Agent 를 속이지 않는다. 폼을 보내지 않는다.
 8. **커밋 · 푸시 · 갤러리 발행은 하지 않는다.** `parts.md`, `loop-checklist.md`, 이 파일, 다른 작품 폴더도 고치지 않는다. 자기 폴더만 쓴다(창작 기획은 폴더 안 `README.md` 에 쓴다).
 9. 어떤 파일에도 AI 모델 이름을 적지 않는다.
+10. **한국어 문구 스킬(`korean-web-copy`)은 읽지 않는다**(사용자 지시 2026-12-30). 문구 기준은 `loop-checklist.md` C4. 커밋 전 검사기 `check-korean` 은 그대로 돌린다(사용자 답 「검사기는 유지」).
+11. **창작 홈은 `node scripts/measure-scenes.mjs <홈 URL>` 을 통과해야 한다**(체크리스트 B6 · B7). 쪽 수와 기능 수보다 홈의 장면이 먼저다. 창작은 8~12쪽이면 된다.
 
 ## 창작 만드는 순서 (2026-12-30 사용자 지적 뒤 바꿈)
 
