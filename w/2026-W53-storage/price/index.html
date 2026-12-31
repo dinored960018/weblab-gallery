@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>값 — 빈방</title>
+<meta name="description" content="맡길 짐을 고르거나 한 줄로 적으면 가장 작은 방과 한 달 값, 장기 투숙 할인을 셈합니다.">
+<meta name="theme-color" content="#0d5c45">
+<script>document.documentElement.className = 'js';</script>
+<link rel="stylesheet" href="../assets/fonts.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/pages.css">
+<link rel="stylesheet" href="../assets/price.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d5c45'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ff7a2f'/%3E%3C/svg%3E">
+</head>
+<body data-page="price" data-rel="../">
+<a class="skip" href="#main">본문으로 가기</a>
+<header class="hd" id="hd">
+  <a class="logo" href="../" aria-label="빈방 첫 화면"><i aria-hidden="true"></i>빈방</a>
+  <nav class="gnb" aria-label="주요 차림"><a href="../rooms/">방 크기</a><a href="../price/" aria-current="page">값</a><a href="../how/">맡기는 법</a><a href="../no/">안 받는 짐</a><a href="../visit/">오시는 길</a></nav>
+  <button type="button" class="hd-ask" data-ask>물어보기</button>
+  <a class="cta" href="../price/#hold">방 잡기</a>
+  <button type="button" class="hd-menu" id="menu-open" aria-haspopup="dialog" aria-controls="menu"><span aria-hidden="true"></span>차림</button>
+</header>
+<dialog class="menu" id="menu" aria-label="전체 차림">
+  <div class="menu-in">
+    <div class="menu-top"><span class="logo"><i aria-hidden="true"></i>빈방</span><button type="button" class="menu-x" id="menu-close">닫기</button></div>
+    <nav aria-label="전체 차림"><ul class="menu-list"><li><a href="../">첫 화면</a></li><li><a href="../rooms/">방 크기</a></li><li><a href="../price/" aria-current="page">값</a></li><li><a href="../how/">맡기는 법</a></li><li><a href="../no/">안 받는 짐</a></li><li><a href="../visit/">오시는 길</a></li><li><a href="../ledger/">숙박부</a></li><li><a href="../faq/">자주 묻는 말</a></li><li><a href="../about/">가게 소개</a></li><li><a href="../terms/">약관</a></li></ul></nav>
+    <div class="menu-foot"><button type="button" class="btn btn-line-p" data-ask>물어보기</button><a class="btn btn-lamp" href="../price/#hold">방 잡기</a></div>
+  </div>
+</dialog>
+<main id="main">
+<section class="ph ">
+  <div class="ph-in">
+    <p class="kick">값</p>
+    <h1>짐을 적으면<br>값이 나옵니다.</h1>
+    <p class="ph-lead">셈하는 규칙은 다섯 줄이고 전부 이 쪽에 적혀 있습니다. 전화로 물어보실 일이 없게 했습니다.</p>
+  </div>
+  <div class="ph-art ph-art-box"><img src="../assets/img/box.webp" alt="뚜껑이 열린 빈 종이 상자" width="1310" height="1020"></div>
+</section>
+<section class="sec q" id="calc" aria-labelledby="calc-h">
+  <div class="sec-in">
+    <h2 class="vh" id="calc-h">값 세어 보기</h2>
+    <div class="q-grid">
+      <div class="q-in" id="q-in">
+        <form class="q-say" id="q-say">
+          <label class="q-lb" for="q-text">한 줄로 적기</label>
+          <div class="q-row"><input id="q-text" type="text" autocomplete="off" maxlength="160" placeholder="이불 두 채, 상자 6개를 여섯 달"><button type="submit" class="btn btn-ink">읽기</button></div>
+          <p class="q-read" id="q-read" aria-live="polite">짐 이름과 수, 달수를 읽습니다. 표에 없는 말은 넣지 않고 알려 드립니다.</p>
+        </form>
+        <div class="q-items">
+          <p class="q-lb" id="q-items-h">짐 고르기</p>
+          <details class="q-g" open><summary>철 지난 것<span class="q-gn" data-g="철 지난 것"></span></summary><ul>
+            <li class="q-it" data-id="duvet"><span class="q-nm"><b>겨울 이불</b><small>0.12㎥ · 4kg · 이불 가방 70×50×35cm</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="겨울 이불 하나 빼기">−</button><output class="stp-n" aria-label="겨울 이불 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="겨울 이불 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="coat"><span class="q-nm"><b>겨울옷 상자</b><small>0.07㎥ · 8kg · 리빙 박스 60L</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="겨울옷 상자 하나 빼기">−</button><output class="stp-n" aria-label="겨울옷 상자 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="겨울옷 상자 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="fan"><span class="q-nm"><b>선풍기</b><small>0.10㎥ · 5kg · 스탠드형, 세워서</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="선풍기 하나 빼기">−</button><output class="stp-n" aria-label="선풍기 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="선풍기 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="heater"><span class="q-nm"><b>전기 히터</b><small>0.08㎥ · 7kg · 등유 난로는 기름을 비워야 합니다</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="전기 히터 하나 빼기">−</button><output class="stp-n" aria-label="전기 히터 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="전기 히터 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="tree"><span class="q-nm"><b>트리 상자</b><small>0.10㎥ · 6kg · 1.5m 트리 한 그루</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="트리 상자 하나 빼기">−</button><output class="stp-n" aria-label="트리 상자 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="트리 상자 하나 더하기">+</button></span></li>
+          </ul></details><details class="q-g" open><summary>주말에 쓰는 것<span class="q-gn" data-g="주말에 쓰는 것"></span></summary><ul>
+            <li class="q-it" data-id="camp"><span class="q-nm"><b>캠핑 장비</b><small>0.45㎥ · 18kg · 텐트 · 타프 · 의자 둘 · 테이블 · 코펠 상자</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="캠핑 장비 하나 빼기">−</button><output class="stp-n" aria-label="캠핑 장비 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="캠핑 장비 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="bike"><span class="q-nm"><b>자전거</b><small>0.90㎥ · 12kg · 바퀴로 세워 두므로 바닥 1.7m가 필요합니다</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="자전거 하나 빼기">−</button><output class="stp-n" aria-label="자전거 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="자전거 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="golf"><span class="q-nm"><b>골프백</b><small>0.12㎥ · 13kg</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="골프백 하나 빼기">−</button><output class="stp-n" aria-label="골프백 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="골프백 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="ski"><span class="q-nm"><b>스키 · 보드</b><small>0.10㎥ · 9kg · 세워서 1.7m</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="스키 · 보드 하나 빼기">−</button><output class="stp-n" aria-label="스키 · 보드 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="스키 · 보드 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="guitar"><span class="q-nm"><b>기타</b><small>0.09㎥ · 5kg · 케이스에 넣어서</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="기타 하나 빼기">−</button><output class="stp-n" aria-label="기타 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="기타 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="case"><span class="q-nm"><b>여행 가방</b><small>0.11㎥ · 5kg · 28인치</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="여행 가방 하나 빼기">−</button><output class="stp-n" aria-label="여행 가방 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="여행 가방 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="tire"><span class="q-nm"><b>타이어</b><small>0.09㎥ · 10kg · 한 짝씩 셉니다</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="타이어 하나 빼기">−</button><output class="stp-n" aria-label="타이어 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="타이어 하나 더하기">+</button></span></li>
+          </ul></details><details class="q-g"><summary>살림<span class="q-gn" data-g="살림"></span></summary><ul>
+            <li class="q-it" data-id="box"><span class="q-nm"><b>상자</b><small>0.07㎥ · 12kg · 이사 상자 중형 50×40×35cm</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="상자 하나 빼기">−</button><output class="stp-n" aria-label="상자 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="상자 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="books"><span class="q-nm"><b>책 상자</b><small>0.04㎥ · 22kg · 소형 40×30×30cm, 한 개 22kg</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="책 상자 하나 빼기">−</button><output class="stp-n" aria-label="책 상자 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="책 상자 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="paper"><span class="q-nm"><b>서류 상자</b><small>0.04㎥ · 15kg</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="서류 상자 하나 빼기">−</button><output class="stp-n" aria-label="서류 상자 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="서류 상자 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="mat1"><span class="q-nm"><b>싱글 매트리스</b><small>0.40㎥ · 20kg · 100×200×20cm, 세워서</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="싱글 매트리스 하나 빼기">−</button><output class="stp-n" aria-label="싱글 매트리스 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="싱글 매트리스 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="mat2"><span class="q-nm"><b>퀸 매트리스</b><small>0.60㎥ · 30kg · 150×200×20cm, 세워서</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="퀸 매트리스 하나 빼기">−</button><output class="stp-n" aria-label="퀸 매트리스 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="퀸 매트리스 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="bed"><span class="q-nm"><b>침대 틀</b><small>0.30㎥ · 35kg · 풀어서 세운 것</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="침대 틀 하나 빼기">−</button><output class="stp-n" aria-label="침대 틀 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="침대 틀 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="desk"><span class="q-nm"><b>책상</b><small>0.55㎥ · 25kg · 120×60×75cm</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="책상 하나 빼기">−</button><output class="stp-n" aria-label="책상 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="책상 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="chair"><span class="q-nm"><b>의자</b><small>0.25㎥ · 8kg</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="의자 하나 빼기">−</button><output class="stp-n" aria-label="의자 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="의자 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="shelf"><span class="q-nm"><b>책장</b><small>0.48㎥ · 30kg · 80×30×200cm</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="책장 하나 빼기">−</button><output class="stp-n" aria-label="책장 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="책장 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="drawer"><span class="q-nm"><b>서랍장</b><small>0.30㎥ · 28kg · 3단</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="서랍장 하나 빼기">−</button><output class="stp-n" aria-label="서랍장 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="서랍장 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="rack"><span class="q-nm"><b>옷걸이 행거</b><small>0.35㎥ · 6kg · 옷을 건 채로</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="옷걸이 행거 하나 빼기">−</button><output class="stp-n" aria-label="옷걸이 행거 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="옷걸이 행거 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="fridge"><span class="q-nm"><b>작은 냉장고</b><small>0.30㎥ · 30kg · 방에 전기는 없습니다. 비우고 말려서 문을 열어 둡니다</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="작은 냉장고 하나 빼기">−</button><output class="stp-n" aria-label="작은 냉장고 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="작은 냉장고 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="washer"><span class="q-nm"><b>세탁기</b><small>0.35㎥ · 70kg · 물을 빼고</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="세탁기 하나 빼기">−</button><output class="stp-n" aria-label="세탁기 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="세탁기 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="tv"><span class="q-nm"><b>텔레비전</b><small>0.15㎥ · 18kg · 55인치, 상자에 넣어 세워서</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="텔레비전 하나 빼기">−</button><output class="stp-n" aria-label="텔레비전 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="텔레비전 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="sofa"><span class="q-nm"><b>2인 소파</b><small>1.10㎥ · 40kg · 160×85×80cm</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="2인 소파 하나 빼기">−</button><output class="stp-n" aria-label="2인 소파 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="2인 소파 하나 더하기">+</button></span></li>
+            <li class="q-it" data-id="stroller"><span class="q-nm"><b>유모차</b><small>0.25㎥ · 9kg · 접어서</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="유모차 하나 빼기">−</button><output class="stp-n" aria-label="유모차 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="유모차 하나 더하기">+</button></span></li>
+          </ul></details><details class="q-g"><summary>가게 짐<span class="q-gn" data-g="가게 짐"></span></summary><ul>
+            <li class="q-it" data-id="stock"><span class="q-nm"><b>재고 상자</b><small>0.12㎥ · 15kg · 대형 60×45×45cm</small></span><span class="stp"><button type="button" class="stp-b" data-d="-1" aria-label="재고 상자 하나 빼기">−</button><output class="stp-n" aria-label="재고 상자 수량">0</output><button type="button" class="stp-b" data-d="1" aria-label="재고 상자 하나 더하기">+</button></span></li>
+          </ul></details>
+        </div>
+        <details class="q-paste" id="q-paste-box">
+          <summary>목록 붙여넣기</summary>
+          <label class="q-sub" for="q-paste">메모장에 적어 둔 짐 목록을 한 줄에 하나씩 붙여 주십시오.</label>
+          <textarea id="q-paste" rows="5" placeholder="이불 2채&#10;상자 10개&#10;자전거"></textarea>
+          <p class="q-btns"><button type="button" class="btn btn-ink" id="q-paste-read">읽기</button><button type="button" class="btn btn-line-p" id="q-paste-ex">보기 넣기</button></p>
+          <div id="q-rows" aria-live="polite"></div>
+        </details>
+        <div class="q-stay">
+          <p class="q-lb" id="q-months-h">묵을 달수</p>
+          <p class="seg seg-p" role="group" aria-labelledby="q-months-h"><button type="button" class="seg-b" data-m="1" aria-pressed="true">1달</button><button type="button" class="seg-b" data-m="3" aria-pressed="false">3달</button><button type="button" class="seg-b" data-m="6" aria-pressed="false">6달</button><button type="button" class="seg-b" data-m="12" aria-pressed="false">12달</button><label class="q-mn"><span class="vh">달수 직접 적기</span><input id="q-months" type="number" min="1" max="36" value="1" inputmode="numeric"><span aria-hidden="true">달</span></label></p>
+          <label class="chk"><input type="checkbox" id="q-lock"><span>자물쇠를 가져옵니다(자물쇠 값 5,000원이 빠집니다)</span></label>
+        </div>
+        <p class="q-mini" id="q-mini" aria-hidden="true"><b id="q-mini-r">빈방</b><span id="q-mini-t">짐을 골라 주십시오</span></p>
+      </div>
+
+      <div class="q-side" id="q-out">
+        <p class="q-state" id="q-state"><b>임시 견적</b><span>짐을 바꾸면 바로 다시 셉니다</span></p>
+        <div class="q-card" id="q-card">
+          <p class="q-no" id="q-no">—</p>
+          <p class="q-size" id="q-size">빈방</p>
+          <p class="q-fit" id="q-fit">짐을 골라 주십시오.</p>
+          <div class="q-meter" aria-hidden="true"><i id="q-bar"></i></div>
+          <p class="q-won" id="q-won"></p>
+        </div>
+        <div class="q-alerts" id="q-alerts" aria-live="polite"></div>
+      </div>
+    </div>
+    <div class="q-more">
+        <div class="q-box" id="q-steps-box">
+          <h3>셈하는 차례</h3>
+          <ol class="q-steps" id="q-steps"></ol>
+        </div>
+        <div class="q-box">
+          <h3>견적</h3>
+          <table class="q-lines" id="q-lines"><thead><tr><th scope="col">줄</th><th scope="col">셈</th><th scope="col" class="num">값</th><th scope="col">근거</th></tr></thead><tbody></tbody><tfoot></tfoot></table>
+        </div>
+        <div class="q-box" id="q-opts-box">
+          <h3>세 가지 안</h3>
+          <div class="q-opts" id="q-opts"></div>
+        </div>
+        <form class="q-box q-hold" id="hold">
+          <h3>방 잡기</h3>
+          <div class="q-hold-f"><label for="q-name">맡기는 분<input id="q-name" type="text" autocomplete="off" maxlength="20" placeholder="적지 않아도 됩니다"></label><label for="q-date">입실 날짜<input id="q-date" type="date"></label></div>
+          <p class="q-btns"><button type="submit" class="btn btn-lamp" id="q-confirm">이 견적으로 확정</button><button type="button" class="btn btn-line-p" id="q-edit" hidden>다시 고치기</button><a class="btn btn-green" id="q-ledger" href="../ledger/" hidden>숙박부 보기 →</a></p>
+          <p class="note" id="q-hold-note">확정하면 번호가 붙고 칸이 잠깁니다. 이 브라우저에만 남고 어디로도 보내지 않습니다.</p>
+        </form>
+        <div class="q-box">
+          <h3>바꾼 기록</h3>
+          <ol class="q-log" id="q-log"><li class="q-log-0">아직 바꾼 것이 없습니다.</li></ol>
+          <p class="q-btns"><button type="button" class="btn btn-line-p" id="q-reset">전부 비우기</button></p>
+        </div>
+    </div>
+  </div>
+</section>
+<section class="sec sec-line" id="rules" aria-labelledby="rules-h">
+  <div class="sec-in">
+    <p class="kick">셈하는 규칙</p>
+    <h2 class="sec-h" id="rules-h">규칙은 다섯 줄입니다.</h2>
+    <ol class="rules">
+      <li class="rv"><b>1</b><p>짐 부피를 전부 더합니다.</p></li>
+      <li class="rv"><b>2</b><p>방 부피의 70%를 채울 수 있는 부피로 봅니다. 자주 꺼낼 짐은 50%입니다.</p></li>
+      <li class="rv"><b>3</b><p>짐이 그 안에 드는 가장 작은 방을 고릅니다.</p></li>
+      <li class="rv"><b>4</b><p>세울 수 없는 짐이 바닥의 긴 변보다 길면 한 칸 큰 방입니다.</p></li>
+      <li class="rv"><b>5</b><p>방값 × 달수에서 장기 투숙 할인을 빼고 자물쇠 값을 더합니다.</p></li>
+    </ol>
+    <div class="tbs">
+      <div>
+        <h3 class="tb-h">채울 수 있는 부피</h3>
+        <table class="tb" id="t-cap"><thead><tr><th scope="col">방</th><th scope="col">방 부피</th><th scope="col">가장 싸게(70%)</th><th scope="col">자주 꺼낼 짐(50%)</th><th scope="col">바닥의 긴 변</th></tr></thead>
+        <tbody><tr id="cap-r03"><th scope="row">0.3평</th><td data-l="방 부피">1.10㎥</td><td data-l="가장 싸게">0.77㎥</td><td data-l="자주 꺼낼 짐">0.55㎥</td><td data-l="바닥의 긴 변">1.0m</td></tr><tr id="cap-r05"><th scope="row">0.5평</th><td data-l="방 부피">3.80㎥</td><td data-l="가장 싸게">2.65㎥</td><td data-l="자주 꺼낼 짐">1.89㎥</td><td data-l="바닥의 긴 변">1.5m</td></tr><tr id="cap-r10"><th scope="row">1평</th><td data-l="방 부피">7.59㎥</td><td data-l="가장 싸게">5.31㎥</td><td data-l="자주 꺼낼 짐">3.79㎥</td><td data-l="바닥의 긴 변">2.2m</td></tr><tr id="cap-r20"><th scope="row">2평</th><td data-l="방 부피">15.18㎥</td><td data-l="가장 싸게">10.62㎥</td><td data-l="자주 꺼낼 짐">7.59㎥</td><td data-l="바닥의 긴 변">3.0m</td></tr></tbody></table>
+      </div>
+      <div>
+        <h3 class="tb-h">장기 투숙 할인표</h3>
+        <table class="tb" id="t-stay"><thead><tr><th scope="col">묵는 달수</th><th scope="col" class="num">방값에서 빼는 몫</th><th scope="col" class="num">0.5평이면 한 달</th></tr></thead>
+        <tbody><tr id="stay-1"><th scope="row">한 달씩</th><td data-l="방값에서 빼는 몫" class="num">0%</td><td data-l="0.5평이면 한 달" class="num">39,000원</td></tr><tr id="stay-3"><th scope="row">석 달 이상</th><td data-l="방값에서 빼는 몫" class="num">5%</td><td data-l="0.5평이면 한 달" class="num">37,050원</td></tr><tr id="stay-6"><th scope="row">여섯 달 이상</th><td data-l="방값에서 빼는 몫" class="num">10%</td><td data-l="0.5평이면 한 달" class="num">35,100원</td></tr><tr id="stay-12"><th scope="row">열두 달 이상</th><td data-l="방값에서 빼는 몫" class="num">15%</td><td data-l="0.5평이면 한 달" class="num">33,150원</td></tr></tbody></table>
+      </div>
+      <div>
+        <h3 class="tb-h">그 밖의 값</h3>
+        <table class="tb" id="t-etc"><thead><tr><th scope="col">항목</th><th scope="col" class="num">값</th><th scope="col">언제</th></tr></thead>
+        <tbody><tr id="etc-lock"><th scope="row">자물쇠</th><td data-l="값" class="num">5,000원</td><td data-l="언제">첫 입실 때 한 번. 가져오시면 0원</td></tr><tr><th scope="row">보증금</th><td data-l="값" class="num">0원</td><td data-l="언제">받지 않습니다</td></tr><tr><th scope="row">관리비</th><td data-l="값" class="num">0원</td><td data-l="언제">방값에 들어 있습니다</td></tr><tr><th scope="row">손수레 · 승강기</th><td data-l="값" class="num">0원</td><td data-l="언제">면회 시간 내내</td></tr></tbody></table>
+      </div>
+    </div>
+    <details class="items-all" id="t-items">
+      <summary>짐 29가지의 부피 · 무게 · 긴 변 전부 보기</summary>
+      <table class="tb"><thead><tr><th scope="col">짐</th><th scope="col" class="num">부피(한 개)</th><th scope="col" class="num">무게</th><th scope="col" class="num">긴 변</th><th scope="col">세워 둠</th><th scope="col">습기</th></tr></thead>
+      <tbody><tr><th scope="row">겨울 이불</th><td data-l="부피" class="num">0.12㎥</td><td data-l="무게" class="num">4kg</td><td data-l="긴 변" class="num">0.7m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">약합니다</td></tr><tr><th scope="row">겨울옷 상자</th><td data-l="부피" class="num">0.07㎥</td><td data-l="무게" class="num">8kg</td><td data-l="긴 변" class="num">0.6m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">약합니다</td></tr><tr><th scope="row">선풍기</th><td data-l="부피" class="num">0.10㎥</td><td data-l="무게" class="num">5kg</td><td data-l="긴 변" class="num">1.0m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">전기 히터</th><td data-l="부피" class="num">0.08㎥</td><td data-l="무게" class="num">7kg</td><td data-l="긴 변" class="num">0.7m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">트리 상자</th><td data-l="부피" class="num">0.10㎥</td><td data-l="무게" class="num">6kg</td><td data-l="긴 변" class="num">1.2m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">캠핑 장비</th><td data-l="부피" class="num">0.45㎥</td><td data-l="무게" class="num">18kg</td><td data-l="긴 변" class="num">1.2m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">자전거</th><td data-l="부피" class="num">0.90㎥</td><td data-l="무게" class="num">12kg</td><td data-l="긴 변" class="num">1.7m</td><td data-l="세워 둠">안 됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">골프백</th><td data-l="부피" class="num">0.12㎥</td><td data-l="무게" class="num">13kg</td><td data-l="긴 변" class="num">1.3m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">스키 · 보드</th><td data-l="부피" class="num">0.10㎥</td><td data-l="무게" class="num">9kg</td><td data-l="긴 변" class="num">1.7m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">기타</th><td data-l="부피" class="num">0.09㎥</td><td data-l="무게" class="num">5kg</td><td data-l="긴 변" class="num">1.1m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">약합니다</td></tr><tr><th scope="row">여행 가방</th><td data-l="부피" class="num">0.11㎥</td><td data-l="무게" class="num">5kg</td><td data-l="긴 변" class="num">0.8m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">상자</th><td data-l="부피" class="num">0.07㎥</td><td data-l="무게" class="num">12kg</td><td data-l="긴 변" class="num">0.5m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">책 상자</th><td data-l="부피" class="num">0.04㎥</td><td data-l="무게" class="num">22kg</td><td data-l="긴 변" class="num">0.4m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">약합니다</td></tr><tr><th scope="row">서류 상자</th><td data-l="부피" class="num">0.04㎥</td><td data-l="무게" class="num">15kg</td><td data-l="긴 변" class="num">0.4m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">약합니다</td></tr><tr><th scope="row">싱글 매트리스</th><td data-l="부피" class="num">0.40㎥</td><td data-l="무게" class="num">20kg</td><td data-l="긴 변" class="num">2.0m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">약합니다</td></tr><tr><th scope="row">퀸 매트리스</th><td data-l="부피" class="num">0.60㎥</td><td data-l="무게" class="num">30kg</td><td data-l="긴 변" class="num">2.0m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">약합니다</td></tr><tr><th scope="row">침대 틀</th><td data-l="부피" class="num">0.30㎥</td><td data-l="무게" class="num">35kg</td><td data-l="긴 변" class="num">2.0m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">책상</th><td data-l="부피" class="num">0.55㎥</td><td data-l="무게" class="num">25kg</td><td data-l="긴 변" class="num">1.2m</td><td data-l="세워 둠">안 됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">의자</th><td data-l="부피" class="num">0.25㎥</td><td data-l="무게" class="num">8kg</td><td data-l="긴 변" class="num">0.9m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">책장</th><td data-l="부피" class="num">0.48㎥</td><td data-l="무게" class="num">30kg</td><td data-l="긴 변" class="num">2.0m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">서랍장</th><td data-l="부피" class="num">0.30㎥</td><td data-l="무게" class="num">28kg</td><td data-l="긴 변" class="num">0.8m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">옷걸이 행거</th><td data-l="부피" class="num">0.35㎥</td><td data-l="무게" class="num">6kg</td><td data-l="긴 변" class="num">1.6m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">약합니다</td></tr><tr><th scope="row">작은 냉장고</th><td data-l="부피" class="num">0.30㎥</td><td data-l="무게" class="num">30kg</td><td data-l="긴 변" class="num">1.0m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">세탁기</th><td data-l="부피" class="num">0.35㎥</td><td data-l="무게" class="num">70kg</td><td data-l="긴 변" class="num">0.8m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">텔레비전</th><td data-l="부피" class="num">0.15㎥</td><td data-l="무게" class="num">18kg</td><td data-l="긴 변" class="num">1.4m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">약합니다</td></tr><tr><th scope="row">2인 소파</th><td data-l="부피" class="num">1.10㎥</td><td data-l="무게" class="num">40kg</td><td data-l="긴 변" class="num">1.6m</td><td data-l="세워 둠">안 됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">유모차</th><td data-l="부피" class="num">0.25㎥</td><td data-l="무게" class="num">9kg</td><td data-l="긴 변" class="num">1.0m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">타이어</th><td data-l="부피" class="num">0.09㎥</td><td data-l="무게" class="num">10kg</td><td data-l="긴 변" class="num">0.7m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">괜찮습니다</td></tr><tr><th scope="row">재고 상자</th><td data-l="부피" class="num">0.12㎥</td><td data-l="무게" class="num">15kg</td><td data-l="긴 변" class="num">0.6m</td><td data-l="세워 둠">됩니다</td><td data-l="습기">괜찮습니다</td></tr></tbody></table>
+      <p class="note">부피와 무게는 흔한 크기를 어림한 값입니다. 댁의 짐이 훨씬 크면 수량을 하나 더 넣어 주십시오.</p>
+    </details>
+  </div>
+</section>
+<section class="nx"><a href="../how/"><span class="nx-k">다음</span><span class="nx-b">맡기는 법은 네 줄<i aria-hidden="true"> →</i></span></a></section>
+</main>
+<footer class="ft">
+  <p class="ft-big" aria-hidden="true">빈방 있습니다.</p>
+  <div class="ft-in">
+    <div class="ft-col">
+      <p class="ft-h">가게</p>
+      <p>서울 마포구 빈방로7길 12<br>지하 1층부터 4층까지 한 건물</p>
+      <p>02-000-0204<br>room@binbang.example</p>
+    </div>
+    <div class="ft-col">
+      <p class="ft-h">시간</p>
+      <p>면회 매일 06:00~24:00<br>접수대 매일 10:00~19:00</p>
+      <p><button type="button" class="ft-ask" data-ask>물어보기</button></p>
+    </div>
+    <nav class="ft-col" aria-label="발 차림">
+      <p class="ft-h">쪽</p>
+      <ul class="ft-nav"><li><a href="../rooms/">방 크기</a></li><li><a href="../price/">값</a></li><li><a href="../how/">맡기는 법</a></li><li><a href="../no/">안 받는 짐</a></li><li><a href="../visit/">오시는 길</a></li><li><a href="../ledger/">숙박부</a></li><li><a href="../faq/">자주 묻는 말</a></li><li><a href="../about/">가게 소개</a></li><li><a href="../terms/">약관</a></li></ul>
+    </nav>
+  </div>
+  <p class="ft-note">빈방은 지어낸 가게입니다. 주소 · 전화번호 · 값 · 호수판은 모두 지어낸 것이고, 이 사이트는 아무것도 받거나 보내지 않습니다. 사진은 <a href="https://unsplash.com/ko" rel="noopener">Unsplash</a>에서 받았고 출처는 <a href="../about/#credits">가게 소개</a>에 적었습니다. 글꼴은 Gothic A1(SIL OFL)입니다.</p>
+</footer>
+<dialog class="ask" id="ask" aria-labelledby="ask-h">
+  <div class="ask-in">
+    <div class="ask-top"><h2 id="ask-h">물어보기</h2><button type="button" class="ask-x" id="ask-close">닫기</button></div>
+    <p class="ask-note">방 크기표 · 값표 · 약관에서 찾아 답합니다. 표에 없는 것은 모른다고 답합니다. 사람이나 AI가 쓰는 답이 아닙니다.</p>
+    <div class="ask-log" id="ask-log" aria-live="polite"></div>
+    <div class="ask-eg" id="ask-eg"><button type="button">이불 두 채랑 상자 6개 얼마입니까</button><button type="button">밤에도 꺼낼 수 있습니까</button><button type="button">김치 맡겨도 됩니까</button></div>
+    <form class="ask-form" id="ask-form"><label class="vh" for="ask-q">물음</label><input id="ask-q" name="q" type="text" autocomplete="off" placeholder="맡길 짐이나 궁금한 것을 적어 주십시오" maxlength="120"><button type="submit" class="btn btn-ink">묻기</button></form>
+  </div>
+</dialog>
+<script src="../assets/data.js"></script>
+<script src="../assets/calc.js"></script>
+<script src="../assets/site.js"></script>
+<script src="../assets/price.js"></script>
+<script src="../assets/tour.js"></script>
+</body>
+</html>

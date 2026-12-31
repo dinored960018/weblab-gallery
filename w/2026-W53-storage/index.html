@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>빈방 — 짐이 묵는 동네 창고</title>
+<meta name="description" content="겨울 이불 · 캠핑 장비 · 이삿짐이 묵는 동네 짐 보관 창고 빈방입니다. 짐을 고르면 방 크기와 한 달 값이 바로 나옵니다.">
+<meta name="theme-color" content="#0d5c45">
+<script>document.documentElement.className = 'js';</script>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/home.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d5c45'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ff7a2f'/%3E%3C/svg%3E">
+</head>
+<body data-page="home" data-rel="">
+<a class="skip" href="#main">본문으로 가기</a>
+<header class="hd hd-home" id="hd">
+  <a class="logo" href="./" aria-label="빈방 첫 화면"><i aria-hidden="true"></i>빈방</a>
+  <nav class="gnb" aria-label="주요 차림"><a href="rooms/">방 크기</a><a href="price/">값</a><a href="how/">맡기는 법</a><a href="no/">안 받는 짐</a><a href="visit/">오시는 길</a></nav>
+  <button type="button" class="hd-ask" data-ask>물어보기</button>
+  <a class="cta" href="price/#hold">방 잡기</a>
+  <button type="button" class="hd-menu" id="menu-open" aria-haspopup="dialog" aria-controls="menu"><span aria-hidden="true"></span>차림</button>
+</header>
+<dialog class="menu" id="menu" aria-label="전체 차림">
+  <div class="menu-in">
+    <div class="menu-top"><span class="logo"><i aria-hidden="true"></i>빈방</span><button type="button" class="menu-x" id="menu-close">닫기</button></div>
+    <nav aria-label="전체 차림"><ul class="menu-list"><li><a href="./" aria-current="page">첫 화면</a></li><li><a href="rooms/">방 크기</a></li><li><a href="price/">값</a></li><li><a href="how/">맡기는 법</a></li><li><a href="no/">안 받는 짐</a></li><li><a href="visit/">오시는 길</a></li><li><a href="ledger/">숙박부</a></li><li><a href="faq/">자주 묻는 말</a></li><li><a href="about/">가게 소개</a></li><li><a href="terms/">약관</a></li></ul></nav>
+    <div class="menu-foot"><button type="button" class="btn btn-line-p" data-ask>물어보기</button><a class="btn btn-lamp" href="price/#hold">방 잡기</a></div>
+  </div>
+</dialog>
+<main id="main">
+<section class="hero" id="top">
+  <div class="hero-in">
+    <p class="kick">짐이 묵는 동네 창고, 빈방입니다.</p>
+    <h1><span>빈방</span><span>있습니다.</span></h1>
+    <p class="sub">투숙객은 짐뿐입니다.<br>댁에는 방이 하나 늘어납니다.</p>
+    <p class="tag" id="h-tag"><span id="h-no">204호</span><b id="h-size">0.5평</b><em id="h-vac">● 비어 있음</em></p>
+    <div class="hbox"><img src="assets/img/box.webp" alt="뚜껑이 열린 빈 종이 상자" width="1310" height="1020"></div>
+  </div>
+  <div class="bar" id="h-bar">
+    <div class="bar-pick" role="group" aria-labelledby="h-lb"><p class="lb" id="h-lb">무엇이 묵습니까</p><div class="chips"><button type="button" class="chip" data-q="q-duvet" aria-pressed="true">겨울 이불</button><button type="button" class="chip" data-q="q-camp" aria-pressed="true">캠핑 장비</button><button type="button" class="chip" data-q="q-fan" aria-pressed="false">선풍기</button><button type="button" class="chip" data-q="q-bike" aria-pressed="false">자전거</button><button type="button" class="chip" data-q="q-box" aria-pressed="true">상자 6개</button></div></div>
+    <div class="res"><p class="res-t" aria-live="polite"><small id="h-say">0.5평이면 됩니다 · 오늘 입실</small><b id="h-price">월 39,000원</b></p><a class="go" id="h-go" href="price/">이 방 잡기 →</a></div>
+  </div>
+</section>
+<section class="fill" id="fill" aria-labelledby="fill-h">
+  <div class="fill-pin">
+    <h2 class="kick fill-h" id="fill-h">짐이 늘면 방이 커집니다</h2>
+    <ol class="fill-steps">
+      <li class="fs is-on" data-i="0">
+        <p class="fs-size"><b>0.3</b>평</p>
+        <p class="fs-line">선풍기는 겨울 내내<br>0.3평에 묵습니다.</p>
+        <p class="fs-meta"><span>B03호 · 지하 1층 사물함</span><span>방의 49%가 찹니다</span><strong>월 25,000원</strong></p>
+      </li>
+      <li class="fs" data-i="1">
+        <p class="fs-size"><b>0.5</b>평</p>
+        <p class="fs-line">캠핑 장비는<br>주말에만 퇴실합니다.</p>
+        <p class="fs-meta"><span>204호 · 2층 작은방</span><span>방의 46%가 찹니다</span><strong>월 39,000원</strong></p>
+      </li>
+      <li class="fs" data-i="2">
+        <p class="fs-size"><b>1</b>평</p>
+        <p class="fs-line">자전거도<br>방을 잡습니다.</p>
+        <p class="fs-meta"><span>305호 · 3층 큰방</span><span>방의 44%가 찹니다</span><strong>월 69,000원</strong></p>
+      </li>
+      <li class="fs" data-i="3">
+        <p class="fs-size"><b>2</b>평</p>
+        <p class="fs-line">이사 날짜가 안 맞으면<br>살림이 통째로 묵습니다.</p>
+        <p class="fs-meta"><span>402호 · 4층 특실</span><span>방의 64%가 찹니다</span><strong>월 119,000원</strong></p>
+      </li>
+    </ol>
+    <div class="fill-art" aria-hidden="true">
+      <img src="assets/img/box.webp" alt="" width="1310" height="1020" class="fill-box" loading="lazy" decoding="async">
+      <img class="it" data-s="0" src="assets/img/i-fan.webp" alt="" width="635" height="900" loading="lazy" decoding="async" style="--l:31%;--b:19%;--w:16%;--fx:8vw;--fy:-100vh;--fr:-14deg">
+      <img class="it" data-s="0" src="assets/img/i-cube.webp" alt="" width="800" height="706" loading="lazy" decoding="async" style="--l:48%;--b:18%;--w:16%;--fx:60vw;--fy:-60vh;--fr:12deg">
+      <img class="it" data-s="0" src="assets/img/i-twobox.webp" alt="" width="520" height="800" loading="lazy" decoding="async" style="--l:62%;--b:19%;--w:11%;--fx:90vw;--fy:-20vh;--fr:10deg">
+      <img class="it" data-s="0" src="assets/img/i-flat.webp" alt="" width="800" height="450" loading="lazy" decoding="async" style="--l:47.5%;--b:35.5%;--w:16%;--fx:10vw;--fy:-90vh;--fr:-8deg">
+      <img class="it" data-s="1" src="assets/img/i-duvet.webp" alt="" width="880" height="900" loading="lazy" decoding="async" style="--l:33%;--b:8%;--w:22%;--fx:-4vw;--fy:90vh;--fr:-10deg">
+      <img class="it" data-s="1" src="assets/img/i-pack.webp" alt="" width="900" height="793" loading="lazy" decoding="async" style="--l:57%;--b:6%;--w:19%;--fx:80vw;--fy:50vh;--fr:12deg">
+      <img class="it" data-s="2" src="assets/img/i-bike.webp" alt="" width="705" height="486" loading="lazy" decoding="async" style="--l:-16%;--b:-25%;--w:58%;--fx:-6vw;--fy:70vh;--fr:-6deg">
+      <img class="it" data-s="2" src="assets/img/i-cases.webp" alt="" width="519" height="548" loading="lazy" decoding="async" style="--l:73%;--b:-25%;--w:21%;--fx:60vw;--fy:20vh;--fr:8deg">
+      <img class="it" data-s="3" src="assets/img/i-chair.webp" alt="" width="437" height="800" loading="lazy" decoding="async" style="--l:43.5%;--b:-25%;--w:14%;--fx:0vw;--fy:60vh;--fr:10deg">
+      <img class="it" data-s="3" src="assets/img/i-books.webp" alt="" width="654" height="800" loading="lazy" decoding="async" style="--l:58%;--b:-25%;--w:15%;--fx:20vw;--fy:60vh;--fr:-8deg">
+      <img class="it" data-s="3" src="assets/img/i-pillow.webp" alt="" width="1000" height="740" loading="lazy" decoding="async" style="--l:-39%;--b:-25%;--w:21%;--fx:-6vw;--fy:60vh;--fr:8deg">
+      <img class="it" data-s="3" src="assets/img/i-board.webp" alt="" width="318" height="900" loading="lazy" decoding="async" style="--l:84%;--b:-9%;--w:8.5%;--fx:60vw;--fy:-40vh;--fr:14deg">
+    </div>
+    <p class="fill-dots" aria-hidden="true"><i class="is-on">0.3평</i><i>0.5평</i><i>1평</i><i>2평</i></p>
+    <a class="fill-go" href="rooms/">방 크기 네 가지 보기 →</a>
+  </div>
+</section>
+<section class="hall" id="hall" aria-labelledby="hall-h">
+  <div class="hall-pin">
+    <div class="hall-ph"><img src="assets/img/corridor.webp" alt="초록 방문이 양쪽으로 늘어선 창고 복도" width="1360" height="1067" loading="lazy" decoding="async"></div>
+    <div class="hall-card">
+      <p class="kick">지금 호수판</p>
+      <h2 id="hall-h"><span class="hall-n">8</span><span class="hall-t">빈방이<br>여덟입니다.</span></h2>
+      <p class="hall-d">방 31개 가운데 8개가 비었습니다. 불 켜진 호수가 빈방입니다.</p>
+      <div class="hall-board">
+        <div class="hb-row"><p class="hb-f"><b>4층</b>2평</p><ul><li class="x"><span>401</span><em>투숙 중</em></li><li class="v"><span>402</span><em>빈방</em></li><li class="x"><span>403</span><em>투숙 중</em></li></ul></div>
+        <div class="hb-row"><p class="hb-f"><b>3층</b>1평</p><ul><li class="x"><span>301</span><em>투숙 중</em></li><li class="x"><span>302</span><em>투숙 중</em></li><li class="x"><span>303</span><em>투숙 중</em></li><li class="x"><span>304</span><em>투숙 중</em></li><li class="v"><span>305</span><em>빈방</em></li><li class="x"><span>306</span><em>투숙 중</em></li></ul></div>
+        <div class="hb-row"><p class="hb-f"><b>2층</b>0.5평</p><ul><li class="x"><span>201</span><em>투숙 중</em></li><li class="x"><span>202</span><em>투숙 중</em></li><li class="x"><span>203</span><em>투숙 중</em></li><li class="v"><span>204</span><em>빈방</em></li><li class="x"><span>205</span><em>투숙 중</em></li><li class="x"><span>206</span><em>투숙 중</em></li><li class="x"><span>207</span><em>투숙 중</em></li><li class="x"><span>208</span><em>투숙 중</em></li><li class="v"><span>209</span><em>빈방</em></li><li class="x"><span>210</span><em>투숙 중</em></li></ul></div>
+        <div class="hb-row"><p class="hb-f"><b>지하 1층</b>0.3평</p><ul><li class="x"><span>B01</span><em>투숙 중</em></li><li class="x"><span>B02</span><em>투숙 중</em></li><li class="v"><span>B03</span><em>빈방</em></li><li class="x"><span>B04</span><em>투숙 중</em></li><li class="x"><span>B05</span><em>투숙 중</em></li><li class="x"><span>B06</span><em>투숙 중</em></li><li class="v"><span>B07</span><em>빈방</em></li><li class="v"><span>B08</span><em>빈방</em></li><li class="x"><span>B09</span><em>투숙 중</em></li><li class="x"><span>B10</span><em>투숙 중</em></li><li class="v"><span>B11</span><em>빈방</em></li><li class="x"><span>B12</span><em>투숙 중</em></li></ul></div>
+      </div>
+      <a class="btn btn-lamp" href="rooms/#board">빈방 골라 잡기 →</a>
+    </div>
+  </div>
+</section>
+<section class="tariff" id="tariff" aria-labelledby="tariff-h">
+  <div class="tariff-in">
+    <div class="tariff-hd">
+      <p class="kick">값</p>
+      <h2 id="tariff-h">방값은<br>네 줄입니다.</h2>
+      <p class="tariff-d">보증금도 관리비도 없습니다. 첫 달에 자물쇠 값 5,000원이 한 번 붙습니다.</p>
+    </div>
+    <ul class="tariff-list">
+      <li class="rv"><a href="rooms/#row-r03">
+        <span class="tf-name"><b>0.3평</b>사물함</span>
+        <span class="tf-fit">이불 두 채와 상자 넷<small>1.0 × 1.0 × 1.1m · 지하 1층</small></span>
+        <span class="tf-vac"><i aria-hidden="true"></i>빈방 4</span>
+        <span class="tf-won"><small>월</small> 25,000원</span>
+      </a></li>
+      <li class="rv"><a href="rooms/#row-r05">
+        <span class="tf-name"><b>0.5평</b>작은방</span>
+        <span class="tf-fit">철 지난 살림 한 벌<small>1.1 × 1.5 × 2.3m · 2층</small></span>
+        <span class="tf-vac"><i aria-hidden="true"></i>빈방 2</span>
+        <span class="tf-won"><small>월</small> 39,000원</span>
+      </a></li>
+      <li class="rv"><a href="rooms/#row-r10">
+        <span class="tf-name"><b>1평</b>큰방</span>
+        <span class="tf-fit">원룸 한 칸의 짐<small>1.5 × 2.2 × 2.3m · 3층</small></span>
+        <span class="tf-vac"><i aria-hidden="true"></i>빈방 1</span>
+        <span class="tf-won"><small>월</small> 69,000원</span>
+      </a></li>
+      <li class="rv"><a href="rooms/#row-r20">
+        <span class="tf-name"><b>2평</b>특실</span>
+        <span class="tf-fit">투룸 살림이 통째로<small>2.2 × 3.0 × 2.3m · 4층</small></span>
+        <span class="tf-vac"><i aria-hidden="true"></i>빈방 1</span>
+        <span class="tf-won"><small>월</small> 119,000원</span>
+      </a></li>
+    </ul>
+    <div class="tariff-stay">
+      <p class="tariff-stay-h">오래 묵으면 방값이 내려갑니다.</p>
+      <ul><li class="rv"><b>5%</b><span>석 달 이상</span></li><li class="rv"><b>10%</b><span>여섯 달 이상</span></li><li class="rv"><b>15%</b><span>열두 달 이상</span></li></ul>
+      <a class="btn btn-green" href="price/">내 짐으로 세어 보기 →</a>
+    </div>
+  </div>
+</section>
+<section class="film" id="how" aria-labelledby="film-h">
+  <div class="film-pin">
+    <div class="film-hd"><h2 class="kick" id="film-h">맡기는 법 네 줄</h2><p class="film-count" aria-hidden="true"><b id="film-n">1</b> / 4</p></div>
+    <ol class="film-track" id="film-track">
+      <li class="film-cell">
+        <div class="film-ph"><img src="assets/img/shelf.webp" alt="선반에 놓인 종이 상자 네 개" width="1067" height="1600" loading="lazy" decoding="async"></div>
+        <div class="film-tx">
+          <p class="film-no" aria-hidden="true">1</p>
+          <p class="film-name">방 고르기</p>
+          <h3>상자가 몇 개인지만 세어 오십시오.</h3>
+          <p class="film-d">짐을 고르거나 한 줄로 적으면 가장 작은 방과 한 달 값이 바로 나옵니다.</p>
+        </div>
+      </li>
+      <li class="film-cell">
+        <div class="film-ph"><img src="assets/img/corridor2.webp" alt="양쪽으로 방문이 늘어선 창고 복도" width="1200" height="1344" loading="lazy" decoding="async"></div>
+        <div class="film-tx">
+          <p class="film-no" aria-hidden="true">2</p>
+          <p class="film-name">입실</p>
+          <h3>오늘 짐을 들이셔도 됩니다.</h3>
+          <p class="film-d">접수대에서 숙박부를 쓰고 호수를 받습니다. 손수레와 승강기는 그냥 쓰시면 됩니다.</p>
+        </div>
+      </li>
+      <li class="film-cell">
+        <div class="film-ph"><img src="assets/img/key.webp" alt="열쇠 꾸러미를 든 손" width="1600" height="1067" loading="lazy" decoding="async"></div>
+        <div class="film-tx">
+          <p class="film-no" aria-hidden="true">3</p>
+          <p class="film-name">면회</p>
+          <h3>열쇠는 손님만 갖습니다.</h3>
+          <p class="film-d">아침 6시부터 밤 12시까지 매일 오실 수 있습니다. 현관은 번호로, 방은 손님 자물쇠로 엽니다.</p>
+        </div>
+      </li>
+      <li class="film-cell">
+        <div class="film-ph"><img src="assets/img/emptyroom.webp" alt="짐을 다 뺀 빈방" width="1600" height="1067" loading="lazy" decoding="async"></div>
+        <div class="film-tx">
+          <p class="film-no" aria-hidden="true">4</p>
+          <p class="film-name">퇴실</p>
+          <h3>방을 비우면 끝입니다.</h3>
+          <p class="film-d">이레 전에만 알려 주십시오. 자물쇠를 풀면 퇴실이고, 남은 날의 방값은 날짜로 나눠 돌려 드립니다.</p>
+        </div>
+      </li>
+    </ol>
+    <a class="film-go" href="how/">짐 싸는 법까지 보기 →</a>
+  </div>
+</section>
+<section class="ban" id="ban" aria-labelledby="ban-h">
+  <div class="ban-pin">
+    <div class="ban-hd"><p class="kick">안 받는 손님</p><h2 id="ban-h">이 손님은<br>돌려보냅니다.</h2></div>
+    <ol class="ban-list">
+      <li class="bn is-on" data-i="0">
+        <p class="bn-big" aria-hidden="true"><span>음식</span></p>
+        <div class="bn-tx"><h3>먹는 것</h3><p class="bn-why">벌레가 따라 묵습니다.</p><p class="bn-eg">쌀 · 김치 · 과일 · 반려동물 사료 · 뜯은 술</p></div>
+      </li>
+      <li class="bn" data-i="1">
+        <p class="bn-big" aria-hidden="true"><span>동물</span></p>
+        <div class="bn-tx"><h3>살아 있는 것</h3><p class="bn-why">물도 밥도 드릴 수 없습니다.</p><p class="bn-eg">반려동물 · 물고기 · 곤충 · 화분도 받지 않습니다</p></div>
+      </li>
+      <li class="bn" data-i="2">
+        <p class="bn-big" aria-hidden="true"><span>가스</span></p>
+        <div class="bn-tx"><h3>불붙는 것</h3><p class="bn-why">옆방까지 위험합니다.</p><p class="bn-eg">부탄가스 · 휘발유 · 등유 · 시너 · 페인트 · 폭죽 · 번개탄</p></div>
+      </li>
+      <li class="bn" data-i="3">
+        <p class="bn-big" aria-hidden="true"><span>냄새</span></p>
+        <div class="bn-tx"><h3>냄새나고 젖은 것</h3><p class="bn-why">벽을 넘어 옆방에 뱁니다.</p><p class="bn-eg">젖은 텐트 · 안 빤 이불 · 음식물 묻은 그릇 · 비료</p></div>
+      </li>
+      <li class="bn" data-i="4">
+        <p class="bn-big" aria-hidden="true"><span>현금</span></p>
+        <div class="bn-tx"><h3>값을 매길 수 없는 것</h3><p class="bn-why">잃어버리면 물어 드릴 수가 없습니다.</p><p class="bn-eg">현금 · 귀금속 · 통장 · 인감 · 유가 증권 · 유골함</p></div>
+      </li>
+      <li class="bn" data-i="5">
+        <p class="bn-big" aria-hidden="true"><span>장물</span></p>
+        <div class="bn-tx"><h3>법이 막는 것</h3><p class="bn-why">경찰이 면회를 옵니다.</p><p class="bn-eg">훔친 물건 · 총포 · 도검 · 마약류 · 남의 물건</p></div>
+      </li>
+    </ol>
+    <p class="ban-idx" aria-hidden="true"><i class="is-on">음식</i><i>동물</i><i>가스</i><i>냄새</i><i>현금</i><i>장물</i></p>
+    <a class="ban-go" href="no/">내 짐이 되는지 적어 보기 →</a>
+  </div>
+</section>
+<section class="gain" id="gain" aria-labelledby="gain-h">
+  <div class="gain-pin">
+    <div class="gain-ph" id="gain-ph"><img src="assets/img/sun.webp" alt="짐을 다 뺀 방에 창으로 볕이 드는 모습" width="1600" height="1067" loading="lazy" decoding="async"></div>
+    <div class="gain-card">
+      <p class="kick">짐이 나간 자리</p>
+      <h2 id="gain-h">댁에는 방이<br>하나 늘어납니다.</h2>
+      <p>한 평 늘리자고 이사하지 않으셔도 됩니다. 1평 방이 한 달 69,000원입니다.</p>
+    </div>
+  </div>
+</section>
+<section class="come" id="come" aria-labelledby="come-h">
+  <div class="come-ph"><img src="assets/img/alley.webp" alt="전봇대와 낮은 건물이 이어진 동네 골목" width="991" height="1600" loading="lazy" decoding="async"></div>
+  <div class="come-tx">
+    <p class="kick">면회 시간</p>
+    <h2 id="come-h">면회는<br>밤 열두 시까지.</h2>
+    <p class="come-d">짐이 보고 싶으면 아침 여섯 시부터 오십시오. 예약도 직원도 필요 없습니다.</p>
+    <dl class="come-dl"><div class="rv"><dt>면회(짐 넣고 빼기)</dt><dd><b>매일 06:00~24:00</b>현관 번호를 누르고 들어옵니다</dd></div><div class="rv"><dt>접수대</dt><dd><b>매일 10:00~19:00</b>입실 · 퇴실 · 방 바꾸기</dd></div><div class="rv"><dt>짐 내리는 자리</dt><dd><b>건물 앞 한 칸, 30분까지</b>1톤 트럭까지 댈 수 있습니다</dd></div></dl>
+    <p class="come-addr">서울 마포구 빈방로7길 12</p>
+    <a class="btn btn-lamp" href="visit/">오시는 길 →</a>
+  </div>
+</section>
+<section class="end" id="end" aria-labelledby="end-h">
+  <div class="end-art" aria-hidden="true"><img src="assets/img/box.webp" alt="" width="1310" height="1020" class="end-box" loading="lazy" decoding="async"><p class="tag end-tag"><span>204호</span><b>0.5평</b><em>● 비어 있음</em></p></div>
+  <div class="end-tx">
+    <h2 id="end-h"><span>빈방</span><span>있습니다.</span></h2>
+    <p>투숙객은 짐뿐입니다. 오늘 입실하실 수 있습니다.</p>
+    <p class="end-btns"><a class="btn btn-lamp btn-xl" href="price/#hold">방 잡기</a><button type="button" class="btn btn-line btn-xl" data-ask>물어보기</button></p>
+  </div>
+</section>
+</main>
+<footer class="ft">
+  <p class="ft-big" aria-hidden="true">빈방 있습니다.</p>
+  <div class="ft-in">
+    <div class="ft-col">
+      <p class="ft-h">가게</p>
+      <p>서울 마포구 빈방로7길 12<br>지하 1층부터 4층까지 한 건물</p>
+      <p>02-000-0204<br>room@binbang.example</p>
+    </div>
+    <div class="ft-col">
+      <p class="ft-h">시간</p>
+      <p>면회 매일 06:00~24:00<br>접수대 매일 10:00~19:00</p>
+      <p><button type="button" class="ft-ask" data-ask>물어보기</button></p>
+    </div>
+    <nav class="ft-col" aria-label="발 차림">
+      <p class="ft-h">쪽</p>
+      <ul class="ft-nav"><li><a href="rooms/">방 크기</a></li><li><a href="price/">값</a></li><li><a href="how/">맡기는 법</a></li><li><a href="no/">안 받는 짐</a></li><li><a href="visit/">오시는 길</a></li><li><a href="ledger/">숙박부</a></li><li><a href="faq/">자주 묻는 말</a></li><li><a href="about/">가게 소개</a></li><li><a href="terms/">약관</a></li></ul>
+    </nav>
+  </div>
+  <p class="ft-note">빈방은 지어낸 가게입니다. 주소 · 전화번호 · 값 · 호수판은 모두 지어낸 것이고, 이 사이트는 아무것도 받거나 보내지 않습니다. 사진은 <a href="https://unsplash.com/ko" rel="noopener">Unsplash</a>에서 받았고 출처는 <a href="about/#credits">가게 소개</a>에 적었습니다. 글꼴은 Gothic A1(SIL OFL)입니다.</p>
+</footer>
+<dialog class="ask" id="ask" aria-labelledby="ask-h">
+  <div class="ask-in">
+    <div class="ask-top"><h2 id="ask-h">물어보기</h2><button type="button" class="ask-x" id="ask-close">닫기</button></div>
+    <p class="ask-note">방 크기표 · 값표 · 약관에서 찾아 답합니다. 표에 없는 것은 모른다고 답합니다. 사람이나 AI가 쓰는 답이 아닙니다.</p>
+    <div class="ask-log" id="ask-log" aria-live="polite"></div>
+    <div class="ask-eg" id="ask-eg"><button type="button">이불 두 채랑 상자 6개 얼마입니까</button><button type="button">밤에도 꺼낼 수 있습니까</button><button type="button">김치 맡겨도 됩니까</button></div>
+    <form class="ask-form" id="ask-form"><label class="vh" for="ask-q">물음</label><input id="ask-q" name="q" type="text" autocomplete="off" placeholder="맡길 짐이나 궁금한 것을 적어 주십시오" maxlength="120"><button type="submit" class="btn btn-ink">묻기</button></form>
+  </div>
+</dialog>
+<script src="assets/data.js"></script>
+<script src="assets/calc.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/home.js"></script>
+<script src="assets/tour.js"></script>
+</body>
+</html>

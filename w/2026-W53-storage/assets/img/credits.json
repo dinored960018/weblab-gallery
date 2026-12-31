@@ -1,0 +1,209 @@
+[
+ {
+  "file": "box.webp",
+  "source": "시안(refs/comp/box.png) — 스톡 사진 cardboard-01 에서 배경을 딴 것",
+  "page": "https://unsplash.com/photos/brown-cardboard-box-DcoB_NoNl6U",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "배경을 따고 줄임",
+  "use": "빈 상자(첫 화면 · 짐 드는 장면 · 끝 장면 · 없는 쪽)"
+ },
+ {
+  "file": "i-duvet.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/white-and-blue-knit-textile-53BjYSxca5g",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "배경을 따고 줄임",
+  "use": "개어 놓은 이불 더미"
+ },
+ {
+  "file": "i-fan.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/white-desk-fan-7p8cFwM0Y1s",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "배경을 따고 줄임",
+  "use": "선풍기"
+ },
+ {
+  "file": "i-pack.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/green-and-black-backpack-on-brown-wooden-log-9aZ3T1q83CM",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "배경을 따고 줄임 · 가방 앞 상표를 옆 천으로 덮음",
+  "use": "캠핑 배낭"
+ },
+ {
+  "file": "i-bike.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/brown-cruiser-bike-MxVSPZ_OKic",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "배경을 따고 줄임 · 자전거만 잘라 씀 · 가방의 상표를 옆 천으로 덮음 · 바퀴 안에 남은 길바닥을 지우고 살을 다시 그음",
+  "use": "자전거"
+ },
+ {
+  "file": "i-cube.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/a-brown-box-with-a-white-background-bYhDEWgqYLM",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "배경을 따고 줄임",
+  "use": "닫은 상자"
+ },
+ {
+  "file": "i-twobox.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/gray-cardboard-box-on-white-table-GiZ7JKT30Rk",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "배경을 따고 줄임",
+  "use": "상자 두 개"
+ },
+ {
+  "file": "i-flat.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/brown-cardboard-box-on-white-surface-3l19r5EOZaw",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "배경을 따고 줄임",
+  "use": "납작한 상자"
+ },
+ {
+  "file": "i-cases.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/black-and-gray-metal-bench-vXduK0SeYjU",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "배경을 따고 줄임 · 가방 이름판의 상표 글자를 덮음",
+  "use": "여행 가방 두 개"
+ },
+ {
+  "file": "i-chair.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/a-blue-chair-with-a-woven-seat-pad-TSrlAWs0q_Y",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "배경을 따고 줄임",
+  "use": "의자"
+ },
+ {
+  "file": "i-books.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/stack-of-books-on-white-table-FSLWtjqMa0c",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "배경을 따고 줄임",
+  "use": "책 더미"
+ },
+ {
+  "file": "i-pillow.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/a-stack-of-pillows-sitting-on-top-of-a-wooden-table-cqYHy3WI1Vw",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "배경을 따고 줄임",
+  "use": "베개 세 개"
+ },
+ {
+  "file": "i-board.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/white-snowboard-with-pink-bindings-W_EsaMjsy_Y",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "배경을 따고 줄임",
+  "use": "스노보드"
+ },
+ {
+  "file": "corridor.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/storage-unit-hallway-with-green-doors-jRd54xPFbRY",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "가장자리를 자르고 줄임",
+  "use": "문이 늘어선 복도"
+ },
+ {
+  "file": "corridor2.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/a-hallway-with-metal-walls--6I0fI1MqZk",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "가장자리를 자르고 줄임",
+  "use": "복도 끝"
+ },
+ {
+  "file": "boxroom.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/a-room-filled-with-lots-of-boxes-and-plants-j7vbBmTHmjY",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "줄임",
+  "use": "상자가 쌓인 방"
+ },
+ {
+  "file": "emptyroom.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/an-empty-room-with-hard-wood-floors-and-white-walls-OFzyANwBIwM",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "줄임",
+  "use": "비운 방"
+ },
+ {
+  "file": "lock.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/black-framed-eyeglasses-on-white-surface-ZnCMPhgAVL4",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "줄임",
+  "use": "자물쇠를 채운 문"
+ },
+ {
+  "file": "key.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/a-person-holding-a-bunch-of-keys-in-their-hand-Ebj87ehFNNU",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "줄임",
+  "use": "열쇠"
+ },
+ {
+  "file": "alley.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/motorcycle-on-narrow-city-street-PTaiZ2REsN4",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "줄임",
+  "use": "동네 골목"
+ },
+ {
+  "file": "shelf.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/a-plant-in-a-cardboard-box-on-a-shelf-5w0ZbF8P5-4",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "줄임",
+  "use": "선반 위 상자"
+ },
+ {
+  "file": "coats.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/brown-and-white-coat-hanged-on-rack-my5cwTzhmNI",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "줄임",
+  "use": "옷걸이에 걸린 겨울옷"
+ },
+ {
+  "file": "sun.webp",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/empty-room-with-wooden-floor-and-large-window-4YhNRgL59Fc",
+  "author": "",
+  "license": "Unsplash License",
+  "edit": "줄임",
+  "use": "볕 드는 빈방"
+ }
+]
