@@ -1,247 +1,125 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>사람정류장 — 전세버스 대절</title>
-<meta name="description" content="버스가 사람을 기다리는 서비스, 사람정류장입니다. 출발 20분 전부터 타는 곳에 서 있습니다. 25 · 28 · 45인승, 서울 · 경기 · 인천 출발.">
-<meta name="robots" content="noindex">
-<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/NanumSquareNeo-dEb.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
+<title>사람정류장 | 전세버스 대절</title>
+<meta name="description" content="버스가 사람을 기다리는 서비스, 사람정류장입니다. 전세버스 대절. 출발 20분 전에 탑승지에 도착합니다. 서울 · 경기 · 인천 출발.">
+<link rel="icon" type="image/svg+xml" href="assets/seat-icon.svg">
+<link rel="preload" href="assets/img/coach.jpg" imagesrcset="assets/img/coach.jpg 1920w, assets/img/coach-2x.jpg 2480w" imagesizes="80vw" as="image">
+<link rel="stylesheet" href="assets/seat.css">
 </head>
-<body class="home" data-page="home" data-rel="">
-<a class="skip" href="#main">본문으로 건너뛰기</a>
-<main id="main" tabindex="-1">
-<div class="top"><div class="sign">
-<header class="bar">
-  <a class="logo" href="./" aria-label="사람정류장 처음으로"><svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15.5" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="17" cy="12" r="3.6" fill="currentColor"/><path d="M10.6 26.4v-4.2a6.4 6.4 0 0 1 12.8 0v4.2z" fill="currentColor"/></svg><span>사람정류장</span></a>
-  <nav class="nav" id="nav" aria-label="주 메뉴">
-    <a href="fleet/">차량</a><a href="price/">요금</a><a href="area/">출발 지역</a><a href="guide/">이용 안내</a><a href="promise/">20분 약속</a>
-    <a class="nav-more" href="use/">쓰임별 일정</a><a class="nav-more" href="faq/">자주 묻는 질문</a><a class="nav-more" href="about/">회사 소개</a>
-    <a class="nav-q nm" href="quote/">견적</a>
-    <button class="nav-ask" type="button" data-dock aria-haspopup="dialog">물어보기</button>
+<body class="home loading" data-rel="">
+<header class="frame">
+  <p class="frame__title">전세버스 대절</p>
+  <nav class="frame__links" aria-label="안내">
+    <a href="price/">요금</a><a href="guide/">이용 안내</a><a href="about/">소개</a><a href="tel:0200000740">02-0000-0740</a>
   </nav>
-  <button class="ask" type="button" data-dock aria-haspopup="dialog">물어보기</button>
-  <a class="tel" href="tel:0200000740"><small>전화 견적</small><b>02-0000-0740</b></a>
-  <button class="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="메뉴 열기"><i></i><i></i><i></i></button>
+
+  <form class="trip" aria-label="예매">
+    <div class="trip__cell">
+      <span class="trip__k">언제</span>
+      <span class="trip__v"><label class="pick"><span data-o="date">1월 9일 (토)</span><input type="date" data-f="date" value="2027-01-09" aria-label="출발일"></label> <label class="pick"><span data-o="time">7:40</span><select data-f="time" aria-label="출발 시각"><option value="04:00">오전 4:00</option><option value="04:10">오전 4:10</option><option value="04:20">오전 4:20</option><option value="04:30">오전 4:30</option><option value="04:40">오전 4:40</option><option value="04:50">오전 4:50</option><option value="05:00">오전 5:00</option><option value="05:10">오전 5:10</option><option value="05:20">오전 5:20</option><option value="05:30">오전 5:30</option><option value="05:40">오전 5:40</option><option value="05:50">오전 5:50</option><option value="06:00">오전 6:00</option><option value="06:10">오전 6:10</option><option value="06:20">오전 6:20</option><option value="06:30">오전 6:30</option><option value="06:40">오전 6:40</option><option value="06:50">오전 6:50</option><option value="07:00">오전 7:00</option><option value="07:10">오전 7:10</option><option value="07:20">오전 7:20</option><option value="07:30">오전 7:30</option><option value="07:40" selected>오전 7:40</option><option value="07:50">오전 7:50</option><option value="08:00">오전 8:00</option><option value="08:10">오전 8:10</option><option value="08:20">오전 8:20</option><option value="08:30">오전 8:30</option><option value="08:40">오전 8:40</option><option value="08:50">오전 8:50</option><option value="09:00">오전 9:00</option><option value="09:10">오전 9:10</option><option value="09:20">오전 9:20</option><option value="09:30">오전 9:30</option><option value="09:40">오전 9:40</option><option value="09:50">오전 9:50</option><option value="10:00">오전 10:00</option><option value="10:10">오전 10:10</option><option value="10:20">오전 10:20</option><option value="10:30">오전 10:30</option><option value="10:40">오전 10:40</option><option value="10:50">오전 10:50</option><option value="11:00">오전 11:00</option><option value="11:10">오전 11:10</option><option value="11:20">오전 11:20</option><option value="11:30">오전 11:30</option><option value="11:40">오전 11:40</option><option value="11:50">오전 11:50</option><option value="12:00">오후 12:00</option><option value="12:10">오후 12:10</option><option value="12:20">오후 12:20</option><option value="12:30">오후 12:30</option><option value="12:40">오후 12:40</option><option value="12:50">오후 12:50</option><option value="13:00">오후 1:00</option><option value="13:10">오후 1:10</option><option value="13:20">오후 1:20</option><option value="13:30">오후 1:30</option><option value="13:40">오후 1:40</option><option value="13:50">오후 1:50</option><option value="14:00">오후 2:00</option><option value="14:10">오후 2:10</option><option value="14:20">오후 2:20</option><option value="14:30">오후 2:30</option><option value="14:40">오후 2:40</option><option value="14:50">오후 2:50</option><option value="15:00">오후 3:00</option><option value="15:10">오후 3:10</option><option value="15:20">오후 3:20</option><option value="15:30">오후 3:30</option><option value="15:40">오후 3:40</option><option value="15:50">오후 3:50</option><option value="16:00">오후 4:00</option><option value="16:10">오후 4:10</option><option value="16:20">오후 4:20</option><option value="16:30">오후 4:30</option><option value="16:40">오후 4:40</option><option value="16:50">오후 4:50</option><option value="17:00">오후 5:00</option><option value="17:10">오후 5:10</option><option value="17:20">오후 5:20</option><option value="17:30">오후 5:30</option><option value="17:40">오후 5:40</option><option value="17:50">오후 5:50</option><option value="18:00">오후 6:00</option><option value="18:10">오후 6:10</option><option value="18:20">오후 6:20</option><option value="18:30">오후 6:30</option><option value="18:40">오후 6:40</option><option value="18:50">오후 6:50</option><option value="19:00">오후 7:00</option><option value="19:10">오후 7:10</option><option value="19:20">오후 7:20</option><option value="19:30">오후 7:30</option><option value="19:40">오후 7:40</option><option value="19:50">오후 7:50</option><option value="20:00">오후 8:00</option><option value="20:10">오후 8:10</option><option value="20:20">오후 8:20</option><option value="20:30">오후 8:30</option><option value="20:40">오후 8:40</option><option value="20:50">오후 8:50</option><option value="21:00">오후 9:00</option><option value="21:10">오후 9:10</option><option value="21:20">오후 9:20</option><option value="21:30">오후 9:30</option><option value="21:40">오후 9:40</option><option value="21:50">오후 9:50</option><option value="22:00">오후 10:00</option></select></label></span>
+      <span class="trip__n">버스는 <span data-o="arrive">7:20</span>에 와 있습니다</span>
+    </div>
+    <div class="trip__cell">
+      <span class="trip__k">어디로</span>
+      <span class="trip__v"><label class="pick"><span data-o="zoneFrom">서울에서</span><select data-f="zone" aria-label="탑승지 지역"><option value="seoul" selected>서울</option><option value="ggs">경기 남부</option><option value="ggn">경기 북부</option><option value="incheon">인천 · 부천</option></select></label> <label class="pick"><span data-o="to">강릉</span><select data-f="to" aria-label="목적지"><option value="yongin">용인</option><option value="airport">인천공항</option><option value="gapyeong">가평</option><option value="chuncheon">춘천</option><option value="daejeon">대전</option><option value="sokcho">속초</option><option value="gangneung" selected>강릉</option><option value="jeonju">전주</option><option value="andong">안동</option><option value="gwangju">광주</option><option value="gyeongju">경주</option><option value="busan">부산</option></select></label></span>
+      <span class="trip__n"><label class="pick pick--s"><span data-o="trip">당일 왕복</span><select data-f="trip" aria-label="일정"><option value="round-0" selected>당일 왕복</option><option value="round-1">1박 2일</option><option value="round-2">2박 3일</option><option value="one-0">편도</option></select></label> <span data-o="reach">10:30</span>쯤 도착</span>
+    </div>
+    <div class="trip__cell trip__cell--n">
+      <span class="trip__k">몇 명</span>
+      <span class="trip__v step"><button type="button" data-step="-1" aria-label="한 명 줄이기">−</button><span class="step__v"><input type="number" inputmode="numeric" min="1" max="180" value="28" data-f="n" aria-label="인원">명</span><button type="button" data-step="1" aria-label="한 명 늘리기">+</button></span>
+      <span class="trip__n" data-o="empty">빈자리 없음</span>
+    </div>
+    <div class="trip__cell trip__cell--bus">
+      <span class="trip__k">버스와 요금</span>
+      <span class="trip__v"><button type="button" class="pick pick--b" id="bus" aria-expanded="false" aria-controls="plans"><span data-o="bus">28인승 우등</span></button> <b class="trip__sum" data-o="total" aria-live="polite">1,115,400원</b></span>
+      <span class="trip__n"><button type="button" class="txt" id="watch" hidden></button><span id="watch-none">통행료와 주차비 별도</span></span>
+      <div class="plans" id="plans" role="group" aria-label="같은 인원의 차량 세 가지" hidden></div>
+    </div>
+  </form>
+
+  <form class="say" aria-label="일정 입력">
+    <label class="sr" for="say">일정 입력 또는 질문</label>
+    <div class="say__row"><textarea id="say" rows="1" maxlength="600" placeholder="일정 입력 또는 질문"></textarea><button type="submit" class="txt">입력</button></div>
+    <div class="say__out" hidden><div class="say__body" aria-live="polite"></div><p class="say__foot">요금표와 이용 안내를 바탕으로 한 규칙 기반 안내입니다. <button type="button" class="txt" id="say-x">닫기</button></p></div>
+  </form>
 </header>
-<div class="hero">
-  <div class="hero-copy">
-    <p class="tag">전세버스 대절</p>
-    <h1>버스가<br class="m"> 사람을<br> 기다립니다.</h1>
-    <p class="lead">버스가 사람을 기다리는 서비스, <b>사람정류장</b>입니다.</p>
+
+<main>
+<div class="band">
+<div class="container">
+  <div class="cube">
+    <div class="cube__side cube__side--back">
+      <div class="screen">
+        <div class="video" role="img" aria-label="해 뜨기 전 공터에 불을 켜고 서 있는 전세버스">
+          <img class="shot shot--coach is-on" src="assets/img/coach.jpg" srcset="assets/img/coach.jpg 1920w, assets/img/coach-2x.jpg 2480w" sizes="80vw" alt="">
+        </div>
+        <div class="intro intro--shown">
+          <div class="intro__side">
+            <svg class="ic" viewBox="0 0 64 56" aria-hidden="true"><path d="M8 8h40q9 0 10.5 9l2.5 14v13H4V12q0-4 4-4z"/><path d="M4 30h57M20 8v22M34 8v22M48 9v35"/><circle cx="17" cy="45" r="5.5"/><circle cx="45" cy="45" r="5.5"/></svg>
+            <h1 class="intro__title"><span class="intro__up">버스가 사람을 기다리는 서비스</span> <span class="intro__down">사람정류장 <span class="intro__partial">입니다.</span></span></h1>
+          </div>
+          <div class="intro__side">
+            <button class="action action--seats" type="button"><svg class="ic" viewBox="0 0 72 56" aria-hidden="true"><path d="M7 30V11q0-7 7-7h10q7 0 7 7v19M4 26v18h30V26M10 44v7M28 44v7"/><g class="ic-on"><path d="M41 30V11q0-7 7-7h10q7 0 7 7v19M38 26v18h30V26M44 44v7M62 44v7"/></g></svg><span>자리 고르기</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="cabin" aria-hidden="true"></div>
   </div>
-  <aside class="board" aria-label="도착 안내" aria-live="polite">
-  <p class="board-h"><span>사람정류장 도착 안내</span><span data-o="date">1월 9일 (토)</span></p>
-  <div class="row"><div><span>버스 <i class="st">도착</i></span><small data-o="kindcount">28인승 우등 1대</small></div><b data-o="arrive">07:20</b></div>
-  <div class="row"><div><span>손님 <span data-o="n">28</span>명</span><small><span data-o="early">20</span>분 뒤 도착 예정</small></div><b data-o="depart">07:40</b></div>
-</aside>
 </div>
-<form class="form" data-quick action="quote/" aria-label="빠른 견적">
-  <label class="cell pick"><span class="cl">출발하는 날</span><span class="pv"><span class="cv" data-o="dateNum">2027. 1. 9.</span><input type="date" value="2027-01-09" data-f="date" aria-label="출발하는 날"></span><small data-o="dow">토요일</small></label>
-  <label class="cell pick"><span class="cl">출발 시각</span><span class="pv"><span class="cv" data-o="timeK">오전 7:40</span><input type="time" value="07:40" step="600" data-f="time" aria-label="출발 시각"></span><small>버스 도착 <span data-o="arriveS">7:20</span></small></label>
-  <label class="cell"><span class="cl">타는 인원</span><span class="cv cv-n"><input type="number" inputmode="numeric" min="1" max="180" value="28" data-f="n" aria-label="타는 인원"><span>명</span></span><small data-o="kindcount">28인승 우등 1대</small></label>
-  <button class="go" type="submit">견적 받기 <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-</form>
-</div></div>
-<div class="road road-hero">
-  <p class="say">출발 <b><span data-o="early">20</span>분 전</b>부터 타는 곳에<br>문을 열고 서 있습니다.</p>
-  <div class="busview hero-bus" data-busview data-kind="lux"><svg class="bus bus-lux" viewBox="0 0 1234 386" role="img" aria-label="사람정류장 28인승 우등 옆모습" xmlns="http://www.w3.org/2000/svg">
-<defs>
-<linearGradient id="b-hero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#F6F7F3"/><stop offset="1" stop-color="#E3E7E0"/></linearGradient>
-<linearGradient id="g-hero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24322C"/><stop offset="1" stop-color="#17211D"/></linearGradient>
-<linearGradient id="w-hero" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE2A0"/><stop offset="1" stop-color="#F0B95A"/></linearGradient>
-<clipPath id="c-hero"><path d="M26 330Q14 330 14 318V62Q14 22 56 22H1102Q1148 22 1166 64L1192 172Q1198 202 1198 234V318Q1198 330 1186 330Z"/></clipPath>
-</defs>
-<ellipse cx="608" cy="374" rx="606" ry="11" fill="#000" opacity=".28"/>
-<path d="M430 24v-10q0-8 10-8h270q10 0 10 8v10z" fill="#DADFD8"/>
-<path d="M26 330Q14 330 14 318V62Q14 22 56 22H1102Q1148 22 1166 64L1192 172Q1198 202 1198 234V318Q1198 330 1186 330Z" fill="url(#b-hero)"/>
-<g clip-path="url(#c-hero)">
-<rect x="0" y="246" width="1210" height="88" fill="#064A30"/>
-<rect x="0" y="234" width="1210" height="7" fill="#FFCC00"/>
-<rect x="44" y="62" width="1006" height="110" rx="7" fill="url(#g-hero)"/><rect x="70.0" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="188.8" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="307.5" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="426.3" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="545.0" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="663.8" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="782.5" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="901.3" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="1020.0" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="196" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/><rect x="348" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/><rect x="500" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/><rect x="652" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/><rect x="804" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/><rect x="956" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/>
-<path d="M1160 62H1154L1188 194H1160Z" fill="url(#g-hero)"/>
-<path d="M104 62l70 0l-46 110l-70 0z M464 62l34 0l-46 110l-34 0z" fill="#fff" opacity=".07"/>
-<path d="M470 206V322" stroke="#000" stroke-opacity=".2" stroke-width="2"/><path d="M610 206V322" stroke="#000" stroke-opacity=".2" stroke-width="2"/><path d="M750 206V322" stroke="#000" stroke-opacity=".2" stroke-width="2"/><path d="M406 206H864" stroke="#000" stroke-opacity=".14" stroke-width="2"/>
-<rect x="6" y="184" width="12" height="46" rx="3" fill="#D8281C"/>
-<rect x="1174" y="260" width="22" height="30" rx="6" fill="#FFF3B8"/><rect x="1178" y="296" width="18" height="10" rx="4" fill="#FFB020"/>
-</g>
-<rect x="1062" y="62" width="86" height="258" rx="6" fill="#0F1512"/><rect x="1067" y="67" width="76" height="248" rx="4" fill="url(#w-hero)"/><rect x="1067" y="296" width="76" height="5" fill="#0F1512" opacity=".55"/><rect x="1067" y="270" width="60" height="5" fill="#0F1512" opacity=".55"/><rect x="1067" y="244" width="44" height="5" fill="#0F1512" opacity=".55"/><rect x="1139" y="67" width="4" height="248" fill="#0F1512" opacity=".5"/>
-<text x="635" y="306" font-size="48" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.5">사람정류장</text>
-<rect x="912" y="184" width="130" height="30" rx="4" fill="#0B0D0C"/><text x="977" y="206" font-size="20" font-weight="700" fill="#FFB020" text-anchor="middle" letter-spacing="1"><tspan data-o="arrive">07:20</tspan> 도착</text>
-<circle cx="330" cy="322" r="63" fill="#0C0E0D"/><circle cx="330" cy="322" r="50" fill="#16181A"/><circle cx="330" cy="322" r="30" fill="#C6CBC8"/><circle cx="330" cy="322" r="30" fill="none" stroke="#8E9592" stroke-width="3"/><circle cx="330" cy="322" r="10" fill="#7C8380"/><circle cx="350.0" cy="322.0" r="3.4" fill="#5C6360"/><circle cx="340.0" cy="339.3" r="3.4" fill="#5C6360"/><circle cx="320.0" cy="339.3" r="3.4" fill="#5C6360"/><circle cx="310.0" cy="322.0" r="3.4" fill="#5C6360"/><circle cx="320.0" cy="304.7" r="3.4" fill="#5C6360"/><circle cx="340.0" cy="304.7" r="3.4" fill="#5C6360"/><circle cx="940" cy="322" r="63" fill="#0C0E0D"/><circle cx="940" cy="322" r="50" fill="#16181A"/><circle cx="940" cy="322" r="30" fill="#C6CBC8"/><circle cx="940" cy="322" r="30" fill="none" stroke="#8E9592" stroke-width="3"/><circle cx="940" cy="322" r="10" fill="#7C8380"/><circle cx="960.0" cy="322.0" r="3.4" fill="#5C6360"/><circle cx="950.0" cy="339.3" r="3.4" fill="#5C6360"/><circle cx="930.0" cy="339.3" r="3.4" fill="#5C6360"/><circle cx="920.0" cy="322.0" r="3.4" fill="#5C6360"/><circle cx="930.0" cy="304.7" r="3.4" fill="#5C6360"/><circle cx="950.0" cy="304.7" r="3.4" fill="#5C6360"/>
-<path d="M1142 42Q1202 36 1216 100" fill="none" stroke="#0F1512" stroke-width="9" stroke-linecap="round"/><rect x="1205" y="90" width="20" height="50" rx="9" fill="#0F1512"/>
-</svg></div>
+<button class="action action--lookaround" type="button" aria-pressed="false" inert><svg viewBox="0 0 34 20" aria-hidden="true"><path d="M9 14.5C4.5 13.5 2 11.9 2 10c0-3.3 6.7-6 15-6s15 2.7 15 6c0 1.9-2.5 3.5-7 4.5M9 14.5l-3.6-3.4M9 14.5l-4 3M25 14.5l3.6-3.4M25 14.5l4 3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>둘러보기</span></button>
 </div>
 
-<section class="sec sec-cha" id="cha" aria-labelledby="cha-h"><div class="in">
-  <div class="sign cha">
-    <div class="cha-ask">
-      <p class="tag">차량</p>
-      <h2 id="cha-h">인원이 차를<br>정합니다.</h2>
-      <div class="step step-big" role="group" aria-label="타는 인원"><button type="button" data-step="-1" aria-label="한 명 줄이기">−</button><span class="step-v"><input id="cha-n" type="number" inputmode="numeric" min="1" max="180" value="28" data-f="n" aria-label="타는 인원"><span>명</span></span><button type="button" data-step="1" aria-label="한 명 늘리기">+</button></div>
-      <div class="chips" role="group" aria-label="인원 빨리 고르기"><button type="button" data-chip="20" aria-pressed="false">20명</button><button type="button" data-chip="28" aria-pressed="true">28명</button><button type="button" data-chip="45" aria-pressed="false">45명</button><button type="button" data-chip="80" aria-pressed="false">80명</button></div>
-      <p class="on-g">46명부터는 45인승 여러 대에 고르게 나눠 탑니다.</p>
-    </div>
-    <div class="cha-out">
-      <p class="cha-kind" aria-live="polite"><b data-o="kindcount">28인승 우등 1대</b><span data-o="emptyText">빈자리 없음</span></p>
-      <div class="plans" data-plan data-count="1"><svg class="plan plan-lux" viewBox="-6 -6 1212 268" role="img" aria-label="28인승 우등 좌석표, 손님 28명"><path class="shell" d="M26 0H1130Q1200 0 1200 70V186Q1200 256 1130 256H26Q0 256 0 230V26Q0 0 26 0Z"/><path class="door" d="M1040 256h86"/><rect class="drv" x="1064" y="20" width="72" height="50" rx="9"/><circle class="wheel" cx="1130" cy="45" r="15"/><rect class="on" x="908.3" y="16.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="908.3" y="71.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="908.3" y="190.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="805.0" y="16.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="805.0" y="71.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="805.0" y="190.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="701.7" y="16.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="701.7" y="71.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="701.7" y="190.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="598.3" y="16.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="598.3" y="71.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="598.3" y="190.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="495.0" y="16.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="495.0" y="71.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="495.0" y="190.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="391.7" y="16.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="391.7" y="71.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="391.7" y="190.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="288.3" y="16.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="288.3" y="71.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="288.3" y="190.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="185.0" y="16.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="185.0" y="71.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="185.0" y="190.0" width="80.0" height="50.0" rx="9"/><rect class="on" x="60.0" y="16.0" width="99.3" height="52.3" rx="9"/><rect class="on" x="60.0" y="73.3" width="99.3" height="52.3" rx="9"/><rect class="on" x="60.0" y="130.5" width="99.3" height="52.3" rx="9"/><rect class="on" x="60.0" y="187.8" width="99.3" height="52.3" rx="9"/></svg></div>
-      <ul class="plan-key" aria-label="좌석표 보는 법"><li class="k-on">타는 자리</li><li class="k-off">빈자리</li><li class="k-door">타는 문</li><li class="k-front">앞쪽이 오른쪽</li></ul>
-      <dl class="cha-facts"><div><dt>좌석 배열</dt><dd data-o="layout">2 + 1</dd></div><div><dt>길이</dt><dd data-o="len">12.0 m</dd></div><div><dt>짐칸</dt><dd data-o="trunk">캐리어 28개</dd></div></dl>
-      <a class="lk" href="fleet/">차량 세 가지 자세히 <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-    </div>
+<div class="side">
+<section class="plan" aria-labelledby="plan-h">
+  <h2 class="plan__title" id="plan-h">28인승 우등 좌석 배치</h2>
+  <div class="plan__no" role="group" aria-label="호차 선택" hidden></div>
+  <div class="deck">
+    <div class="deck__front"><span class="deck__driver">기사</span><span class="deck__door">출입문</span></div>
+    <div class="rows rows--mini"></div>
   </div>
-</div></section>
+  <ul class="legend">
+    <li class="legend__item">빈자리</li>
+    <li class="legend__item legend__item--named">이름 입력</li>
+    <li class="legend__item legend__item--selected">선택</li>
+  </ul>
+  <form class="who">
+    <label for="who">탑승자 이름</label>
+    <div class="who__row"><b class="who__no" aria-hidden="true"></b><input id="who" type="text" maxlength="8" autocomplete="off" disabled></div>
+    <p class="who__state" aria-live="polite"></p>
+  </form>
+  <button class="action--buy" type="button">견적 받기</button>
+</section>
 
-<section class="sec sec-fare" id="yogeum" aria-labelledby="fare-h"><div class="in fare">
-  <div class="fare-copy">
-    <p class="tag tag-g">요금</p>
-    <h2 id="fare-h">거리표가 곧<br>요금표입니다.</h2>
-    <p class="p">입찰을 기다리지 않습니다. 가는 곳까지의 거리에 차종별 단가를 곱한 값을 그대로 보여 드립니다.</p>
-    <div class="seg" role="group" aria-label="차종 고르기"><button type="button" data-fare="mini" aria-pressed="false">25인승 미니</button><button type="button" data-fare="lux" aria-pressed="false">28인승 우등</button><button type="button" data-fare="big" aria-pressed="true">45인승 대형</button></div>
-    <p class="note">평일에 서울에서 출발해 당일에 돌아오는 한 대 값입니다. 통행료와 주차비는 실제로 낸 만큼 따로 받습니다.</p>
-    <a class="lk lk-g" href="price/">요금 기준 전체 <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-  </div>
-  <div class="sign dist">
-    <p class="dist-h"><span>서울시청에서</span><span data-o="fareKind">45인승 대형</span></p>
-    <ul><li><a href="quote/?to=gapyeong"><span class="dn">가평</span><span class="dk">65 km</span><b><span data-fare-of="gapyeong">49</span>만 원부터</b></a></li><li><a href="quote/?to=chuncheon"><span class="dn">춘천</span><span class="dk">100 km</span><b><span data-fare-of="chuncheon">57</span>만 원부터</b></a></li><li><a href="quote/?to=daejeon"><span class="dn">대전</span><span class="dk">160 km</span><b><span data-fare-of="daejeon">70</span>만 원부터</b></a></li><li><a href="quote/?to=sokcho"><span class="dn">속초</span><span class="dk">200 km</span><b><span data-fare-of="sokcho">79</span>만 원부터</b></a></li><li><a href="quote/?to=gangneung"><span class="dn">강릉</span><span class="dk">220 km</span><b><span data-fare-of="gangneung">83</span>만 원부터</b></a></li><li><a href="quote/?to=jeonju"><span class="dn">전주</span><span class="dk">230 km</span><b><span data-fare-of="jeonju">86</span>만 원부터</b></a></li><li><a href="quote/?to=gyeongju"><span class="dn">경주</span><span class="dk">360 km</span><b><span data-fare-of="gyeongju">114</span>만 원부터</b></a></li><li><a href="quote/?to=busan"><span class="dn">부산</span><span class="dk">400 km</span><b><span data-fare-of="busan">123</span>만 원부터</b></a></li></ul>
-  </div>
-</div></section>
-
-<section class="sec sec-stop" id="taneun-got" aria-labelledby="stop-h"><div class="in">
-  <p class="tag">타는 곳</p>
-  <h2 id="stop-h">버스가 먼저 오고,<br>손님이 나중에 옵니다.</h2>
-  <div class="stop-scene">
-    <div class="pole" aria-hidden="true"><div class="pole-sign"><span>타는 곳</span><b data-o="arrive">07:20</b><span>버스 도착</span></div></div>
-    <ol class="tl"><li><b data-tl="-80">06:20</b><h3>차고 출발</h3><p>차고를 나서며 담당자에게 문자를 보냅니다.</p></li><li class="is-key"><b data-tl="-20">07:20</b><h3>타는 곳 도착</h3><p>문과 짐칸을 열고 앞 유리에 단체 이름을 붙입니다.</p></li><li><b data-tl="-15">07:25</b><h3>짐 싣기</h3><p>기사가 짐칸에 싣습니다. 깨지는 짐은 먼저 말해 주십시오.</p></li><li><b data-tl="-5">07:35</b><h3>인원 확인</h3><p>담당자와 명단을 맞춥니다. 안전띠를 확인합니다.</p></li><li><b data-tl="0">07:40</b><h3>출발</h3><p>정한 시각에 문을 닫습니다.</p></li></ol>
-  </div>
-  <p class="on-k">위 시각은 지금 넣은 출발 시각 <span data-o="depart">07:40</span>에 맞춘 것입니다.</p>
-</div></section>
-
-<section class="sec sec-late" aria-labelledby="late-h"><div class="in late">
-  <div class="late-copy">
-    <p class="tag tag-g">20분 약속</p>
-    <h2 id="late-h">늦으면<br>돌려 드립니다.</h2>
-    <p class="p">출발 20분 전부터 타는 곳에 서 있겠다는 약속에는 기준이 있습니다.</p>
-    <a class="lk lk-g" href="promise/">약속의 기준 전체 <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
-  </div>
-  <ul class="late-list"><li><b>5%</b><span>출발 20분 전보다 늦게 도착</span></li><li><b>20%</b><span>출발 시각보다 늦게 도착</span></li><li><b>50%</b><span>출발 시각보다 30분 넘게 늦게 도착</span></li></ul>
-</div></section>
-
-<section class="sec sec-say" aria-labelledby="say-h"><div class="in">
-  <div class="sign say-box">
-    <p class="exit">견적</p>
-    <h2 id="say-h">문장으로 적어도<br>견적이 나옵니다.</h2>
-    <form class="say-form" action="quote/" method="get"><label class="sr" for="say">일정을 적는 칸</label><textarea id="say" name="say" rows="1" autocomplete="off" placeholder="다음 주 토요일 7시 40분 시청에서 강릉 28명" maxlength="140"></textarea><button class="go" type="submit">읽고 견적 내기 <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form>
-    <ul class="say-ex"><li><a href="quote/?say=%EB%8B%A4%EC%9D%8C%20%EC%A3%BC%20%ED%86%A0%EC%9A%94%EC%9D%BC%208%EC%8B%9C%2030%EB%B6%84%20%EC%82%AC%EB%8B%B9%EC%97%AD%EC%97%90%EC%84%9C%20%EB%8C%80%EC%A0%84%2040%EB%AA%85%20%EB%8B%B9%EC%9D%BC%20%EC%99%95%EB%B3%B5"><b>결혼식 하객</b><span>다음 주 토요일 8시 30분 사당역에서 대전 40명 당일 왕복</span></a></li><li><a href="quote/?say=%EB%8B%A4%EC%9D%8C%20%EC%A3%BC%20%EA%B8%88%EC%9A%94%EC%9D%BC%207%EC%8B%9C%2040%EB%B6%84%20%EC%8B%9C%EC%B2%AD%EC%97%90%EC%84%9C%20%EA%B0%95%EB%A6%89%2028%EB%AA%85%201%EB%B0%95%202%EC%9D%BC"><b>회사 워크숍</b><span>다음 주 금요일 7시 40분 시청에서 강릉 28명 1박 2일</span></a></li><li><a href="quote/?say=%EB%8B%A4%EC%9D%8C%20%EC%A3%BC%20%EC%9D%BC%EC%9A%94%EC%9D%BC%206%EC%8B%9C%20%EC%9E%A0%EC%8B%A4%EC%97%AD%EC%97%90%EC%84%9C%20%EC%86%8D%EC%B4%88%2045%EB%AA%85%20%EB%8B%B9%EC%9D%BC%20%EC%99%95%EB%B3%B5"><b>산악회</b><span>다음 주 일요일 6시 잠실역에서 속초 45명 당일 왕복</span></a></li><li><a href="quote/?say=%EB%8B%A4%EC%9D%8C%20%EC%A3%BC%20%EC%88%98%EC%9A%94%EC%9D%BC%209%EC%8B%9C%20%EC%88%98%EC%9B%90%EC%97%90%EC%84%9C%20%EC%9A%A9%EC%9D%B8%2080%EB%AA%85%20%EB%8B%B9%EC%9D%BC%20%EC%99%95%EB%B3%B5"><b>현장 학습</b><span>다음 주 수요일 9시 수원에서 용인 80명 당일 왕복</span></a></li></ul>
-  </div>
-</div></section>
+<section class="quote" aria-labelledby="quote-h" hidden>
+  <div class="quote__top"><h2 class="quote__title" id="quote-h" tabindex="-1">견적</h2><b class="quote__state" id="q-state">초안</b><button type="button" class="txt" id="q-back">좌석 배치로 돌아가기</button></div>
+  <dl class="quote__trip" id="q-trip"></dl>
+  <ul class="quote__lines" id="q-lines"></ul>
+  <p class="quote__sum"><span>합계</span><b data-o="total">1,115,400원</b></p>
+  <p class="quote__small">통행료와 주차비는 별도이며 실비로 정산합니다.</p>
+  <div id="q-watch"><h3>확인할 사항</h3><ul class="quote__watch" id="q-alerts"></ul></div>
+  <button class="action--buy" type="button" id="q-ok">확인했습니다</button>
+  <p class="quote__small" id="q-note" aria-live="polite"></p>
+  <form id="hand" novalidate>
+    <h3>담당자에게 보낼 요청서</h3>
+    <label for="h-name">이름</label><input id="h-name" type="text" autocomplete="name" aria-describedby="h-name-e"><p class="err" id="h-name-e"></p>
+    <label for="h-tel">연락처</label><input id="h-tel" type="tel" autocomplete="tel" placeholder="010-0000-0000" aria-describedby="h-tel-e"><p class="err" id="h-tel-e"></p>
+    <label for="h-note">요청 내용</label><textarea id="h-note" rows="8"></textarea>
+    <button class="action--buy" type="submit">요청서 만들기</button>
+  </form>
+  <div id="hand-done" tabindex="-1" hidden></div>
+  <div id="q-logbox"><h3>변경 기록</h3><ol class="quote__log" id="q-log"></ol></div>
+</section>
+</div>
 </main>
-<footer class="foot">
-  <div class="foot-road" aria-hidden="true"></div>
-  <div class="in foot-in">
-    <p class="foot-say">버스가 사람을<br>기다립니다.</p>
-    <ul class="foot-nav"><li><a href="fleet/">차량</a></li><li><a href="price/">요금 기준</a></li><li><a href="area/">출발 지역</a></li><li><a href="use/">쓰임별 일정</a></li><li><a href="guide/">이용 안내</a></li><li><a href="promise/">20분 약속</a></li><li><a href="faq/">자주 묻는 질문</a></li><li><a href="about/">회사 소개</a></li><li><a href="terms/">약관 · 개인정보</a></li><li><a href="quote/">견적</a></li></ul>
-    <div class="foot-info">
-      <p><a class="foot-tel" href="tel:0200000740">02-0000-0740</a></p>
-      <p>매일 07:00~22:00</p>
-      <p>서울 · 경기 · 인천 출발</p>
-      <p>baecha@saram-jeongryujang.example</p>
-    </div>
-    <p class="foot-note">사람정류장은 연습으로 만든 가상 브랜드입니다. 금액, 전화번호, 업체 정보는 지어낸 값이고, 견적과 상담 요청은 어디로도 전송되지 않습니다. 물어보기는 이 사이트의 표와 규칙만으로 답하는 규칙 기반 안내입니다.</p>
-  </div>
-</footer>
-<button class="dock-btn" type="button" data-dock aria-haspopup="dialog" hidden>물어보기</button>
-<div class="dock-scrim" id="dock-scrim" hidden></div>
-<aside class="dock" id="dock" role="dialog" aria-modal="false" aria-labelledby="dock-h" hidden>
-  <div class="dock-top"><h2 id="dock-h">물어보기</h2><p>이 사이트의 표와 규칙으로 답합니다.</p><button type="button" class="dock-x" id="dock-x" aria-label="물어보기 닫기">닫기</button></div>
-  <div class="dock-log" id="dock-log" aria-live="polite"></div>
-  <div class="dock-quick" id="dock-quick" role="group" aria-label="빠른 질문"></div>
-  <form class="dock-form" id="dock-form"><label class="sr" for="dock-q">질문</label><input id="dock-q" type="text" autocomplete="off" placeholder="예: 40명 대전 얼마입니까" maxlength="120"><button type="submit">묻기</button></form>
-</aside>
-<template data-bus="mini"><svg class="bus bus-mini" viewBox="0 0 754 386" role="img" aria-label="사람정류장 25인승 미니 옆모습" xmlns="http://www.w3.org/2000/svg">
-<defs>
-<linearGradient id="b-mini-@@" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#F6F7F3"/><stop offset="1" stop-color="#E3E7E0"/></linearGradient>
-<linearGradient id="g-mini-@@" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24322C"/><stop offset="1" stop-color="#17211D"/></linearGradient>
-<linearGradient id="w-mini-@@" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE2A0"/><stop offset="1" stop-color="#F0B95A"/></linearGradient>
-<clipPath id="c-mini-@@"><path d="M24 330Q12 330 12 318V122Q12 78 56 78H592Q628 78 646 112L686 190Q714 202 714 240V318Q714 330 702 330Z"/></clipPath>
-</defs>
-<ellipse cx="368" cy="374" rx="366" ry="11" fill="#000" opacity=".28"/>
-
-<path d="M24 330Q12 330 12 318V122Q12 78 56 78H592Q628 78 646 112L686 190Q714 202 714 240V318Q714 330 702 330Z" fill="url(#b-mini-@@)"/>
-<g clip-path="url(#c-mini-@@)">
-<rect x="0" y="262" width="730" height="72" fill="#064A30"/>
-<rect x="0" y="250" width="730" height="7" fill="#FFCC00"/>
-<rect x="40" y="112" width="386" height="84" rx="7" fill="url(#g-mini-@@)"/><rect x="522" y="112" width="90" height="84" rx="7" fill="url(#g-mini-@@)"/><rect x="66.0" y="152" width="30" height="52" rx="9" fill="#2B3A34"/><rect x="135.2" y="152" width="30" height="52" rx="9" fill="#2B3A34"/><rect x="204.4" y="152" width="30" height="52" rx="9" fill="#2B3A34"/><rect x="273.6" y="152" width="30" height="52" rx="9" fill="#2B3A34"/><rect x="342.8" y="152" width="30" height="52" rx="9" fill="#2B3A34"/><rect x="412.0" y="152" width="30" height="52" rx="9" fill="#2B3A34"/><rect x="158" y="112" width="5" height="84" fill="#F6F7F3" opacity=".16"/><rect x="276" y="112" width="5" height="84" fill="#F6F7F3" opacity=".16"/><rect x="394" y="112" width="5" height="84" fill="#F6F7F3" opacity=".16"/>
-<path d="M624 112L650 114L686 192L624 196Z" fill="url(#g-mini-@@)"/>
-<path d="M100 112l70 0l-46 84l-70 0z M460 112l34 0l-46 84l-34 0z" fill="#fff" opacity=".07"/>
-
-<rect x="6" y="200" width="12" height="46" rx="3" fill="#D8281C"/>
-<rect x="694" y="276" width="22" height="30" rx="6" fill="#FFF3B8"/><rect x="698" y="312" width="18" height="10" rx="4" fill="#FFB020"/>
-</g>
-<rect x="436" y="112" width="76" height="208" rx="6" fill="#0F1512"/><rect x="441" y="117" width="66" height="198" rx="4" fill="url(#w-mini-@@)"/><rect x="441" y="296" width="66" height="5" fill="#0F1512" opacity=".55"/><rect x="441" y="270" width="50" height="5" fill="#0F1512" opacity=".55"/><rect x="441" y="244" width="34" height="5" fill="#0F1512" opacity=".55"/><rect x="503" y="117" width="4" height="198" fill="#0F1512" opacity=".5"/>
-<text x="322" y="309" font-size="32" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.5">사람정류장</text>
-
-<circle cx="160" cy="331" r="54" fill="#0C0E0D"/><circle cx="160" cy="331" r="41" fill="#16181A"/><circle cx="160" cy="331" r="24.599999999999998" fill="#C6CBC8"/><circle cx="160" cy="331" r="24.599999999999998" fill="none" stroke="#8E9592" stroke-width="3"/><circle cx="160" cy="331" r="8.200000000000001" fill="#7C8380"/><circle cx="176.4" cy="331.0" r="3.4" fill="#5C6360"/><circle cx="168.2" cy="345.2" r="3.4" fill="#5C6360"/><circle cx="151.8" cy="345.2" r="3.4" fill="#5C6360"/><circle cx="143.6" cy="331.0" r="3.4" fill="#5C6360"/><circle cx="151.8" cy="316.8" r="3.4" fill="#5C6360"/><circle cx="168.2" cy="316.8" r="3.4" fill="#5C6360"/><circle cx="560" cy="331" r="54" fill="#0C0E0D"/><circle cx="560" cy="331" r="41" fill="#16181A"/><circle cx="560" cy="331" r="24.599999999999998" fill="#C6CBC8"/><circle cx="560" cy="331" r="24.599999999999998" fill="none" stroke="#8E9592" stroke-width="3"/><circle cx="560" cy="331" r="8.200000000000001" fill="#7C8380"/><circle cx="576.4" cy="331.0" r="3.4" fill="#5C6360"/><circle cx="568.2" cy="345.2" r="3.4" fill="#5C6360"/><circle cx="551.8" cy="345.2" r="3.4" fill="#5C6360"/><circle cx="543.6" cy="331.0" r="3.4" fill="#5C6360"/><circle cx="551.8" cy="316.8" r="3.4" fill="#5C6360"/><circle cx="568.2" cy="316.8" r="3.4" fill="#5C6360"/>
-<path d="M660 166q26 -4 34 14" fill="none" stroke="#0F1512" stroke-width="7" stroke-linecap="round"/><rect x="686" y="174" width="15" height="34" rx="6" fill="#0F1512"/>
-</svg></template>
-<template data-bus="lux"><svg class="bus bus-lux" viewBox="0 0 1234 386" role="img" aria-label="사람정류장 28인승 우등 옆모습" xmlns="http://www.w3.org/2000/svg">
-<defs>
-<linearGradient id="b-lux-@@" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#F6F7F3"/><stop offset="1" stop-color="#E3E7E0"/></linearGradient>
-<linearGradient id="g-lux-@@" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24322C"/><stop offset="1" stop-color="#17211D"/></linearGradient>
-<linearGradient id="w-lux-@@" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE2A0"/><stop offset="1" stop-color="#F0B95A"/></linearGradient>
-<clipPath id="c-lux-@@"><path d="M26 330Q14 330 14 318V62Q14 22 56 22H1102Q1148 22 1166 64L1192 172Q1198 202 1198 234V318Q1198 330 1186 330Z"/></clipPath>
-</defs>
-<ellipse cx="608" cy="374" rx="606" ry="11" fill="#000" opacity=".28"/>
-<path d="M430 24v-10q0-8 10-8h270q10 0 10 8v10z" fill="#DADFD8"/>
-<path d="M26 330Q14 330 14 318V62Q14 22 56 22H1102Q1148 22 1166 64L1192 172Q1198 202 1198 234V318Q1198 330 1186 330Z" fill="url(#b-lux-@@)"/>
-<g clip-path="url(#c-lux-@@)">
-<rect x="0" y="246" width="1210" height="88" fill="#064A30"/>
-<rect x="0" y="234" width="1210" height="7" fill="#FFCC00"/>
-<rect x="44" y="62" width="1006" height="110" rx="7" fill="url(#g-lux-@@)"/><rect x="70.0" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="188.8" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="307.5" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="426.3" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="545.0" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="663.8" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="782.5" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="901.3" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="1020.0" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="196" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/><rect x="348" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/><rect x="500" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/><rect x="652" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/><rect x="804" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/><rect x="956" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/>
-<path d="M1160 62H1154L1188 194H1160Z" fill="url(#g-lux-@@)"/>
-<path d="M104 62l70 0l-46 110l-70 0z M464 62l34 0l-46 110l-34 0z" fill="#fff" opacity=".07"/>
-<path d="M470 206V322" stroke="#000" stroke-opacity=".2" stroke-width="2"/><path d="M610 206V322" stroke="#000" stroke-opacity=".2" stroke-width="2"/><path d="M750 206V322" stroke="#000" stroke-opacity=".2" stroke-width="2"/><path d="M406 206H864" stroke="#000" stroke-opacity=".14" stroke-width="2"/>
-<rect x="6" y="184" width="12" height="46" rx="3" fill="#D8281C"/>
-<rect x="1174" y="260" width="22" height="30" rx="6" fill="#FFF3B8"/><rect x="1178" y="296" width="18" height="10" rx="4" fill="#FFB020"/>
-</g>
-<rect x="1062" y="62" width="86" height="258" rx="6" fill="#0F1512"/><rect x="1067" y="67" width="76" height="248" rx="4" fill="url(#w-lux-@@)"/><rect x="1067" y="296" width="76" height="5" fill="#0F1512" opacity=".55"/><rect x="1067" y="270" width="60" height="5" fill="#0F1512" opacity=".55"/><rect x="1067" y="244" width="44" height="5" fill="#0F1512" opacity=".55"/><rect x="1139" y="67" width="4" height="248" fill="#0F1512" opacity=".5"/>
-<text x="635" y="306" font-size="48" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.5">사람정류장</text>
-<rect x="912" y="184" width="130" height="30" rx="4" fill="#0B0D0C"/><text x="977" y="206" font-size="20" font-weight="700" fill="#FFB020" text-anchor="middle" letter-spacing="1"><tspan data-o="arrive">07:20</tspan> 도착</text>
-<circle cx="330" cy="322" r="63" fill="#0C0E0D"/><circle cx="330" cy="322" r="50" fill="#16181A"/><circle cx="330" cy="322" r="30" fill="#C6CBC8"/><circle cx="330" cy="322" r="30" fill="none" stroke="#8E9592" stroke-width="3"/><circle cx="330" cy="322" r="10" fill="#7C8380"/><circle cx="350.0" cy="322.0" r="3.4" fill="#5C6360"/><circle cx="340.0" cy="339.3" r="3.4" fill="#5C6360"/><circle cx="320.0" cy="339.3" r="3.4" fill="#5C6360"/><circle cx="310.0" cy="322.0" r="3.4" fill="#5C6360"/><circle cx="320.0" cy="304.7" r="3.4" fill="#5C6360"/><circle cx="340.0" cy="304.7" r="3.4" fill="#5C6360"/><circle cx="940" cy="322" r="63" fill="#0C0E0D"/><circle cx="940" cy="322" r="50" fill="#16181A"/><circle cx="940" cy="322" r="30" fill="#C6CBC8"/><circle cx="940" cy="322" r="30" fill="none" stroke="#8E9592" stroke-width="3"/><circle cx="940" cy="322" r="10" fill="#7C8380"/><circle cx="960.0" cy="322.0" r="3.4" fill="#5C6360"/><circle cx="950.0" cy="339.3" r="3.4" fill="#5C6360"/><circle cx="930.0" cy="339.3" r="3.4" fill="#5C6360"/><circle cx="920.0" cy="322.0" r="3.4" fill="#5C6360"/><circle cx="930.0" cy="304.7" r="3.4" fill="#5C6360"/><circle cx="950.0" cy="304.7" r="3.4" fill="#5C6360"/>
-<path d="M1142 42Q1202 36 1216 100" fill="none" stroke="#0F1512" stroke-width="9" stroke-linecap="round"/><rect x="1205" y="90" width="20" height="50" rx="9" fill="#0F1512"/>
-</svg></template>
-<template data-bus="big"><svg class="bus bus-big" viewBox="0 0 1234 386" role="img" aria-label="사람정류장 45인승 대형 옆모습" xmlns="http://www.w3.org/2000/svg">
-<defs>
-<linearGradient id="b-big-@@" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset=".5" stop-color="#F6F7F3"/><stop offset="1" stop-color="#E3E7E0"/></linearGradient>
-<linearGradient id="g-big-@@" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#24322C"/><stop offset="1" stop-color="#17211D"/></linearGradient>
-<linearGradient id="w-big-@@" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE2A0"/><stop offset="1" stop-color="#F0B95A"/></linearGradient>
-<clipPath id="c-big-@@"><path d="M26 330Q14 330 14 318V62Q14 22 56 22H1102Q1148 22 1166 64L1192 172Q1198 202 1198 234V318Q1198 330 1186 330Z"/></clipPath>
-</defs>
-<ellipse cx="608" cy="374" rx="606" ry="11" fill="#000" opacity=".28"/>
-<path d="M430 24v-10q0-8 10-8h270q10 0 10 8v10z" fill="#DADFD8"/>
-<path d="M26 330Q14 330 14 318V62Q14 22 56 22H1102Q1148 22 1166 64L1192 172Q1198 202 1198 234V318Q1198 330 1186 330Z" fill="url(#b-big-@@)"/>
-<g clip-path="url(#c-big-@@)">
-<rect x="0" y="246" width="1210" height="88" fill="#064A30"/>
-<rect x="0" y="234" width="1210" height="7" fill="#FFCC00"/>
-<rect x="44" y="62" width="1006" height="110" rx="7" fill="url(#g-big-@@)"/><rect x="70.0" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="165.0" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="260.0" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="355.0" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="450.0" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="545.0" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="640.0" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="735.0" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="830.0" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="925.0" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="1020.0" y="128" width="34" height="52" rx="9" fill="#2B3A34"/><rect x="196" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/><rect x="348" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/><rect x="500" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/><rect x="652" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/><rect x="804" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/><rect x="956" y="62" width="5" height="110" fill="#F6F7F3" opacity=".16"/>
-<path d="M1160 62H1154L1188 194H1160Z" fill="url(#g-big-@@)"/>
-<path d="M104 62l70 0l-46 110l-70 0z M464 62l34 0l-46 110l-34 0z" fill="#fff" opacity=".07"/>
-<path d="M470 206V322" stroke="#000" stroke-opacity=".2" stroke-width="2"/><path d="M610 206V322" stroke="#000" stroke-opacity=".2" stroke-width="2"/><path d="M750 206V322" stroke="#000" stroke-opacity=".2" stroke-width="2"/><path d="M406 206H864" stroke="#000" stroke-opacity=".14" stroke-width="2"/>
-<rect x="6" y="184" width="12" height="46" rx="3" fill="#D8281C"/>
-<rect x="1174" y="260" width="22" height="30" rx="6" fill="#FFF3B8"/><rect x="1178" y="296" width="18" height="10" rx="4" fill="#FFB020"/>
-</g>
-<rect x="1062" y="62" width="86" height="258" rx="6" fill="#0F1512"/><rect x="1067" y="67" width="76" height="248" rx="4" fill="url(#w-big-@@)"/><rect x="1067" y="296" width="76" height="5" fill="#0F1512" opacity=".55"/><rect x="1067" y="270" width="60" height="5" fill="#0F1512" opacity=".55"/><rect x="1067" y="244" width="44" height="5" fill="#0F1512" opacity=".55"/><rect x="1139" y="67" width="4" height="248" fill="#0F1512" opacity=".5"/>
-<text x="635" y="306" font-size="48" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.5">사람정류장</text>
-<rect x="912" y="184" width="130" height="30" rx="4" fill="#0B0D0C"/><text x="977" y="206" font-size="20" font-weight="700" fill="#FFB020" text-anchor="middle" letter-spacing="1"><tspan data-o="arrive">07:20</tspan> 도착</text>
-<circle cx="330" cy="322" r="63" fill="#0C0E0D"/><circle cx="330" cy="322" r="50" fill="#16181A"/><circle cx="330" cy="322" r="30" fill="#C6CBC8"/><circle cx="330" cy="322" r="30" fill="none" stroke="#8E9592" stroke-width="3"/><circle cx="330" cy="322" r="10" fill="#7C8380"/><circle cx="350.0" cy="322.0" r="3.4" fill="#5C6360"/><circle cx="340.0" cy="339.3" r="3.4" fill="#5C6360"/><circle cx="320.0" cy="339.3" r="3.4" fill="#5C6360"/><circle cx="310.0" cy="322.0" r="3.4" fill="#5C6360"/><circle cx="320.0" cy="304.7" r="3.4" fill="#5C6360"/><circle cx="340.0" cy="304.7" r="3.4" fill="#5C6360"/><circle cx="940" cy="322" r="63" fill="#0C0E0D"/><circle cx="940" cy="322" r="50" fill="#16181A"/><circle cx="940" cy="322" r="30" fill="#C6CBC8"/><circle cx="940" cy="322" r="30" fill="none" stroke="#8E9592" stroke-width="3"/><circle cx="940" cy="322" r="10" fill="#7C8380"/><circle cx="960.0" cy="322.0" r="3.4" fill="#5C6360"/><circle cx="950.0" cy="339.3" r="3.4" fill="#5C6360"/><circle cx="930.0" cy="339.3" r="3.4" fill="#5C6360"/><circle cx="920.0" cy="322.0" r="3.4" fill="#5C6360"/><circle cx="930.0" cy="304.7" r="3.4" fill="#5C6360"/><circle cx="950.0" cy="304.7" r="3.4" fill="#5C6360"/>
-<path d="M1142 42Q1202 36 1216 100" fill="none" stroke="#0F1512" stroke-width="9" stroke-linecap="round"/><rect x="1205" y="90" width="20" height="50" rx="9" fill="#0F1512"/>
-</svg></template>
 <script src="assets/data.js"></script>
 <script src="assets/calc.js"></script>
+<script src="assets/trip.js"></script>
+<script src="assets/seat.js"></script>
+<script src="assets/quote.js"></script>
 <script src="assets/tour.js"></script>
-<script src="assets/site.js"></script>
-
 </body>
 </html>

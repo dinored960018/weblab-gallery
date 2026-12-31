@@ -1,0 +1,26 @@
+[
+ {
+  "file": "coach.jpg, coach-2x.jpg",
+  "use": "첫 화면 카드",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/white-and-black-bus-running-near-the-mountain-6mcVaoGNz1w",
+  "license": "Unsplash License",
+  "edit": "자르고 밝기를 올리고, 차에 적힌 회사 이름과 번호판 글자를 지우고, 흙더미의 붉은 기를 뺌"
+ },
+ {
+  "file": "road.jpg",
+  "use": "앞 유리",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/empty-highway-passes-through-forested-mountains-HroCmrcxKrE",
+  "license": "Unsplash License",
+  "edit": "자르고 밝기를 올리고, 녹색 표지판의 글자를 지움"
+ },
+ {
+  "file": "side.jpg",
+  "use": "옆 창",
+  "source": "unsplash",
+  "page": "https://unsplash.com/photos/terraced-fields-with-yellow-flowers-and-distant-village-R_uOdylZkl0",
+  "license": "Unsplash License",
+  "edit": "자르고 밝기를 올림"
+ }
+]

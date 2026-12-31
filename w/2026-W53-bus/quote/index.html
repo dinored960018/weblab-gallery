@@ -1,121 +1,15 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
-<meta charset="utf-8">
+<meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>견적 — 사람정류장</title>
-<meta name="description" content="날, 시각, 인원, 가는 곳을 문장으로 적거나 칸에 넣으면 차종과 금액이 바로 나옵니다. 입찰을 기다리지 않습니다.">
+<title>페이지 이동 | 사람정류장</title>
+<meta name="description" content="예매로 옮겼습니다.">
+<link rel="icon" type="image/svg+xml" href="../assets/seat-icon.svg">
 <meta name="robots" content="noindex">
-<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
-<link rel="preload" href="../assets/fonts/NanumSquareNeo-dEb.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css">
+<script>(function(){var q=location.search,b='../?step=quote',ax=/[?&]ax=/.test(q);if(ax)b='../';else if(q&&b.indexOf('?')>0)q='&'+q.slice(1);location.replace(b+q+(ax?'':location.hash||''))})()</script>
+<noscript><meta http-equiv="refresh" content="0;url=../?step=quote"></noscript>
+<link rel="stylesheet" href="../assets/seat.css">
 </head>
-<body class="" data-page="quote" data-rel="../">
-<a class="skip" href="#main">본문으로 건너뛰기</a>
-<main id="main" tabindex="-1">
-<div class="top top-sub"><div class="sign">
-<header class="bar">
-  <a class="logo" href="../" aria-label="사람정류장 처음으로"><svg class="mark" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="15.5" fill="none" stroke="currentColor" stroke-width="3"/><circle cx="17" cy="12" r="3.6" fill="currentColor"/><path d="M10.6 26.4v-4.2a6.4 6.4 0 0 1 12.8 0v4.2z" fill="currentColor"/></svg><span>사람정류장</span></a>
-  <nav class="nav" id="nav" aria-label="주 메뉴">
-    <a href="../fleet/">차량</a><a href="../price/">요금</a><a href="../area/">출발 지역</a><a href="../guide/">이용 안내</a><a href="../promise/">20분 약속</a>
-    <a class="nav-more" href="../use/">쓰임별 일정</a><a class="nav-more" href="../faq/">자주 묻는 질문</a><a class="nav-more" href="../about/">회사 소개</a>
-    <a class="nav-q nm" href="../quote/" aria-current="page">견적</a>
-    <button class="nav-ask" type="button" data-dock aria-haspopup="dialog">물어보기</button>
-  </nav>
-  <button class="ask" type="button" data-dock aria-haspopup="dialog">물어보기</button>
-  <a class="tel" href="tel:0200000740"><small>전화 견적</small><b>02-0000-0740</b></a>
-  <button class="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="메뉴 열기"><i></i><i></i><i></i></button>
-</header>
-<div class="ph ph-q">
-  <p class="tag">견적</p>
-  <h1>문장으로 적으면<br>금액이 나옵니다.</h1>
-  <form class="say-form" id="q-say-form" novalidate><label class="sr" for="q-say">일정을 적는 칸</label><textarea id="q-say" name="say" rows="1" autocomplete="off" placeholder="다음 주 토요일 7시 40분 시청에서 강릉 28명" maxlength="140"></textarea><button class="go" type="submit">읽기 <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button></form>
-  <div class="q-ex" role="group" aria-label="예시 문장"><span>예시</span><button type="button" data-say="다음 주 토요일 8시 30분 사당역에서 대전 40명 당일 왕복">결혼식 하객</button><button type="button" data-say="다음 주 금요일 7시 40분 시청에서 강릉 28명 1박 2일">회사 워크숍</button><button type="button" data-say="다음 주 일요일 6시 잠실역에서 속초 45명 당일 왕복">산악회</button><button type="button" data-say="다음 주 수요일 9시 수원에서 용인 80명 당일 왕복">현장 학습</button><button type="button" data-say="다음 주 화요일 5시 30분 판교에서 인천공항 20명 편도">공항 가는 길</button></div>
-  <ol class="steps steps-row" id="q-steps" aria-label="견적을 만드는 단계"><li data-s="read"><span>문장 읽기</span><b></b></li><li data-s="pick"><span>차 고르기</span><b></b></li><li data-s="sum"><span>요금 세기</span><b></b></li><li data-s="check"><span>놓친 것 살피기</span><b></b></li></ol>
-  <p class="sr" id="q-live" aria-live="polite"></p>
-  <ul class="q-chips" id="q-chips" aria-label="문장에서 읽은 것"></ul>
-  <div class="q-ask" id="q-ask" aria-live="polite"></div>
-</div>
-</div></div>
-<section class="sec sec-sub sec-p"><div class="in qw">
-  <form class="q-form" id="q-form" novalidate aria-labelledby="qf-h">
-    <h2 id="qf-h">칸으로 넣기</h2>
-    <div class="fd fd-wide"><span class="fl" id="trip-l">일정</span><div class="seg seg-k" role="group" aria-labelledby="trip-l"><button type="button" data-trip="round-0" aria-pressed="true">당일 왕복</button><button type="button" data-trip="round-1" aria-pressed="false">1박 2일</button><button type="button" data-trip="round-2" aria-pressed="false">2박 3일</button><button type="button" data-trip="one-0" aria-pressed="false">편도</button></div></div>
-    <label class="fd pick "><span class="fl">출발하는 날</span><span class="pv"><span class="fv" data-o="dateFull">2027. 1. 9. 토요일</span><input id="f-date" type="date" value="2027-01-09" data-f="date" aria-label="출발하는 날"></span></label>
-    <label class="fd pick "><span class="fl">출발 시각</span><span class="pv"><span class="fv" data-o="timeK">오전 7:40</span><input id="f-time" type="time" value="07:40" data-f="time" aria-label="출발 시각" step="600"></span></label>
-    <label class="fd pick fd-back"><span class="fl">돌아오는 시각</span><span class="pv"><span class="fv" data-o="backK">정하지 않음</span><input id="f-back" type="time" value="" data-f="back" aria-label="돌아오는 시각" step="600"></span></label>
-    <div class="fd"><label class="fl" for="f-n">타는 인원</label><div class="step " role="group" aria-label="타는 인원"><button type="button" data-step="-1" aria-label="한 명 줄이기">−</button><span class="step-v"><input id="f-n" type="number" inputmode="numeric" min="1" max="180" value="28" data-f="n" aria-label="타는 인원"><span>명</span></span><button type="button" data-step="1" aria-label="한 명 늘리기">+</button></div></div>
-    <div class="fd"><label class="fl" for="f-zone">타는 곳</label><select id="f-zone" data-f="zone" aria-label="타는 곳 지역"><option value="seoul">서울</option><option value="ggs">경기 남부</option><option value="ggn">경기 북부</option><option value="incheon">인천 · 부천</option></select><input id="f-from" type="text" data-f="from" aria-label="타는 곳 이름" placeholder="시청역 3번 출구 앞" maxlength="40" autocomplete="off"></div>
-    <div class="fd"><label class="fl" for="f-to">가는 곳</label><select id="f-to" data-f="to" aria-label="가는 곳"><option value="yongin">용인 45 km</option><option value="airport">인천공항 60 km</option><option value="gapyeong">가평 65 km</option><option value="chuncheon">춘천 100 km</option><option value="daejeon">대전 160 km</option><option value="sokcho">속초 200 km</option><option value="gangneung" selected>강릉 220 km</option><option value="jeonju">전주 230 km</option><option value="andong">안동 230 km</option><option value="gwangju">광주 300 km</option><option value="gyeongju">경주 360 km</option><option value="busan">부산 400 km</option></select><p class="fh">표에 없는 곳은 상담 요청서에 적어 주십시오.</p></div>
-  </form>
-
-  <aside class="q-side" aria-label="견적서"><div class="q-stick">
-    <aside class="board" aria-label="도착 안내" aria-live="polite">
-  <p class="board-h"><span>사람정류장 도착 안내</span><span data-o="date">1월 9일 (토)</span></p>
-  <div class="row"><div><span>버스 <i class="st">도착</i></span><small data-o="kindcount">28인승 우등 1대</small></div><b data-o="arrive">07:20</b></div>
-  <div class="row"><div><span>손님 <span data-o="n">28</span>명</span><small><span data-o="early">20</span>분 뒤 도착 예정</small></div><b data-o="depart">07:40</b></div>
-</aside>
-    <div class="sheet" id="q-sheet">
-      <p class="sheet-h"><span>견적서</span><b class="badge" id="q-badge">초안</b></p>
-      <dl class="sheet-sum"><div><dt>길</dt><dd data-o="route">서울에서 강릉까지, 당일 왕복</dd></div><div><dt>차</dt><dd data-o="kindcount">28인승 우등 1대</dd></div></dl>
-      <ul class="sheet-lines" id="q-lines"><li><span>기본 요금 28인승 우등</span><b>420,000원</b><a href="../price/#rule-base">근거: 기본 요금</a></li><li><span>거리 요금 강릉 왕복 440 km</span><b>594,000원</b><a href="../price/#rule-km">근거: 거리 요금</a></li><li><span>주말 · 공휴일 10% (토요일)</span><b>101,400원</b><a href="../price/#rule-weekend">근거: 주말 · 공휴일</a></li></ul>
-      <p class="sheet-total"><span>합계</span><b data-o="total">1,115,400원</b></p>
-      <p class="note">통행료와 주차비는 실제로 낸 만큼 따로 받습니다. <a href="../price/#extra">근거: 따로 내는 것</a></p>
-      <p class="sheet-state" id="q-state" aria-live="polite">초안입니다. 값을 살펴본 뒤 확인을 눌러 주십시오.</p>
-      <div class="sheet-act"><button type="button" class="go" id="q-ok">확인했습니다</button><a class="lk lk-g" href="#handoff">상담 요청서 쓰기</a></div>
-    </div>
-  </div></aside>
-
-  <section class="q-box" id="q-alerts-box" aria-labelledby="qa-h"><h2 id="qa-h">살펴볼 것 <span id="q-alert-n"></span></h2><ul class="alerts" id="q-alerts" aria-live="polite"></ul></section>
-
-  <section class="q-box" aria-labelledby="qo-h"><h2 id="qo-h">차 세 가지 안</h2><p class="note">같은 인원을 세 차종으로 태웠을 때의 값입니다. 고르면 견적서가 바뀝니다.</p><div class="opts" id="q-options" role="group" aria-labelledby="qo-h"></div></section>
-
-  <section class="q-box" aria-labelledby="qp-h"><h2 id="qp-h">타는 곳별 인원 붙여넣기</h2><p class="note">메신저나 표에서 복사한 줄을 그대로 붙여 넣으면 타는 곳과 인원으로 읽습니다.</p>
-    <div class="paste"><label class="sr" for="q-paste">타는 곳별 인원</label><textarea id="q-paste" rows="4" placeholder="시청역 12명&#10;잠실역 9명&#10;판교 7명"></textarea><button type="button" class="btn" id="q-paste-read">읽기</button></div>
-    <div id="q-paste-out" aria-live="polite"></div></section>
-
-  <section class="q-box" aria-labelledby="ql-h"><h2 id="ql-h">바꾼 기록</h2><p class="note">값을 바꿀 때마다 한 줄씩 남습니다. 줄마다 되돌릴 수 있습니다.</p><ol class="log" id="q-log" aria-live="polite"></ol><p class="log-empty" id="q-log-empty">아직 바꾼 것이 없습니다.</p></section>
-</div></section>
-
-<section class="sec sec-sub sec-cta" id="handoff" aria-labelledby="hf-h"><div class="in"><div class="sign hand">
-  <div class="hand-copy"><p class="exit">상담</p><h2 id="hf-h">사람에게 넘깁니다.</h2><p class="on-g">지금 견적 값과 물어본 내용을 아래에 옮겨 적었습니다. 고쳐 쓰셔도 됩니다. 이 사이트는 가상 브랜드라 실제로 보내지 않습니다.</p><p class="on-g">전화 <a class="hand-tel" href="tel:0200000740">02-0000-0740</a><br>매일 07:00~22:00</p></div>
-  <form class="hand-form" id="hand-form" novalidate>
-    <div class="hf"><label for="h-name">이름</label><input id="h-name" type="text" autocomplete="name" maxlength="20" aria-describedby="h-name-e"><p class="err" id="h-name-e" role="alert"></p></div>
-    <div class="hf"><label for="h-tel">전화번호</label><input id="h-tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="010-0000-0000" maxlength="13" aria-describedby="h-tel-e"><p class="err" id="h-tel-e" role="alert"></p></div>
-    <div class="hf"><label for="h-when">통화하기 좋은 때</label><select id="h-when"><option>오전 9시~12시</option><option>오후 12시~6시</option><option>저녁 6시~9시</option></select></div>
-    <div class="hf hf-wide"><label for="h-note">넘기는 내용 <span class="badge badge-y">초안</span></label><textarea id="h-note" rows="7"></textarea></div>
-    <button class="go" type="submit">요청서 만들기 <svg class="ar" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
-  </form>
-  <div class="hand-done" id="hand-done" tabindex="-1" hidden></div>
-</div></div></section>
-</main>
-<footer class="foot">
-  <div class="foot-road" aria-hidden="true"></div>
-  <div class="in foot-in">
-    <p class="foot-say">버스가 사람을<br>기다립니다.</p>
-    <ul class="foot-nav"><li><a href="../fleet/">차량</a></li><li><a href="../price/">요금 기준</a></li><li><a href="../area/">출발 지역</a></li><li><a href="../use/">쓰임별 일정</a></li><li><a href="../guide/">이용 안내</a></li><li><a href="../promise/">20분 약속</a></li><li><a href="../faq/">자주 묻는 질문</a></li><li><a href="../about/">회사 소개</a></li><li><a href="../terms/">약관 · 개인정보</a></li><li><a href="../quote/">견적</a></li></ul>
-    <div class="foot-info">
-      <p><a class="foot-tel" href="tel:0200000740">02-0000-0740</a></p>
-      <p>매일 07:00~22:00</p>
-      <p>서울 · 경기 · 인천 출발</p>
-      <p>baecha@saram-jeongryujang.example</p>
-    </div>
-    <p class="foot-note">사람정류장은 연습으로 만든 가상 브랜드입니다. 금액, 전화번호, 업체 정보는 지어낸 값이고, 견적과 상담 요청은 어디로도 전송되지 않습니다. 물어보기는 이 사이트의 표와 규칙만으로 답하는 규칙 기반 안내입니다.</p>
-  </div>
-</footer>
-<button class="dock-btn" type="button" data-dock aria-haspopup="dialog" hidden>물어보기</button>
-<div class="dock-scrim" id="dock-scrim" hidden></div>
-<aside class="dock" id="dock" role="dialog" aria-modal="false" aria-labelledby="dock-h" hidden>
-  <div class="dock-top"><h2 id="dock-h">물어보기</h2><p>이 사이트의 표와 규칙으로 답합니다.</p><button type="button" class="dock-x" id="dock-x" aria-label="물어보기 닫기">닫기</button></div>
-  <div class="dock-log" id="dock-log" aria-live="polite"></div>
-  <div class="dock-quick" id="dock-quick" role="group" aria-label="빠른 질문"></div>
-  <form class="dock-form" id="dock-form"><label class="sr" for="dock-q">질문</label><input id="dock-q" type="text" autocomplete="off" placeholder="예: 40명 대전 얼마입니까" maxlength="120"><button type="submit">묻기</button></form>
-</aside>
-
-<script src="../assets/data.js"></script>
-<script src="../assets/calc.js"></script>
-<script src="../assets/tour.js"></script>
-<script src="../assets/site.js"></script>
-<script src="../assets/quote.js"></script>
-</body>
+<body class="sheet"><main><h1>페이지 주소가 바뀌었습니다</h1><p class="lead"><a href="../?step=quote">예매</a></p></main></body>
 </html>
