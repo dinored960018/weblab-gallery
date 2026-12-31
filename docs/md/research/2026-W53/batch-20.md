@@ -17,16 +17,16 @@
 | 8 | 창작 KO | studio/2026-W53-print | 책 한 권부터 찍는 인쇄소. 이름 「한권공장」, 제목 「공장인데, 한 권만 찍습니다.」(사용자 승인 2026-12-30) | 파란 바탕에 배경을 딴 빈 책 한 권과 336px 제목. 부수를 올리면 책이 쌓이고 권당 값이 내려간다 | 끝 · 한권공장 11쪽 · 홈 24,652px |
 | 9 | 모작 | works/2026-W53/clone-06-arboresens | Arboresens · CSSDA WOTD 2026-12-28 · arboresens.fr (프랑스어) | 원본대로 | 끝 · frondaison 32쪽 |
 | 10 | 창작 EN | studio/2026-W53-cheese | 치즈 가게. 이름 「Board Meeting」, 제목 「Board meeting at eight.」(회의라는 말을 치즈 보드 모임으로 뒤집음. 사용자 승인 2026-12-31) | 석판 바탕에 배경을 딴 블루치즈 한 조각과 222px 제목. 몇 명 오는지 넣으면 보드가 짜인다. 참석 · 안건 · 회의록 같은 회의 말을 치즈 순서 · 꺼내 두는 시간에 쓴다 | 끝 · Board Meeting 10쪽 · 홈 18,125px |
-| 11 | 모작 | works/2026-W53/clone-07-eladiodieste | Eladio Dieste · CSSDA WOTD 2026-10-29 · eladiodieste.com (2026-12-31 에 바꿈. 처음 대상 Wonder Vision 은 원본이 자동 접속을 막아 뺐고, 예비 La Revoltosa 는 Three.js 3D 가 중심이라 넘김) | 원본대로 | |
+| 11 | 모작 | works/2026-W53/clone-07-eladiodieste | Eladio Dieste · CSSDA WOTD 2026-10-29 · eladiodieste.com (2026-12-31 에 바꿈. 처음 대상 Wonder Vision 은 원본이 자동 접속을 막아 뺐고, 예비 La Revoltosa 는 Three.js 3D 가 중심이라 넘김) | 원본대로 | 끝 · Rufino Cazal 16쪽 |
 | 12 | 창작 KO | studio/2026-W53-storage | 짐 보관 창고. 이름 「빈방」, 제목 「빈방 있습니다.」(숙소 간판 말을 짐 보관으로 뒤집음. 사용자 지시 「알잘딱 진행」 2026-12-31 로 승인 없이 진행. 처음 후보 「한칸창고」는 한권공장과 꼴이 겹쳐 뺌) | 초록 바탕에 배경을 딴 빈 상자(안이 빈방처럼 보임)와 192px 제목. 맡길 짐을 고르면 방 크기와 월 값이 나온다. 입실 · 퇴실 · 투숙객(짐) 같은 숙소 말을 쓴다 | 끝 · 빈방 11쪽 · 홈 18,509px |
 | 13 | 모작 | works/2026-W53/clone-08-viru | Viru · CSSDA WOTD 2026-09-27 · virugroup.com | 원본대로 | |
-| 14 | 창작 EN | studio/2026-W53-toolhire | 주말 공구 대여점. 이름 「Back by Monday」, 제목 「Back by Monday.」(자리 비움 알림 말을 주말 대여 반납으로 뒤집음. 「알잘딱 진행」 지시로 승인 없이 진행) | 주황 바탕에 318px 제목과 그 글자를 뚫는 드릴. 할 일을 고르면 필요한 공구 한 벌과 주말 값이 나온다 | |
+| 14 | 창작 EN | studio/2026-W53-toolhire | 주말 공구 대여점. 이름 「Back by Monday」, 제목 「Back by Monday.」(자리 비움 알림 말을 주말 대여 반납으로 뒤집음. 「알잘딱 진행」 지시로 승인 없이 진행) | 주황 바탕에 318px 제목과 그 글자를 뚫는 드릴. 할 일을 고르면 필요한 공구 한 벌과 주말 값이 나온다 | 끝 · Back by Monday 11쪽 · 홈 14,876px |
 | 15 | 모작 | works/2026-W53/clone-09-designsociety | The Design Society · CSSDA WOTD 2026-09-19 · thedesignsociety.fr (프랑스어) | 원본대로 | |
-| 16 | 창작 KO | studio/2026-W53-glasses | 동네 안경원. 이름 「잘보이는집」, 제목 「잘 보이고 싶습니다.」(남에게 잘 보이고 싶다는 말을 내 눈에 잘 보이고 싶다로 뒤집음. 「알잘딱 진행」 지시로 승인 없이 진행. 처음 후보 「또렷안경」은 지어낸 말이라 뺌) | 흐린 262px 제목 위에 안경을 얹어 렌즈 안의 「보」「고」만 또렷하다. 도수를 밀면 흐림이 바뀌고, 옆에는 가게 안내가 시력표로 서 있다 | |
+| 16 | 창작 KO | studio/2026-W53-glasses | 동네 안경원. 이름 「잘보이는집」, 제목 「잘 보이고 싶습니다.」(남에게 잘 보이고 싶다는 말을 내 눈에 잘 보이고 싶다로 뒤집음. 「알잘딱 진행」 지시로 승인 없이 진행. 처음 후보 「또렷안경」은 지어낸 말이라 뺌) | 흐린 262px 제목 위에 안경을 얹어 렌즈 안의 「보」「고」만 또렷하다. 도수를 밀면 흐림이 바뀌고, 옆에는 가게 안내가 시력표로 서 있다 | 끝 · 잘보이는집 11쪽 · 홈 19,638px |
 | 17 | 모작 | works/2026-W53/clone-10-thefold | The Fold · CSSDA WOTD 2026-12-14 · thefold.news | 원본대로. 2d 캔버스인지 먼저 잰다 | |
 | 18 | 창작 EN | studio/2026-W53-campsite | 작은 야영장. 이름 「Pitch Black」, 제목 「Pitch black.」(칠흑 같은 어둠이라는 말의 pitch 를 야영 자리 pitch 로 뒤집음. 「알잘딱 진행」 지시로 승인 없이 진행) | 별하늘 사진이 화면 전체. 282px 제목 아래 불 켠 텐트 하나. 날짜와 박 수를 넣으면 들판 지도에서 빈 자리 40곳 가운데 고른다 | |
 | 19 | 모작 | works/2026-W53/clone-11-simonetti | Fratelli Simonetti · CSSDA WOTD 2026-11-21 · fratellisimonetti.com (이탈리아어) | 원본대로 | |
-| 20 | 창작 KO | studio/2026-W53-flower | 동네 꽃집. 이름 후보 「오늘꽃집」 | 오늘 들어온 꽃만 배경을 따서 늘어놓은 진열대. 누르면 다발에 꽂힌다 | |
+| 20 | 창작 KO | studio/2026-W53-flower | 동네 꽃집. 이름 「꽃같은소리」, 제목 「꽃 같은 소리 합니다.」(「~ 같은 소리 하네」 를 말을 꽃으로 바꿔 주는 가게로 뒤집음. 「알잘딱 진행」 지시로 승인 없이 진행. 처음 후보 「오늘꽃집」은 밋밋해서 뺌) | 하늘색 바탕에 검은 수화기에서 꽃이 쏟아진다. 할 말을 적으면 꽃과 값이 정해진다 | |
 
 모작 대상은 2026-12-30 에 cssdesignawards.com 의 WOTD 목록 6쪽(108건)과 각 상세를 실제로 열어 골랐다. 24곳을 1440×900 으로 열어 높이 · 캔버스 · 링크 수를 쟀다. Awwwards 는 그날 502 라서 보지 못했다. 예비: La Revoltosa(CSSDA WOTD 2026-10-03), Point of View(2026-10-12).
 

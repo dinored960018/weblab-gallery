@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>By the job — Back by Monday</title>
+<meta name="description" content="Pick one job or several and give the size. We merge the kits, add the weekend price and the deposit, count the hours and check it fits your car.">
+<meta name="theme-color" content="#f04e12">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f04e12'/%3E%3Crect x='5' y='8' width='22' height='16' rx='2' fill='none' stroke='%2315120f' stroke-width='3'/%3E%3Cpath d='M10 14h12M10 19h12' stroke='%2315120f' stroke-width='2.4'/%3E%3C/svg%3E">
+<link rel="preload" href="../assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/pages.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body class="" data-rel="../" data-page="by-the-job/">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="hd" id="top">
+  <a class="logo" href="../index.html"><i aria-hidden="true"></i><span>Back by Monday</span></a>
+  <nav class="nav" aria-label="Main">
+    <a href="../tools/index.html">The tools</a>
+    <a href="../by-the-job/index.html" aria-current="page">By the job</a>
+    <a href="../prices/index.html">Weekend prices</a>
+    <a href="../how-it-works/index.html">How it works</a>
+    <a href="../find-us/index.html">Find us</a>
+  </nav>
+  <a class="cta" href="../book/index.html">Book a weekend</a>
+</header>
+<div class="sb" id="sb">
+  <a class="logo sb-logo" href="../index.html"><i aria-hidden="true"></i><span>Back by Monday</span></a>
+  <nav class="sb-nav" aria-label="Main, while you scroll">
+    <a href="../tools/index.html">The tools</a><a href="../by-the-job/index.html" aria-current="page">By the job</a><a href="../prices/index.html">Weekend prices</a><a href="../how-it-works/index.html">How it works</a><a href="../find-us/index.html">Find us</a>
+  </nav>
+  <button class="ask" type="button" aria-expanded="false" aria-controls="helper">Ask</button>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  <a class="cta" href="../book/index.html">Book a weekend</a>
+</div>
+<div class="menu" id="menu" hidden>
+  <nav aria-label="All pages">
+    <a href="../tools/index.html">The tools</a><a href="../by-the-job/index.html">By the job</a><a href="../prices/index.html">Weekend prices</a><a href="../how-it-works/index.html">How it works</a><a href="../find-us/index.html">Find us</a>
+    <a href="../faq/index.html">Asked at the counter</a><a href="../about/index.html">About us</a><a href="../terms/index.html">Deposit, late, damage</a>
+  </nav>
+  <p>Unit 2, Cutlers Yard, Neepsend Lane, Sheffield S3 8ZZ · <a href="tel:+441144960142">0114 496 0142</a><br>Pick-up from Friday 3:00pm. Back by Monday 9:00am.</p>
+</div>
+<main id="main">
+<section class="ph has-tool">
+  <h1 class="lt"><span class="ph-l"><span class="w" style="--i:0">What’s</span></span> <span class="ph-l"><span class="w" style="--i:1">the</span> <span class="w" style="--i:2">job?</span></span></h1>
+  <p class="ph-lead">Pick one or several. We merge the kits, so a drill is never hired twice, then price the weekend and check it fits your car.</p>
+  <div class="ph-tool" style="--tw:29;--tr:0deg"><img src="../assets/img/t-washer.webp" alt="The round patio head of a pressure washer" width="718" height="900"></div>
+</section>
+<section class="sec bj" aria-label="Kit builder">
+  <div class="bj-form">
+    <h2 class="h-s">1. The jobs</h2>
+    <ul class="bj-jobs">
+      <li class="bj-job" data-job-row="shelf">
+        <label class="bj-pick"><input type="checkbox" data-job-on="shelf"><span><b>Hang a shelf</b><small>Three tools. One hour. Dead level.</small></span></label>
+        <div class="bj-size" hidden>
+          <span class="bj-ask" id="ask-shelf">How many shelves?</span>
+          <span class="stepper"><button type="button" data-step="shelf" data-by="-1" aria-label="Less">−</button><input type="number" inputmode="numeric" id="n-shelf" data-n="shelf" min="1" max="12" aria-labelledby="ask-shelf" placeholder="?"><button type="button" data-step="shelf" data-by="1" aria-label="More">+</button><span class="unit">shelves</span></span>
+          <label class="bj-way"><span>How</span><select data-way="shelf"><option value="usual">The usual kit</option><option value="bare">Just the drill</option></select></label>
+        </div>
+      </li>
+      <li class="bj-job" data-job-row="floor">
+        <label class="bj-pick"><input type="checkbox" data-job-on="floor"><span><b>Sand a floor</b><small>Loud Saturday. Lovely Sunday.</small></span></label>
+        <div class="bj-size" hidden>
+          <span class="bj-ask" id="ask-floor">How many square metres?</span>
+          <span class="stepper"><button type="button" data-step="floor" data-by="-1" aria-label="Less">−</button><input type="number" inputmode="numeric" id="n-floor" data-n="floor" min="4" max="60" aria-labelledby="ask-floor" placeholder="?"><button type="button" data-step="floor" data-by="1" aria-label="More">+</button><span class="unit">m²</span></span>
+          <label class="bj-way"><span>How</span><select data-way="floor"><option value="usual">The usual kit</option><option value="bare">No edger</option></select></label>
+        </div>
+      </li>
+      <li class="bj-job" data-job-row="hedge">
+        <label class="bj-pick"><input type="checkbox" data-job-on="hedge"><span><b>Cut a hedge</b><small>Ten metres before lunch.</small></span></label>
+        <div class="bj-size" hidden>
+          <span class="bj-ask" id="ask-hedge">How many metres of hedge?</span>
+          <span class="stepper"><button type="button" data-step="hedge" data-by="-1" aria-label="Less">−</button><input type="number" inputmode="numeric" id="n-hedge" data-n="hedge" min="2" max="60" aria-labelledby="ask-hedge" placeholder="?"><button type="button" data-step="hedge" data-by="1" aria-label="More">+</button><span class="unit">metres</span></span>
+          <label class="bj-way"><span>How</span><select data-way="hedge"><option value="usual">The usual kit</option><option value="bare">Just the trimmer</option></select></label>
+        </div>
+      </li>
+      <li class="bj-job" data-job-row="tile">
+        <label class="bj-pick"><input type="checkbox" data-job-on="tile"><span><b>Tile a wall</b><small>Tile Saturday. Grout Sunday.</small></span></label>
+        <div class="bj-size" hidden>
+          <span class="bj-ask" id="ask-tile">How many square metres of wall?</span>
+          <span class="stepper"><button type="button" data-step="tile" data-by="-1" aria-label="Less">−</button><input type="number" inputmode="numeric" id="n-tile" data-n="tile" min="1" max="20" aria-labelledby="ask-tile" placeholder="?"><button type="button" data-step="tile" data-by="1" aria-label="More">+</button><span class="unit">m²</span></span>
+          <label class="bj-way"><span>How</span><select data-way="tile"><option value="usual">The usual kit</option><option value="bare">Mix by hand</option></select></label>
+        </div>
+      </li>
+      <li class="bj-job" data-job-row="patio">
+        <label class="bj-pick"><input type="checkbox" data-job-on="patio"><span><b>Clean a patio</b><small>The before-and-after job.</small></span></label>
+        <div class="bj-size" hidden>
+          <span class="bj-ask" id="ask-patio">How many square metres?</span>
+          <span class="stepper"><button type="button" data-step="patio" data-by="-1" aria-label="Less">−</button><input type="number" inputmode="numeric" id="n-patio" data-n="patio" min="5" max="120" aria-labelledby="ask-patio" placeholder="?"><button type="button" data-step="patio" data-by="1" aria-label="More">+</button><span class="unit">m²</span></span>
+          
+        </div>
+      </li>
+      <li class="bj-job" data-job-row="paper">
+        <label class="bj-pick"><input type="checkbox" data-job-on="paper"><span><b>Strip wallpaper</b><small>Forty years of woodchip. Gone by Sunday.</small></span></label>
+        <div class="bj-size" hidden>
+          <span class="bj-ask" id="ask-paper">How many walls?</span>
+          <span class="stepper"><button type="button" data-step="paper" data-by="-1" aria-label="Less">−</button><input type="number" inputmode="numeric" id="n-paper" data-n="paper" min="1" max="12" aria-labelledby="ask-paper" placeholder="?"><button type="button" data-step="paper" data-by="1" aria-label="More">+</button><span class="unit">walls</span></span>
+          <label class="bj-way"><span>How</span><select data-way="paper"><option value="usual">The usual kit</option><option value="bare">Just the steamer</option></select></label>
+        </div>
+      </li>
+      <li class="bj-job" data-job-row="lay">
+        <label class="bj-pick"><input type="checkbox" data-job-on="lay"><span><b>Lay a floor</b><small>Click. Click. Click. Cut.</small></span></label>
+        <div class="bj-size" hidden>
+          <span class="bj-ask" id="ask-lay">How many square metres?</span>
+          <span class="stepper"><button type="button" data-step="lay" data-by="-1" aria-label="Less">−</button><input type="number" inputmode="numeric" id="n-lay" data-n="lay" min="4" max="60" aria-labelledby="ask-lay" placeholder="?"><button type="button" data-step="lay" data-by="1" aria-label="More">+</button><span class="unit">m²</span></span>
+          <label class="bj-way"><span>How</span><select data-way="lay"><option value="usual">The usual kit</option><option value="bare">Just the jigsaw</option></select></label>
+        </div>
+      </li>
+      <li class="bj-job" data-job-row="deck">
+        <label class="bj-pick"><input type="checkbox" data-job-on="deck"><span><b>Build a deck</b><small>Frame Saturday. Boards Sunday.</small></span></label>
+        <div class="bj-size" hidden>
+          <span class="bj-ask" id="ask-deck">How many square metres?</span>
+          <span class="stepper"><button type="button" data-step="deck" data-by="-1" aria-label="Less">−</button><input type="number" inputmode="numeric" id="n-deck" data-n="deck" min="2" max="30" aria-labelledby="ask-deck" placeholder="?"><button type="button" data-step="deck" data-by="1" aria-label="More">+</button><span class="unit">m²</span></span>
+          <label class="bj-way"><span>How</span><select data-way="deck"><option value="usual">The usual kit</option><option value="bare">No laser</option></select></label>
+        </div>
+      </li>
+      <li class="bj-job" data-job-row="path">
+        <label class="bj-pick"><input type="checkbox" data-job-on="path"><span><b>Break up a path</b><small>The one you’ve been putting off.</small></span></label>
+        <div class="bj-size" hidden>
+          <span class="bj-ask" id="ask-path">How many square metres?</span>
+          <span class="stepper"><button type="button" data-step="path" data-by="-1" aria-label="Less">−</button><input type="number" inputmode="numeric" id="n-path" data-n="path" min="1" max="20" aria-labelledby="ask-path" placeholder="?"><button type="button" data-step="path" data-by="1" aria-label="More">+</button><span class="unit">m²</span></span>
+          <label class="bj-way"><span>How</span><select data-way="path"><option value="usual">The usual kit</option><option value="bare">By hand</option></select></label>
+        </div>
+      </li>
+      <li class="bj-job" data-job-row="gutter">
+        <label class="bj-pick"><input type="checkbox" data-job-on="gutter"><span><b>Clear the gutters</b><small>Twenty minutes up a ladder. Dry walls all winter.</small></span></label>
+        <div class="bj-size" hidden>
+          <span class="bj-ask" id="ask-gutter">How many metres of gutter?</span>
+          <span class="stepper"><button type="button" data-step="gutter" data-by="-1" aria-label="Less">−</button><input type="number" inputmode="numeric" id="n-gutter" data-n="gutter" min="4" max="40" aria-labelledby="ask-gutter" placeholder="?"><button type="button" data-step="gutter" data-by="1" aria-label="More">+</button><span class="unit">metres</span></span>
+          
+        </div>
+      </li>
+    </ul>
+
+    <h2 class="h-s">Or say it</h2>
+    <form class="bj-say" data-say="sentence">
+      <label class="sr" for="bj-q">The jobs, in a sentence</label>
+      <div class="say-row"><input id="bj-q" autocomplete="off" placeholder="Sand the hallway, 12 m²"><button class="btn" type="submit">Read it</button></div>
+      <div class="say-out" data-say-out aria-live="polite"></div>
+    </form>
+    <details class="bj-paste" id="paste">
+      <summary>Paste a to-do list instead</summary>
+      <form data-say="list">
+        <label for="bj-list">One job a line. Anything we don’t know is left out and marked.</label>
+        <textarea id="bj-list" rows="6" placeholder="- sand the lounge floor, 4 x 5 m&#10;- two shelves in the alcove&#10;- sort the gutters, about 12 m"></textarea>
+        <p class="bj-paste-go"><button class="btn" type="submit">Read the list</button><button class="btn line" type="button" data-list-example>Use an example list</button></p>
+        <div class="say-out" data-say-out aria-live="polite"></div>
+      </form>
+    </details>
+
+    <h2 class="h-s">2. Your car</h2>
+    <p class="bj-cars" role="radiogroup" aria-label="Your car"><label><input type="radio" name="car" value="hatch" checked><span>Hatchback<small>takes 1.6 m</small></span></label><label><input type="radio" name="car" value="estate"><span>Estate<small>takes 2 m</small></span></label><label><input type="radio" name="car" value="van"><span>Van<small>takes 4 m</small></span></label></p>
+
+    <h2 class="h-s">3. Already own some of it?</h2>
+    <p class="bj-own" data-own><span class="small">Pick a job first.</span></p>
+  </div>
+
+  <div class="bj-side">
+    <div class="ticket" id="ticket" data-ticket aria-live="polite">
+      <h2 class="tk-h">Hang a shelf</h2>
+      <p class="tk-status">Provisional quote</p>
+      <p>Drill · level · stud finder. £18 Friday to Monday, £40 deposit. This page needs JavaScript to change the kit.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec bj-more" aria-label="Checks, options and working">
+  <div class="bj-alerts" id="alerts"><h2 class="h-m">Before you book</h2><div data-alerts></div></div>
+  <div class="bj-tri" id="three"><h2 class="h-m">Three ways to do it</h2><p class="small">Same jobs, same tables. The cheapest kit, the fastest kit, and the one that forgives a first-timer.</p><div class="tri" data-tri></div></div>
+  <details class="bj-work" id="working"><summary><span class="h-m">Show the working</span><span class="small">Every step, with the rule it used</span></summary><ol data-working></ol></details>
+  <div class="bj-log" id="log"><h2 class="h-m">What you changed</h2><p class="small">Each change can be undone on its own. The others stay.</p><ol data-log></ol></div>
+</section>
+<section class="pf" aria-label="Start from the job">
+  <p class="pf-line">One job? The bar is quicker.</p>
+  <div class="bar" id="bar2" data-bar>
+  <div class="bar-q"><span class="lb" id="bar2-q">What’s the job?</span><span class="chips" role="group" aria-labelledby="bar2-q"><button type="button" data-job="shelf" aria-pressed="true">Hang a shelf</button><button type="button" data-job="floor" aria-pressed="false">Sand a floor</button><button type="button" data-job="hedge" aria-pressed="false">Cut a hedge</button><button type="button" data-job="tile" aria-pressed="false">Tile a wall</button></span></div>
+  <div class="bar-kit"><span class="lb">You’ll need</span><b data-out="kit" aria-live="polite">Drill · level · stud finder</b></div>
+  <div class="bar-res"><p><small>The whole kit, Fri–Mon</small><b data-out="hire" aria-live="polite">£18</b></p><a class="go" href="../by-the-job/index.html">Hire this kit <span aria-hidden="true">→</span></a></div>
+</div>
+</section>
+</main>
+<footer class="ft">
+  <p class="ft-big lt"><span class="ft-l1"><span class="w" style="--i:0">Back</span> <span class="w" style="--i:1">by</span></span> <span class="ft-l2"><span class="w" style="--i:2">Monday.</span></span></p>
+  <div class="ft-cols">
+    <div><h2>Hire</h2><ul><li><a href="../by-the-job/index.html">By the job</a></li><li><a href="../tools/index.html">The tools</a></li><li><a href="../prices/index.html">Weekend prices</a></li><li><a href="../book/index.html">Book a weekend</a></li></ul></div>
+    <div><h2>Know</h2><ul><li><a href="../how-it-works/index.html">How it works</a></li><li><a href="../faq/index.html">Asked at the counter</a></li><li><a href="../terms/index.html">Deposit, late, damage</a></li><li><a href="../about/index.html">About us</a></li></ul></div>
+    <div><h2>Find us</h2><p>Unit 2, Cutlers Yard<br>Neepsend Lane<br>Sheffield S3 8ZZ</p><p><a href="tel:+441144960142">0114 496 0142</a></p><p><a href="../find-us/index.html">Map and directions</a></p></div>
+    <div><h2>Open</h2><p>Fri 7:30 to 7 · pick-up from 3<br>Sat 8 to 12<br>Mon 7:30 to 5 · back by 9<br>Thu 12 to 6<br>Tue, Wed, Sun: shut</p></div>
+  </div>
+  <div class="ft-note">
+    <p><b>This shop is made up.</b> Back by Monday is a design study, not a real business. The shop, the address, the phone number, the tools on the wall and every price are invented. Nothing you type is sent anywhere: kits, quotes and tickets stay in this browser tab, and no payment or deposit is taken.</p>
+    <p>The kit builder and the counter helper are rule based. They read the tables printed on this site and do the sums in front of you. They are not artificial intelligence and they do not guess.</p>
+    <p>Typeface: Archivo, under the <a href="../assets/fonts/OFL.txt">SIL Open Font License 1.1</a>. Photographs from Unsplash, <a href="../terms/index.html#credits">credited here</a>. Drawn and built as a design study.</p>
+  </div>
+</footer>
+<section class="helper" id="helper" hidden aria-label="Ask the counter">
+  <header><div><h2>Ask the counter</h2><p>Rules, not AI. Every answer is read from the tables on this site, with the link. If it isn’t there, I say so.</p></div><button type="button" class="helper-x" aria-label="Close">×</button></header>
+  <div class="helper-log" aria-live="polite"></div>
+  <div class="helper-try"><button type="button">How much is the floor sander?</button><button type="button">What if I’m late?</button><button type="button">Will the ladder fit in my car?</button></div>
+  <form class="helper-form"><label class="sr" for="helper-q">Your question</label><input id="helper-q" autocomplete="off" placeholder="What do I need to cut a hedge?"><button type="submit">Ask</button></form>
+</section>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="../assets/data.js"></script>
+<script src="../assets/kit.js"></script>
+<script src="../assets/site.js"></script>
+<script src="../assets/pages.js"></script>
+<script src="../assets/tour.js"></script>
+</body>
+</html>
