@@ -1,0 +1,5 @@
+/* Board Meeting — paper. Attached by site.js with media="print": every page prints ink on white; the builder prints only the cutting ticket. */
+.hd,.sb,.menu,.dock,.toast,#ax-bar,.skip{display:none!important}
+.p-how .ph,.p-how .ft,.ctl,.hm .say,.guests,.rules,.log,.work,.aob-pick,.lines,.alerts,.sheet-hd,.total,[data-move],.ticket .links{display:none!important}
+*,*::before,*::after{background:#fff!important;color:#000!important;border-color:#777!important;box-shadow:none!important;text-shadow:none!important}
+.hm{padding:0}
