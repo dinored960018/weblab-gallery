@@ -1,0 +1,885 @@
+<!doctype html><html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Distinta dei materiali | Magazzini Corvalto</title><meta name="description" content="Dal progetto ricaviamo quantità, sfridi e ordine di arrivo. Un foglio per piano, leggibile anche da chi posa e da chi paga le bolle."><meta name="robots" content="noindex"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-6 -6 36 36'%3E%3Cpath fill='%23b0162f' d='M-6-6h36v36H-6z'/%3E%3Cpath fill='%23eceae5' d='M5 2h19v5.500H5zM0 9.250h14v5.500H0zM5 16.500h19V22H5z'/%3E%3C/svg%3E"><style>@font-face{font-family:"Inter Tight";src:url(assets/fonts/inter-tight.woff2) format("woff2");font-weight:500 700;font-display:swap}
+:root{--u:calc(min(100vw,1920px)/1920);--mx:calc(var(--u)*35);--carta:#f2f2f0;--testo:#1a1a1a;--scuro:#282828;--chiaro:#eceae5;--pannello:#e8e8e4;--rosso:#b0162f;--dolce:.35s ease-in-out;--quint:cubic-bezier(.65,0,.35,1)}
+@media (orientation:portrait){:root{--u:calc(100svh/900);--mx:5vw}}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{background:var(--carta);color:var(--testo);-webkit-text-size-adjust:100%}
+body{font:500 max(calc(var(--u)*20),14px)/1.4 "Inter Tight",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit;border:0;border-radius:0;background:none;letter-spacing:inherit}
+button{cursor:pointer}
+img{display:block;width:100%;height:100%;object-fit:cover}
+ul,ol{list-style:none}
+:focus-visible{outline:2px solid var(--rosso);outline-offset:3px}
+.pannello :focus-visible,.piede :focus-visible,.cover :focus-visible,.vetrina :focus-visible{outline-color:var(--chiaro)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.salta{position:fixed;left:12px;top:-80px;z-index:200;background:var(--scuro);color:var(--chiaro);padding:12px 18px}
+.salta:focus{top:12px}
+[hidden]{display:none!important}
+
+/* caratteri: N/1920 in orizzontale, N/900 dell'altezza in verticale */
+.t277{font-size:calc(var(--u)*277);line-height:calc(var(--u)*270);letter-spacing:calc(var(--u)*-13);font-weight:500}
+.t160{font-size:calc(var(--u)*160);line-height:calc(var(--u)*150);letter-spacing:calc(var(--u)*-5);font-weight:500}
+.t140{font-size:calc(var(--u)*140);line-height:calc(var(--u)*145);letter-spacing:calc(var(--u)*-.5);font-weight:500}
+.t120{font-size:calc(var(--u)*120);line-height:calc(var(--u)*135);letter-spacing:calc(var(--u)*-.5);font-weight:500}
+.t105{font-size:calc(var(--u)*105);line-height:calc(var(--u)*97);letter-spacing:calc(var(--u)*-.5);font-weight:500}
+.t80{font-size:calc(var(--u)*80);line-height:calc(var(--u)*75);letter-spacing:calc(var(--u)*-.5);font-weight:500}
+.t60{font-size:calc(var(--u)*60);line-height:calc(var(--u)*55);letter-spacing:calc(var(--u)*-.5);font-weight:500}
+.t40{font-size:max(calc(var(--u)*40),22px);line-height:1.05;letter-spacing:calc(var(--u)*-.5);font-weight:500}
+.t34{font-size:max(calc(var(--u)*34),20px);line-height:.95;letter-spacing:calc(var(--u)*-.5);font-weight:500}
+.t26{font-size:max(calc(var(--u)*26),16px);line-height:1;letter-spacing:calc(var(--u)*-.5);font-weight:500}
+.t22{font-size:max(calc(var(--u)*22),14px);line-height:1.227;letter-spacing:calc(var(--u)*-.5);font-weight:500}
+.t18{font-size:max(calc(var(--u)*18),13px);line-height:1.222;letter-spacing:calc(var(--u)*-.5);font-weight:500}
+.t14{font-size:max(calc(var(--u)*14),11px);line-height:1;font-weight:500}
+.rosso{color:var(--rosso)}
+@media (orientation:portrait){
+ .t277{font-size:calc(var(--u)*83.1);line-height:calc(var(--u)*81);letter-spacing:calc(var(--u)*-3.9)}
+ .t160{font-size:min(calc(var(--u)*60),13.4vw);line-height:.94;letter-spacing:-.031em}
+ .t140{font-size:calc(var(--u)*52.5);line-height:1.036}
+ .t120{font-size:min(calc(var(--u)*55),13vw);line-height:1.12}
+ .t105{font-size:min(calc(var(--u)*48.1),12vw);line-height:.925}
+ .t80{font-size:calc(var(--u)*43.3);line-height:.94}
+ .t60{font-size:calc(var(--u)*36);line-height:.917}
+ .t40{font-size:calc(var(--u)*26.7)}
+ .t34{font-size:calc(var(--u)*22.7)}
+}
+
+/* parti comuni */
+.largo{width:calc(100% - var(--mx)*2);margin-inline:auto}
+.linea{position:absolute;left:var(--mx);right:var(--mx);top:0;height:1px;background:#000;opacity:.1;transform-origin:left}
+.sez{position:relative;padding:var(--mx)}
+.eti{position:absolute;left:var(--mx);top:var(--mx);display:flex;align-items:center;gap:calc(var(--u)*10);z-index:2;text-transform:uppercase}
+.eti::before{content:"";width:calc(var(--u)*12);height:calc(var(--u)*12);background:currentColor}
+.col{display:flex;flex-direction:column;align-items:flex-start;gap:calc(var(--u)*38.9);width:calc(var(--u)*900);max-width:100%}
+.col p+p{margin-top:1.4em}
+.col strong,.presenta strong{font-weight:700}
+.dx{margin-left:calc(var(--u)*750)}
+.btn{display:inline-flex;align-items:center;justify-content:space-between;gap:calc(var(--u)*90);border:1px solid transparent;padding:calc(var(--u)*11.1 + 1px) calc(var(--u)*11.1);font-size:max(calc(var(--u)*16),12px);line-height:calc(var(--u)*20);min-height:calc(var(--u)*56);background:var(--chiaro);color:#000;white-space:nowrap;transition:background-color var(--dolce),border-color var(--dolce),color var(--dolce)}
+.btn .fr{width:calc(var(--u)*22);display:flex;justify-content:center;flex:none}
+.fr svg{width:4px;height:8px;fill:currentColor}
+.btn.scuro{background:var(--scuro);color:var(--chiaro)}
+.btn.vuoto{background:none;border-color:rgba(0,0,0,.2);color:var(--scuro)}
+.btn:hover,.btn.scuro:hover,.btn.vuoto:hover{background:var(--rosso);border-color:var(--rosso);color:var(--chiaro)}
+.btn.solo{justify-content:center;gap:0}
+.nastro{display:flex;overflow:hidden;white-space:nowrap;padding-bottom:calc(var(--u)*24);margin-bottom:calc(var(--u)*-24)}
+.nastro>span{display:flex;flex:none;padding:0 calc(var(--u)*75);min-width:max-content}
+.js .nastro>span{animation:scorre var(--dur,40s) linear infinite}
+@keyframes scorre{to{transform:translateX(-100%)}}
+.nastro .ini::first-letter{text-transform:uppercase}
+.nastro .foto{display:inline-block;height:calc(var(--u)*144);width:calc(var(--u)*230);margin:0 calc(var(--u)*300) 0 calc(var(--u)*75);align-self:center}
+@media (orientation:portrait){
+ .eti::before{width:calc(var(--u)*12);height:calc(var(--u)*12)}
+ .eti{gap:calc(var(--u)*8)}
+ .col{width:100%;gap:calc(var(--u)*23.3)}
+ .dx{margin-left:0}
+ .btn{gap:calc(var(--u)*50);line-height:calc(var(--u)*20);padding:calc(var(--u)*13) calc(var(--u)*10);min-height:44px}
+ .nastro>span{padding:0 calc(var(--u)*45)}
+ .nastro .foto{height:calc(var(--u)*46);width:calc(var(--u)*72);margin:0 calc(var(--u)*70) 0 calc(var(--u)*30)}
+}
+
+/* comparsa */
+.js .appare{opacity:0}
+.js .appare.via{opacity:1;transition:opacity .5s cubic-bezier(.45,0,.55,1)}
+.js .cresce{opacity:0;transform:scale(.93)}
+.js .cresce.via{opacity:1;transform:none;transition:opacity .5s cubic-bezier(.45,0,.55,1),transform .5s cubic-bezier(.45,0,.55,1),background-color var(--dolce),color var(--dolce)}
+.js .linea.tira{transform:scaleX(0)}
+.js .linea.tira.via{transform:none;transition:transform 2s cubic-bezier(.45,0,.55,1)}
+.js .parole{visibility:hidden}
+.js .parole.pronte{visibility:visible}
+.js .w{display:inline-block;opacity:0;transform:translateY(10px)}
+.js .via .w,.js .w.via{opacity:1;transform:none;transition:opacity .5s cubic-bezier(.45,0,.55,1) var(--d,0s),transform .5s cubic-bezier(.45,0,.55,1) var(--d,0s)}
+.js .apre{clip-path:inset(50%)}
+.js .apre img{transform:scale(1.3)}
+.js .apre.via{clip-path:inset(0);transition:clip-path 2.7s var(--quint)}
+.js .apre.via img{transform:none;transition:transform 2.7s var(--quint)}
+
+/* testata */
+.testa{position:fixed;inset:0 0 auto;z-index:30;padding-top:calc(var(--u)*35);pointer-events:none;transition:transform var(--dolce)}
+.testa.su{transform:translateY(-105%)}
+.testa.aperta{transform:none}
+.barra{width:max-content;margin:auto;display:flex;pointer-events:auto}
+.barra>*{display:flex;align-items:center;height:calc(var(--u)*79);min-height:52px;background:var(--pannello);border:1px solid var(--pannello);transition:background-color var(--dolce),border-color var(--dolce),color var(--dolce)}
+.barra button{padding:0 max(calc(var(--u)*23),15px)}
+.barra .marca{padding:0 max(calc(var(--u)*23),15px);border-left-color:var(--testo);border-right-color:var(--testo);color:var(--rosso)}
+.barra .marca svg{height:max(calc(var(--u)*24),17px);width:auto;display:block;fill:currentColor}
+.barra .voce{max-width:0;opacity:0;overflow:hidden;white-space:nowrap;text-transform:uppercase;transition:max-width var(--dolce),opacity var(--dolce),margin var(--dolce)}
+.barra:hover .voce,.barra:focus-within .voce{max-width:170px;opacity:1}
+.barra:hover .b-menu .voce,.barra:focus-within .b-menu .voce{margin-left:10px}
+.barra:hover .b-cerca .voce,.barra:focus-within .b-cerca .voce{margin-right:10px}
+.barra button:hover,.barra .marca:hover{background:var(--rosso);border-color:var(--rosso);color:var(--chiaro)}
+.tratti{width:max(calc(var(--u)*24),20px);height:14px;position:relative;flex:none}
+.tratti i{position:absolute;left:0;right:0;height:1.5px;background:currentColor;transition:transform var(--dolce)}
+.tratti i:nth-child(2){top:6px}.tratti i:nth-child(3){top:12px}
+.b-menu:hover i:first-child{transform:translateX(-2px)}.b-menu:hover i:last-child{transform:translateX(2px)}
+.lente{width:18px;height:18px;flex:none;transition:transform var(--dolce);fill:none;stroke:currentColor;stroke-width:1.5}
+.b-cerca:hover .lente{transform:rotate(15deg)}
+.aperta .barra button{border-color:var(--pannello)}
+.aperta .barra .attivo{background:var(--rosso);color:var(--chiaro)}
+.chiudi{position:absolute;right:var(--mx);top:calc(var(--u)*35 + max(calc(var(--u)*39.5),26px));transform:translateY(-50%);display:flex;align-items:center;gap:8px;color:var(--chiaro);opacity:0;visibility:hidden;font-size:max(calc(var(--u)*24),16px);min-height:44px;transition:opacity var(--dolce),visibility var(--dolce)}
+.chiudi svg,.x svg{width:16px;height:16px;stroke:currentColor;stroke-width:1.5;fill:none;transition:transform var(--dolce)}
+.chiudi:hover svg,.x:hover svg{transform:rotate(180deg)}
+.aperta .chiudi{opacity:1;visibility:visible;pointer-events:auto}
+@media (orientation:portrait){
+ .testa{padding-top:calc(var(--u)*22)}
+ .barra>*{height:calc(var(--u)*48);min-height:44px}
+ .barra .voce{max-width:none;opacity:1}
+ .barra .b-menu .voce{margin-left:12px}.barra .b-cerca .voce{margin-right:10px}
+ .voce .lungo,.marca .lungo{display:none}
+ .barra button,.barra .marca{padding:0 11px}
+ .barra .marca svg{height:20px}
+ .aperta .barra{visibility:hidden}
+ .chiudi{top:calc(var(--u)*22 + 24px);font-size:calc(var(--u)*20)}
+}
+
+/* menu */
+.pannello{position:fixed;inset:0;z-index:20;background:var(--rosso);color:var(--chiaro);opacity:0;visibility:hidden;transition:opacity .3s ease-in-out,visibility .3s ease-in-out;overflow:auto;overscroll-behavior:contain}
+.pannello.on{opacity:1;visibility:visible}
+.menu .in{position:relative;min-height:100%;padding:calc(var(--u)*144.5) 0 0;display:flex;flex-direction:column}
+.menu .griglia{position:relative;flex:1;display:grid;grid-template-columns:calc(var(--u)*600) 1fr 1fr;grid-template-rows:auto 1fr}
+.lb{position:absolute;background:#fff;opacity:.2;transition:transform 1.4s cubic-bezier(.45,0,.55,1) var(--d,0s)}
+.lb.o{top:0;height:1px;left:0;right:0;transform-origin:left;transform:scaleX(0)}
+.lb.v{width:1px;top:0;bottom:0;transform-origin:top;transform:scaleY(0)}
+.on .lb{transform:none}
+.menu .m-nav{grid-row:1/3;padding:calc(var(--u)*35) calc(var(--u)*50) calc(var(--u)*35) 0}
+.menu .cella{position:relative;padding:calc(var(--u)*35) calc(var(--u)*50) calc(var(--u)*40)}
+.menu h2{text-transform:uppercase;margin-bottom:max(calc(var(--u)*22),14px)}
+.menu ul{display:flex;flex-direction:column;gap:calc(var(--u)*6.7);align-items:flex-start}
+.menu li{position:relative}
+.menu li a{position:relative;display:inline-block}
+.menu .g{font-size:min(calc(var(--u)*50),5.6vh);line-height:1.1;letter-spacing:calc(var(--u)*-.5)}
+.menu .p{font-size:max(calc(var(--u)*20),13.5px);line-height:1.4;letter-spacing:calc(var(--u)*-.5)}
+.menu .sotto{padding:calc(var(--u)*5) 0 calc(var(--u)*5) calc(var(--u)*50)}
+.menu .fila{flex-flow:row wrap;gap:calc(var(--u)*6.7) max(calc(var(--u)*7),5px)}
+.menu li a::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform var(--dolce)}
+.menu li a:hover::before,.menu li a:focus-visible::before{transform:none}
+.menu .cella a:hover{z-index:4}
+.segue{position:absolute;left:100%;top:50%;height:150px;width:auto;max-width:none;opacity:0;pointer-events:none;transition:opacity .2s ease-in-out;transform:translate(var(--sx,0),calc(-50% + var(--sy,0px)));z-index:5}
+a:hover>.segue{opacity:1}
+.menu .fondo{position:relative;height:calc(var(--u)*110);display:flex;align-items:center;justify-content:space-between}
+.menu .fondo svg{height:max(calc(var(--u)*30),22px);fill:currentColor}
+.menu .legale{display:flex;justify-content:space-between;gap:16px;text-transform:uppercase;margin-top:calc(var(--u)*55)}
+.menu .w,.cerca .w{transition:opacity .5s,transform .5s;transition-delay:var(--d,0s)}
+.js .pannello .w{opacity:0;transform:translateY(10px)}
+.js .pannello.on .w{opacity:1;transform:none}
+@media (orientation:portrait){
+ .menu .in{padding-top:calc(var(--u)*89)}
+ .menu .griglia{grid-template-columns:1fr;grid-template-rows:1fr}
+ .menu .cella,.menu .lb.v{display:none}
+ .menu .m-nav{grid-row:auto;padding:calc(var(--u)*22) 0}
+ .menu .g{font-size:min(calc(var(--u)*43),12vw);line-height:1.14}
+ .menu .p{font-size:calc(var(--u)*21)}
+ .menu .sotto{padding-left:30px;gap:calc(var(--u)*10)}
+ .menu .fondo{height:calc(var(--u)*82);font-size:calc(var(--u)*18)}
+}
+
+/* ricerca */
+.cerca .in{position:relative;padding:calc(var(--u)*144.5) 0 40px}
+.cerca .riga{position:relative;display:flex;align-items:center;gap:20px;height:max(calc(var(--u)*107),64px)}
+.cerca input{flex:1;min-width:0;height:100%;font-size:calc(var(--u)*60);letter-spacing:calc(var(--u)*-.5);outline-offset:-4px}
+.cerca input::placeholder{color:var(--chiaro);opacity:.62}
+.cerca input::-webkit-search-cancel-button{display:none}
+.cerca .riga .btn{width:calc(var(--u)*200);min-width:110px}
+.cerca .riga svg{width:16px;height:16px;stroke:currentColor;stroke-width:1.5;fill:none}
+.cerca h2{margin-bottom:calc(var(--u)*27)}
+.cerca .corpo{transition:opacity .3s}
+.cerca .corpo.muta{opacity:0}
+.cerca .due{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--u)*67);padding:calc(var(--u)*33) 0}
+.cerca .minia{display:grid;grid-template-columns:repeat(6,1fr);gap:calc(var(--u)*20)}
+.cerca .minia a{display:block;font-size:max(calc(var(--u)*14),11px);line-height:1.2;transition:opacity var(--dolce)}
+.cerca .minia a:hover{opacity:.7}
+.cerca .minia span{display:block;aspect-ratio:1;margin-bottom:calc(var(--u)*12);overflow:hidden}
+.cerca .minia b{font-weight:500;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cerca .tag{position:relative;padding:calc(var(--u)*33) 0}
+.cerca .tag div{display:flex;flex-wrap:wrap;gap:calc(var(--u)*13)}
+.cerca .tag button{border:1px solid rgba(255,255,255,.3);border-radius:99px;padding:calc(var(--u)*7) calc(var(--u)*20);min-height:28px;font-size:max(calc(var(--u)*14),12px);transition:background-color var(--dolce),border-color var(--dolce)}
+.cerca .tag button:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5)}
+.cerca .gruppi{display:grid;grid-template-columns:repeat(3,1fr);position:relative}
+.cerca .gruppo{position:relative;padding:calc(var(--u)*33) calc(var(--u)*33) calc(var(--u)*40) 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.cerca .gruppo+.gruppo{padding-left:calc(var(--u)*33)}
+.cerca .gruppo:nth-child(3n+1){padding-left:0}
+.cerca .gruppo:not(:nth-child(3n)){border-right:1px solid rgba(255,255,255,.2)}
+.cerca .gruppo li{padding:calc(var(--u)*7) 0;transition:transform .3s ease-in-out}
+.cerca .gruppo li:hover{transform:translateX(10px)}
+.cerca .niente{padding:calc(var(--u)*50) 0}
+@media (orientation:portrait){
+ .cerca .in{padding-top:calc(var(--u)*89)}
+ .cerca .riga{height:calc(var(--u)*62)}
+ .cerca input{font-size:calc(var(--u)*22)}
+ .cerca .riga .btn{height:100%;width:36%}
+ .cerca .due{grid-template-columns:1fr;gap:calc(var(--u)*30);padding:calc(var(--u)*22) 0}
+ .cerca .due>.lb.v{display:none}
+ .cerca .minia{grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*20)}
+ .cerca .minia a:nth-child(n+4){display:none}
+ .cerca .minia a{font-size:calc(var(--u)*17)}
+ .cerca .tag{padding:calc(var(--u)*20) 0}
+ .cerca .tag button:nth-child(n+11){display:none}
+ .cerca .tag button{min-height:32px;padding:4px 10px}
+ .cerca .tag div{gap:6px}
+ .cerca .gruppi{grid-template-columns:1fr}
+ .cerca .gruppo,.cerca .gruppo+.gruppo{padding:calc(var(--u)*20) 0;border-right:0!important}
+}
+
+/* hero di casa */
+.hero{position:relative;height:100vh;height:100svh;overflow:hidden;background:var(--testo);color:var(--chiaro)}
+.hero .sfondo{position:absolute;inset:0}
+.hero .sfondo::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.35)}
+.hero h1{font-size:calc(var(--u)*238);position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;white-space:nowrap}
+.hero .sotto{position:absolute;right:var(--mx);bottom:var(--mx);display:flex;flex-direction:column;align-items:flex-end;gap:calc(var(--u)*27.8);text-align:right;max-width:calc(var(--u)*840)}
+.hero .giu{position:absolute;left:var(--mx);bottom:var(--mx)}
+.hero .sotto p{line-height:1.154}
+.hero .tre{position:absolute;inset:0;display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*204);align-items:center;margin:0 var(--mx);text-align:center;text-transform:uppercase;font-weight:600;pointer-events:none;opacity:0}
+.hero .tre span:first-child{text-align:left}.hero .tre span:last-child{text-align:right}
+.js.prima .hero .sfondo{clip-path:inset(50% 50%)}
+@media (orientation:portrait){
+ .hero h1{left:var(--mx);right:var(--mx);text-align:left;white-space:normal;font-size:21vw;line-height:.885;letter-spacing:-.043em}
+ .hero .sotto{left:var(--mx);max-width:none;gap:calc(var(--u)*25)}
+ .hero .sotto p{text-align:left;line-height:1.3;font-size:calc(var(--u)*20.8)}
+ .hero .giu{display:none}
+ .hero .tre{gap:12px}
+}
+
+/* chi siamo, reparti, marchi in casa */
+.chi .col{width:calc(var(--u)*900);padding:calc(var(--u)*222) calc(var(--u)*100) calc(var(--u)*222) 0;margin-left:calc(var(--u)*930)}
+.reparti .alto{padding:calc(var(--u)*117) var(--mx) var(--mx);display:flex;justify-content:space-between;align-items:center}
+.reparti{position:relative;padding-bottom:calc(var(--u)*222)}
+.marchi-casa .sez{padding-top:calc(var(--u)*107);padding-bottom:calc(var(--u)*202)}
+.marchi-casa{position:relative;padding-bottom:calc(var(--u)*222)}
+.nomi>span{padding:0}
+.nomi b{font-weight:500;padding:0 calc(var(--u)*75)}
+@media (orientation:portrait){
+ .chi .col{width:100%;margin:0;padding:calc(var(--u)*60) 0}
+ .reparti .alto{padding:calc(var(--u)*67) var(--mx) calc(var(--u)*21);display:block}
+ .reparti .alto .t140{display:none}
+ .reparti{padding-bottom:calc(var(--u)*60);margin-top:calc(var(--u)*45)}
+ .marchi-casa .sez{padding-top:calc(var(--u)*60);padding-bottom:calc(var(--u)*76)}
+ .marchi-casa{padding-bottom:calc(var(--u)*21)}
+ .nomi b{padding:0 calc(var(--u)*45)}
+}
+
+/* cursori a scorrimento */
+.scor .guida{display:flex;align-items:flex-end;gap:calc(var(--u)*50);margin:0 var(--mx) calc(var(--u)*33.3)}
+.scor .rotaia{position:relative;flex:1;height:3px;background:rgba(0,0,0,.1);cursor:pointer;touch-action:none}
+.scor .rotaia::before{content:"";position:absolute;inset:-14px 0}
+.scor .pezzo{position:absolute;left:0;top:0;height:3px;width:20.4%;background:var(--testo);cursor:grab;transition:transform .5s cubic-bezier(.25,.46,.45,.94)}
+.scor .pezzo::before{content:"";position:absolute;inset:-14px 0}
+.scor .conta{display:flex;align-items:center;justify-content:space-between;width:calc(var(--u)*210);min-width:140px;height:calc(var(--u)*56);min-height:40px;background:var(--chiaro);font-size:max(calc(var(--u)*16),12px)}
+.scor .conta button{height:100%;width:34%;display:flex;align-items:center;justify-content:center;transition:color var(--dolce)}
+.scor .conta button:first-child svg{transform:rotate(180deg)}
+.scor .conta button:hover{color:var(--rosso)}
+.scor .conta svg{width:5px;height:9px;fill:currentColor}
+.scor .finestra{overflow:hidden;touch-action:pan-y;cursor:grab}
+.scor .finestra.tira{cursor:grabbing}
+.scor .fila{display:flex;will-change:transform}
+.scor .fila>*{flex:none;width:var(--w,28vw);margin:0 5px;user-select:none}
+.scor.sotto-guida{display:flex;flex-direction:column-reverse}
+.scor.sotto-guida .guida{margin:calc(var(--u)*67) var(--mx) 0}
+.scor .avviso{font-size:max(calc(var(--u)*14),11px);width:calc(var(--u)*210);text-align:center;white-space:nowrap}
+.galleria .fila>*{height:calc(var(--u)*877)}
+.galleria.larga .fila>*{height:calc(var(--u)*660)}
+.galleria{padding-bottom:calc(var(--u)*96)}
+@media (orientation:portrait){
+ .scor .guida{flex-direction:column;align-items:stretch;gap:calc(var(--u)*20.8);margin-bottom:calc(var(--u)*20)}
+ .scor .rotaia{flex:none}
+ .scor .conta{width:100%;height:calc(var(--u)*50)}
+ .scor .conta button{width:60px}
+ .scor .avviso{display:none}
+ .galleria .fila>*{height:calc(var(--u)*480)}
+ .galleria.larga .fila>*{height:calc(var(--u)*330)}
+ .galleria{padding-bottom:calc(var(--u)*40)}
+}
+
+/* schede */
+.scheda{display:block;color:#000;transition:color var(--dolce),opacity var(--dolce)}
+.scheda .foto{display:block;height:calc(var(--u)*367);overflow:hidden;margin-bottom:calc(var(--u)*11);background:var(--pannello)}
+.scheda img{transition:transform var(--dolce)}
+.scheda .r{display:flex;justify-content:space-between;align-items:flex-start;gap:calc(var(--u)*50)}
+.scheda .r b{font-weight:500;width:70%}
+.scheda .r i{font-style:normal}
+.scheda .n{font-size:max(calc(var(--u)*14),11px);margin-right:calc(var(--u)*25)}
+.scheda .btn{margin-top:calc(var(--u)*22)}
+a.scheda:hover{color:var(--rosso);opacity:.9}
+a.scheda:hover img{transform:scale(1.04)}
+a.scheda:hover .btn{background:var(--rosso)}
+.tris{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*83) calc(var(--u)*25);padding:0 var(--mx)}
+.tris .scheda .r b{width:52%}
+@media (orientation:portrait){
+ .scheda .foto{height:calc(var(--u)*360);margin-bottom:calc(var(--u)*10)}
+ .tris{grid-template-columns:1fr;gap:calc(var(--u)*46)}
+ .tris .scheda .r b{width:80%}
+ .scheda .n{font-size:calc(var(--u)*14);margin-right:10px}
+}
+
+/* cantieri a tutto schermo */
+.vetrina{position:relative;height:100vh;height:100svh;overflow:hidden;color:var(--chiaro);background:var(--testo)}
+.vetrina .eti{color:var(--chiaro)}
+.vetrina .fisso{position:absolute;left:var(--mx);top:calc(var(--u)*71);z-index:3;width:calc(var(--u)*1000);align-items:flex-start}
+.vetrina .fisso div{max-width:calc(var(--u)*500);font-weight:700}
+.vetrina .finestra,.vetrina .fila{height:100%}
+.vetrina .scor{height:100%}
+.vetrina .fila>*{position:relative;width:var(--w,100vw);margin:0;height:100%}
+.vetrina .quadro{position:absolute;inset:0}
+.vetrina .quadro::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.5)}
+.vetrina .dett{position:absolute;left:calc(var(--u)*1000);right:var(--mx);top:50%;transform:translateY(-50%);display:flex;flex-direction:column;align-items:flex-start;gap:calc(var(--u)*27.8);z-index:2}
+.vetrina .dett h3{max-width:calc(var(--u)*720)}
+.vetrina .guida{position:absolute;left:var(--mx);right:var(--mx);bottom:calc(var(--u)*33);margin:0;z-index:3}
+.vetrina .rotaia{background:rgba(255,255,255,.5)}
+.vetrina .pezzo{background:var(--chiaro)}
+.vetrina .conta{background:var(--scuro)}
+.vetrina .conta button:hover{color:#fff}
+@media (orientation:portrait){
+ .vetrina .fisso{display:none}
+ .vetrina .dett{left:var(--mx);align-items:center;text-align:center;gap:calc(var(--u)*25)}
+ .vetrina .guida{bottom:calc(var(--u)*20)}
+}
+
+/* griglia a caselle */
+.servizi{position:relative}
+.servizi .intro{position:absolute;left:0;top:0;padding:calc(var(--u)*107) var(--mx) 0;z-index:1}
+.caselle{display:grid;grid-template-columns:repeat(3,1fr)}
+.casella{position:relative;min-height:calc(var(--u)*469);padding:calc(var(--u)*44.4);display:flex;flex-direction:column;align-items:flex-start;gap:calc(var(--u)*44.4);transition:background-color var(--dolce),color var(--dolce)}
+.casella::before,.casella::after{content:"";position:absolute;background:#000;opacity:.1}
+.casella::before{left:0;right:0;top:0;height:1px}
+.casella::after{right:0;top:0;bottom:0;width:1px}
+.casella:nth-child(3n)::after{display:none}
+.casella .num{border:1px solid rgba(0,0,0,.3);padding:calc(var(--u)*11);transition:border-color var(--dolce)}
+.casella p{max-width:calc(var(--u)*475);padding-right:calc(var(--u)*20)}
+.casella .btn{margin-top:auto}
+.casella.piena:hover{background:var(--scuro);color:var(--carta)}
+.casella.piena:hover .num{border-color:var(--carta)}
+.casella.piena:hover .btn{background:var(--carta);color:var(--scuro);border-color:var(--carta)}
+.casella.piena:hover .btn:hover{background:var(--rosso);color:var(--chiaro);border-color:var(--rosso)}
+@media (orientation:portrait){
+ .servizi .intro{position:relative;padding:calc(var(--u)*60) var(--mx) calc(var(--u)*77)}
+ .caselle{grid-template-columns:1fr;margin:0 calc(var(--mx)*-1);width:100vw}
+ .caselle.largo{width:100%;margin:0}
+ .casella{min-height:calc(var(--u)*375);padding:var(--mx);gap:calc(var(--u)*26.7)}
+ .casella:not(.piena){display:none}
+ .casella p{max-width:92%;padding:0}
+ .casella::after{display:none}
+}
+
+/* scuola e quaderno in casa */
+.blocco{position:relative}
+.blocco .intro{padding:calc(var(--u)*107) var(--mx) calc(var(--u)*113)}
+.scuola-casa{padding-bottom:calc(var(--u)*70)}
+.quaderno-casa{padding-bottom:calc(var(--u)*200)}
+@media (orientation:portrait){
+ .blocco .intro{padding:calc(var(--u)*60) var(--mx) calc(var(--u)*42)}
+ .scuola-casa,.quaderno-casa{padding-bottom:calc(var(--u)*60)}
+}
+
+/* contatti in fondo */
+.scrivi{position:relative;height:calc(var(--u)*720);background:var(--pannello);transition:background-color var(--dolce),color var(--dolce);display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden}
+.scrivi:hover{background:var(--testo);color:var(--chiaro)}
+.scrivi .mail{white-space:nowrap;padding:calc(var(--u)*30) 0 calc(var(--u)*56)}
+.scrivi .due{display:flex;gap:calc(var(--u)*14)}
+.scrivi:hover .btn{border-color:rgba(255,255,255,.3)}
+@media (orientation:portrait){
+ .scrivi{height:calc(var(--u)*455);justify-content:flex-end;padding-bottom:calc(var(--u)*33)}
+ .scrivi .mail{align-self:flex-start;padding:0 0 calc(var(--u)*26);width:100vw;overflow:hidden}
+ .scrivi .due{flex-direction:column;width:60%}
+}
+
+/* piede */
+.piede{background:var(--testo);color:var(--chiaro);padding:var(--mx)}
+.piede .su{display:inline-flex;align-items:center;font-weight:600;min-height:28px;text-transform:uppercase}
+.piede .colonne{display:grid;grid-template-columns:repeat(3,1fr);margin:calc(var(--u)*160) 0 calc(var(--u)*167)}
+.piede h2{text-transform:uppercase;margin-bottom:calc(var(--u)*33)}
+.piede ul{display:flex;flex-direction:column;gap:calc(var(--u)*5.6);align-items:flex-start}
+.piede li a{transition:opacity var(--dolce);display:block}
+.piede li a:hover,.piede .soc a:hover,.piede .bassa a:hover,.piede .su:hover{opacity:.6}
+.piede .firma{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.piede .soc{display:flex;flex-direction:row;flex:none;gap:calc(var(--u)*27);text-transform:uppercase;font-weight:600;font-size:max(calc(var(--u)*24),14px)}
+.piede .soc li{line-height:.7}
+.piede .soc li+li{border-left:1px solid rgba(255,255,255,.5);padding-left:calc(var(--u)*27)}
+.piede .bassa{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-top:1px solid rgba(255,255,255,.3);margin-top:calc(var(--u)*45);padding-top:calc(var(--u)*24)}
+.piede .bassa div{display:flex;align-items:center;gap:calc(var(--u)*27)}
+.piede .bassa svg{height:max(calc(var(--u)*24),16px);fill:currentColor}
+.piede .bassa p:last-child{text-align:right}
+.piede .bassa nav{display:flex;gap:18px;text-transform:uppercase}
+@media (orientation:portrait){
+ .piede .colonne{grid-template-columns:1fr;gap:calc(var(--u)*45);margin:calc(var(--u)*40) 0 calc(var(--u)*45)}
+ .piede h2{margin-bottom:calc(var(--u)*20)}
+ .piede .firma{flex-direction:column;align-items:flex-start;gap:calc(var(--u)*24)}
+ .piede .firma .t160{font-size:min(calc(var(--u)*41),10.6vw);line-height:1.08}
+ .piede .soc{font-size:calc(var(--u)*16);gap:16px}
+ .piede .soc li+li{padding-left:16px}
+ .piede .bassa{grid-template-columns:1fr;gap:calc(var(--u)*30);margin-top:calc(var(--u)*24)}
+ .piede .bassa div{flex-direction:column;align-items:flex-start}
+ .piede .bassa p:last-child{text-align:left}
+}
+
+/* apertura rossa delle pagine */
+.presenta{background:var(--chiaro);padding-top:calc(var(--u)*278)}
+.presenta .nastro{position:relative;z-index:1;margin-bottom:calc(var(--u)*-18)}
+.presenta .foto-larga{height:calc(var(--u)*610)}
+.presenta .testo{padding:calc(var(--u)*111) 0 calc(var(--u)*111) calc(var(--u)*60);width:calc(var(--u)*960)}
+.presenta .testo p+p,.apri-testo p+p{margin-top:1.4em}
+.presenta .testo .forte,.apri-testo .forte{font-weight:700;font-size:max(calc(var(--u)*22),15px);line-height:1.3}
+@media (orientation:portrait){
+ .presenta{padding-top:calc(var(--u)*92)}
+ .presenta .nastro{margin-bottom:calc(var(--u)*-8)}
+ .presenta .foto-larga{height:calc(var(--u)*692)}
+ .presenta .testo{width:auto;padding:calc(var(--u)*46) var(--mx)}
+}
+
+/* storia */
+.storia .col{width:100%;padding:calc(var(--u)*72) 0 calc(var(--u)*167)}
+.storia .col>div{width:calc(var(--u)*900);max-width:100%}
+.storia .giu-1{display:block;margin-top:1em}
+.settori{position:relative;margin:calc(var(--u)*278) 0;padding-top:calc(var(--u)*222)}
+.formazione .col{padding:calc(var(--u)*72) 0 calc(var(--u)*167)}
+.formazione .chiusa{padding:calc(var(--u)*222) var(--mx) calc(var(--u)*167)}
+.formazione{position:relative}
+.formazione .chiusa h2{width:calc(var(--u)*900);max-width:100%;margin-left:calc(var(--u)*750)}
+@media (orientation:portrait){
+ .storia .col,.formazione .col{padding:calc(var(--u)*42) 0 calc(var(--u)*60)}
+ .settori{margin:calc(var(--u)*70) 0;padding-top:calc(var(--u)*70)}
+ .formazione .chiusa{padding:calc(var(--u)*60) var(--mx)}
+ .formazione .chiusa h2{margin:0}
+}
+
+/* pagina reparti e segnalazioni */
+.apri{padding-top:calc(var(--u)*139)}
+.apri-testo{width:calc(var(--u)*1000);max-width:calc(100% - var(--mx)*2);padding-top:calc(var(--u)*39)}
+.apri.cap{padding-bottom:calc(var(--u)*139)}
+.cap .btn{margin-top:calc(var(--u)*39)}
+.lista-rep{padding:calc(var(--u)*139) 0}
+@media (orientation:portrait){
+ .apri{padding-top:calc(var(--u)*120)}
+ .lista-rep{padding:calc(var(--u)*50) 0}
+ .apri.cap{padding-bottom:calc(var(--u)*70)}
+}
+
+/* copertina delle schede */
+.cover{position:relative;height:100vh;height:100svh;color:var(--chiaro);background:var(--testo);overflow:hidden}
+.cover .sfondo{position:absolute;inset:0}
+.cover .sfondo::after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.5)}
+.cover.leggera .sfondo::after{background:rgba(0,0,0,.28)}
+.cover h1{position:absolute;left:var(--mx);right:var(--mx);top:calc(var(--u)*167)}
+.cover h1.alta{top:calc(var(--u)*128)}
+.cover.centro h1{top:50%;transform:translateY(-50%);text-align:center}
+.cover .piede-c{position:absolute;right:var(--mx);bottom:calc(var(--u)*33);text-align:right}
+.titolone{padding:calc(var(--u)*205) 0 calc(var(--u)*133)}
+.dopo .col{width:calc(var(--u)*900);margin-left:calc(var(--u)*785);padding-bottom:calc(var(--u)*222)}
+.dopo .t80{padding:calc(var(--u)*117) var(--mx) calc(var(--u)*44)}
+.dopo ul li{margin-bottom:.55em}
+.dopo{position:relative}
+.meta{display:grid;grid-template-columns:1fr 1fr;min-height:100vh;min-height:100svh;margin-top:5px}
+.meta .apre{min-height:100%}
+.meta .testo{padding:calc(var(--u)*30)}
+.altri{position:relative;padding-bottom:calc(var(--u)*167)}
+.altri .capo{display:flex;justify-content:flex-end;padding:var(--mx) var(--mx) calc(var(--u)*111)}
+.altri-sett{position:relative;padding:calc(var(--u)*167) 0 calc(var(--u)*166);margin-top:calc(var(--u)*71)}
+@media (orientation:portrait){
+ .cover h1,.cover h1.alta{top:calc(var(--u)*92)}
+ .titolone{padding:calc(var(--u)*90) 0 calc(var(--u)*46)}
+ .dopo .col{width:auto;margin:0 var(--mx);padding-bottom:calc(var(--u)*80)}
+ .dopo .t80{padding-top:calc(var(--u)*70)}
+ .meta{grid-template-columns:1fr;min-height:0}
+ .meta .apre{height:calc(var(--u)*560)}
+ .meta .testo{padding:calc(var(--u)*40) var(--mx) calc(var(--u)*50)}
+ .altri .capo{padding:calc(var(--u)*56) var(--mx) calc(var(--u)*30);justify-content:flex-start}
+ .altri-sett{padding:calc(var(--u)*70) 0;margin-top:calc(var(--u)*20)}
+}
+
+/* righe */
+.riga{position:relative;display:grid;grid-template-columns:calc(var(--u)*485) calc(var(--u)*430) 1fr auto;align-items:center;padding:calc(var(--u)*22) var(--mx);min-height:40px;font-size:max(calc(var(--u)*14),11.5px);line-height:1.1;transition:background-color var(--dolce),color var(--dolce)}
+.riga::after{content:"";position:absolute;left:var(--mx);right:var(--mx);bottom:0;height:1px;background:#000;opacity:.3;transition:opacity var(--dolce)}
+a.riga:hover{background:var(--scuro);color:var(--chiaro);z-index:3}
+a.riga:hover::after{opacity:0}
+.riga .segue{left:calc(var(--mx) + var(--u)*485);height:calc(var(--u)*200)}
+.altri .riga,.f-lista .riga{color:#000}
+@media (orientation:portrait){
+ .riga{grid-template-columns:auto 1fr;gap:20px;min-height:44px;font-size:calc(var(--u)*14.7)}
+ .riga span:nth-child(2){text-align:right}
+ .riga span:nth-child(3),.riga span:nth-child(4),.riga .segue{display:none}
+ .riga::after{display:none}
+ a.riga{color:var(--rosso)!important}
+ .altri a.riga{color:#000!important}
+ .altri .riga::after{display:block;opacity:.15}
+}
+
+/* elenchi con filtri */
+.elenco{padding:calc(var(--u)*111) 0 calc(var(--u)*222)}
+.filtri .prima-r{display:flex;align-items:flex-start;padding-bottom:calc(var(--u)*27.8);border-bottom:1px solid rgba(0,0,0,.3);gap:calc(var(--u)*39)}
+.filtri .btn{font-size:max(calc(var(--u)*24),14px)}
+.filtri .tutti{width:calc(var(--u)*192);min-width:120px}
+.filtri .viste{margin-left:auto;display:flex}
+.filtri .viste .btn{padding-inline:calc(var(--u)*11.1)}
+.filtri .viste .on,.scelte .on{background:var(--scuro);color:var(--chiaro);border-color:var(--scuro)}
+.filtri .ordine{width:calc(var(--u)*381);min-width:210px}
+.filtri .ordine svg{width:7px;height:5px;fill:currentColor;transition:transform var(--dolce)}
+.filtri .ordine.za svg{transform:rotate(180deg)}
+.scelte{display:flex;flex-wrap:wrap;gap:calc(var(--u)*20);padding-top:calc(var(--u)*22);width:calc(var(--u)*1152)}
+.scelte .btn{min-height:calc(var(--u)*52)}
+.scegli{display:none}
+.elenco h2.grande{padding:calc(var(--u)*111) var(--mx) calc(var(--u)*44);transition:opacity .2s;display:flex;align-items:flex-end}
+.elenco h2.muta{opacity:0}
+.f-corpo{transition:opacity .3s;min-height:calc(var(--u)*300)}
+.f-corpo.muta{opacity:0}
+.f-griglia{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*27.8) calc(var(--u)*25);padding:calc(var(--u)*22) var(--mx)}
+.f-lista .riga,.f-griglia>*{transition:opacity .4s,background-color var(--dolce),color var(--dolce)}
+.nuovo{opacity:0!important}
+.f-griglia .scheda{min-height:calc(var(--u)*430)}
+.pagine{display:flex;justify-content:center;gap:calc(var(--u)*10);margin-top:calc(var(--u)*55)}
+.pagine .btn{width:calc(var(--u)*191);min-width:110px;font-size:max(calc(var(--u)*24),14px)}
+.pagine .prec .fr{transform:rotate(180deg);order:-1}
+@media (orientation:portrait){
+ .elenco{padding:calc(var(--u)*46) 0 calc(var(--u)*90)}
+ .filtri .prima-r{flex-direction:column;align-items:stretch;gap:calc(var(--u)*10);padding-bottom:calc(var(--u)*10)}
+ .filtri .tutti,.scelte{display:none}
+ .filtri .viste{margin:0;order:2}
+ .filtri .viste .btn{flex:1}
+ .filtri .btn{font-size:calc(var(--u)*18)}
+ .filtri .ordine{width:100%;justify-content:center;gap:14px}
+ .scegli{display:block;width:100%;height:calc(var(--u)*42);min-height:42px;border:1px solid var(--testo);padding:0 10px;margin-top:calc(var(--u)*10);font-size:16px;background:var(--carta)}
+ .elenco h2.grande{padding:calc(var(--u)*50) var(--mx) calc(var(--u)*30)}
+ .elenco h2.grande.t277{font-size:min(calc(var(--u)*62),12.6vw);line-height:1.05}
+ .f-griglia{grid-template-columns:1fr;padding:0;gap:calc(var(--u)*24)}
+ .f-griglia .scheda{min-height:0}
+ .f-griglia .r{padding:0 var(--mx);align-items:flex-end}
+ .pagine .btn{width:calc(var(--u)*150)}
+}
+
+/* sedi */
+.recapiti{position:relative}
+.sedi .dati b{font-weight:500;text-transform:uppercase}
+.sedi .casella:nth-last-child(-n+3){min-height:calc(var(--u)*592)}
+.recapiti .grosso{position:absolute;left:var(--mx);top:calc(var(--u)*111);z-index:1}
+.recapiti .grosso .t115{font-size:calc(var(--u)*115);line-height:1;letter-spacing:calc(var(--u)*-.5);margin-top:calc(var(--u)*111);color:#000}
+.recapiti .grosso a{display:block;width:max-content;transition:color var(--dolce)}
+.recapiti .grosso a:hover{color:var(--rosso)}
+.sedi{margin-top:calc(var(--u)*200)}
+.recapiti{padding-top:.1px}
+.sedi .casella{min-height:calc(var(--u)*592);padding:calc(var(--u)*22);gap:0}
+.sedi .casella h3{margin:calc(var(--u)*44) 0 calc(var(--u)*55)}
+.sedi .dati{line-height:1.35}
+.sedi .dati span{display:block;margin-top:calc(var(--u)*24)}
+.sedi .casella .due{margin-top:auto;display:flex;gap:calc(var(--u)*16);width:100%}
+.sedi .casella .due .btn{margin:0}
+.sedi .casella .due .scuro{flex:1}
+.sedi .casella.piena:hover .vuoto{background:none;color:var(--chiaro)}
+.sedi .casella.piena:hover .vuoto:hover{background:var(--rosso)}
+@media (orientation:portrait){
+ .recapiti .grosso{position:relative;left:auto;top:auto;padding:calc(var(--u)*90) var(--mx) 0}
+ .recapiti .grosso .t115{font-size:min(calc(var(--u)*34),8vw);line-height:1.1;margin-top:calc(var(--u)*22)}
+ .sedi{margin-top:calc(var(--u)*67)!important}
+ .sedi .casella{min-height:calc(var(--u)*504);padding:var(--mx)}
+ .sedi .casella h3{margin:calc(var(--u)*27) 0 calc(var(--u)*30)}
+}
+
+/* cassetto laterale */
+.velo{position:fixed;inset:0;background:rgba(26,26,26,.8);z-index:40;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.velo.on{opacity:1;visibility:visible}
+.cassetto{position:fixed;right:0;top:0;bottom:0;width:min(calc(var(--u)*1400),100vw);background:var(--pannello);z-index:41;transform:translateX(100%);visibility:hidden;transition:transform .6s cubic-bezier(.65,0,.35,1),visibility .6s;padding:calc(var(--u)*22);display:flex;flex-direction:column}
+.cassetto.on{transform:none;visibility:visible}
+.cassetto .x{position:absolute;right:calc(var(--u)*22);top:calc(var(--u)*14);width:44px;height:44px;display:grid;place-items:center;z-index:2}
+.cassetto .dentro{flex:1;overflow:auto;padding-top:calc(var(--u)*36);transition:opacity .35s}
+.cassetto .dentro.muta{opacity:0}
+.cassetto .cima{display:flex;gap:calc(var(--u)*22);flex-wrap:wrap;margin-bottom:calc(var(--u)*66);padding-right:60px}
+.cassetto .num{display:inline-block;border:1px solid rgba(0,0,0,.5);padding:calc(var(--u)*11)}
+.cassetto h2{margin:calc(var(--u)*50) 0 calc(var(--u)*44)}
+.cassetto .corpo-m{width:calc(var(--u)*950);max-width:100%}
+.cassetto .corpo-m p+p{margin-top:1.4em}
+.cassetto .giro{display:flex;justify-content:flex-end;gap:calc(var(--u)*22);padding-top:calc(var(--u)*22)}
+.cassetto .giro .prec .fr{transform:rotate(180deg)}
+.cassetto .giro .btn{gap:calc(var(--u)*50)}
+.cassetto .gente h3{color:var(--rosso);border-top:1px solid rgba(0,0,0,.1);padding:calc(var(--u)*22) 0 calc(var(--u)*33);margin-top:calc(var(--u)*50)}
+.cassetto .gente div{border:1px solid rgba(0,0,0,.1);padding:calc(var(--u)*22);margin-bottom:calc(var(--u)*14);transition:background-color var(--dolce),color var(--dolce)}
+.cassetto .gente div:hover{background:var(--scuro);color:var(--chiaro)}
+.cassetto .gente p+p{margin-top:6px}
+@media (orientation:portrait){
+ .cassetto{width:88vw;padding:calc(var(--u)*20)}
+ .cassetto .dentro{padding-top:44px}
+ .cassetto .cima{gap:10px;margin-bottom:calc(var(--u)*35)}
+ .cassetto .cima .btn{gap:16px}
+ .cassetto h2{margin:calc(var(--u)*28) 0}
+}
+
+/* testi legali, errore */
+.legge{padding:calc(var(--u)*145) var(--mx) calc(var(--u)*145)}
+.legge h1{margin-bottom:calc(var(--u)*39)}
+.legge .corpo-l{width:calc(var(--u)*900);max-width:100%}
+.legge h2{margin:calc(var(--u)*50) 0 calc(var(--u)*12)}
+.legge ol{list-style:decimal;padding-left:2.4em}
+.legge ol,.legge li{line-height:1.3}
+.legge a{color:var(--rosso);text-decoration:underline}
+.perso{height:100vh;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--u)*28);text-align:center;padding:0 var(--mx)}
+@media (orientation:portrait){.legge{padding:calc(var(--u)*120) var(--mx) calc(var(--u)*70)}.legge h1{font-size:min(calc(var(--u)*52.5),12vw)}}
+
+/* passaggio fra pagine e puntatore */
+.sipario{position:fixed;inset:0;z-index:100;background:var(--testo);color:var(--chiaro);display:grid;place-items:center;clip-path:inset(50%);pointer-events:none;visibility:hidden}
+.sipario svg{height:calc(var(--u)*60);min-height:34px;fill:currentColor;opacity:0}
+.arriva .sipario{clip-path:inset(0);visibility:visible}
+.arriva .sipario svg{opacity:1;transform:scale(1.1)}
+.punto{position:fixed;left:0;top:0;width:20px;height:20px;margin:-10px 0 0 -10px;border-radius:50%;background:rgba(38,38,38,.68);z-index:120;pointer-events:none;display:none;place-items:center}
+.punto::before{content:"";position:absolute;inset:0;border-radius:50%;background:inherit;transition:transform var(--dolce),background-color var(--dolce)}
+.punto{background:none}.punto::before{background:rgba(38,38,38,.68)}
+.punto b{position:relative;font:500 11px/1 "Inter Tight",Arial,sans-serif;color:var(--carta);text-transform:uppercase;opacity:0;transition:opacity var(--dolce)}
+.punto.largo-p::before{transform:scale(2.5)}
+.punto.apri-p::before{transform:scale(5);background:rgba(176,22,47,.85)}
+.punto.apri-p b{opacity:1}
+@media (hover:hover) and (pointer:fine){.js .punto{display:grid}}
+@media (prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+ .js .w,.js .appare,.js .cresce,.js .pannello.on .w{opacity:1;transform:none}
+ .js .parole{visibility:visible}
+ .js .apre{clip-path:none}.js .apre img,.js .linea.tira{transform:none}
+ .js .punto{display:none}
+}
+.marchio{display:inline-flex;align-items:center;gap:.4em;font-weight:700;letter-spacing:-.03em;line-height:1}
+.barra .marchio{font-size:max(calc(var(--u)*27),19px)}
+.piede .marchio,.menu .marchio{font-size:max(calc(var(--u)*26),17px)}
+.marchio svg{height:1em!important;width:auto;fill:currentColor;flex:none}
+@media (orientation:portrait){.barra .marchio{font-size:23px}.barra .marchio span{display:none}}
+.cerca .riga-c{padding:0;grid-template-columns:none}
+.cerca .riga-c::after{display:none}
+.spazio{height:calc(var(--u)*117)}
+.stacco{height:calc(var(--u)*133)}
+.nastro b a{transition:opacity var(--dolce)}.nastro b a:hover{opacity:.7}
+@media (orientation:portrait){.spazio{height:calc(var(--u)*70)}.stacco{height:calc(var(--u)*30)}}
+.riga span:nth-child(3){text-align:center;width:calc(var(--u)*600)}
+.riga span:nth-child(3) br{display:none}
+@media (orientation:portrait){
+ .nastro.t277{font-size:calc(var(--u)*125);line-height:calc(var(--u)*110);letter-spacing:calc(var(--u)*-5.8);padding-bottom:calc(var(--u)*14);margin-bottom:calc(var(--u)*-14)}
+ .presenta .nastro.t277{margin-bottom:calc(var(--u)*-32)}
+ .nastro.titolone{padding-top:calc(var(--u)*84);padding-bottom:calc(var(--u)*42);margin-bottom:0}
+ .cover.centro h1{top:50%}
+ .tris{padding:0}
+ .tris .scheda .r,.scor .scheda .r{justify-content:center;text-align:center;padding:0 var(--mx)}
+ .tris .scheda .r b,.scor .scheda .r b{width:100%}
+ .settori .tris{padding:0 var(--mx)}
+ .settori .tris .scheda .r{padding:0;justify-content:flex-start;text-align:left}
+ .settori .tris .scheda .btn{width:100%}
+ .f-griglia{gap:calc(var(--u)*14)}
+ .f-griglia .scheda .t26{font-size:calc(var(--u)*20.8)}
+ .tris .scheda .r i,.scor .scheda .r i{display:none}
+ .tris .scheda .btn,.scor .scheda .btn{display:flex;width:max-content;margin-inline:auto}
+ .scrivi .mail{font-size:11.4vw;line-height:1;white-space:normal;width:auto;align-self:flex-start;padding-left:var(--mx)}
+ .servizi .intro::before{content:"";position:absolute;left:var(--mx);right:var(--mx);top:0;height:1px;background:#000;opacity:.1}
+}
+.cerca input:focus-visible{outline:none}
+.cerca .riga-c .lb:last-of-type{transition:transform 1.4s cubic-bezier(.45,0,.55,1),opacity .35s}
+.cerca .riga-c:focus-within .lb:last-of-type{opacity:1;height:2px}
+.cassetto .giro .prec .fr{order:-1}
+@media (orientation:portrait){.cassetto .giro{gap:10px}.cassetto .giro .btn{flex:1;gap:8px;min-width:0}}
+.scrivi .corre{position:absolute;left:0;top:50%;width:100%;transform:translateY(-62%);opacity:0;transition:opacity var(--dolce);pointer-events:none;color:var(--rosso);padding:.1em 0 .2em;margin:0}
+.js .scrivi .corre>span{animation-play-state:paused}
+@media (hover:hover) and (orientation:landscape) and (prefers-reduced-motion:no-preference){.js .scrivi .mail{transition:opacity var(--dolce)}.js .scrivi:hover .mail{opacity:0}.scrivi:hover .corre{opacity:1}.js .scrivi:hover .corre>span{animation-play-state:running}}
+.nastro h1{font:inherit;letter-spacing:inherit;line-height:inherit;margin:0;font-weight:500;padding-right:.7em}
+@media (hover:hover){.js .nastro.nomi:hover>span{animation-play-state:paused}}
+.meta .apre{overflow:hidden}
+</style><link rel="stylesheet" href="assets/stampa.css" media="print"><script>(function(h){h.classList.add('js');try{var s=sessionStorage;if(s.getItem('corvalto-arrivo'))h.classList.add('arriva');}catch(e){}})(document.documentElement)</script></head><body id="cima"><a class="salta" href="#contenuto">Vai al contenuto</a><header class="testa"><div class="barra"><button type="button" class="b-menu t14" aria-expanded="false" aria-controls="menu"><span class="tratti" aria-hidden="true"><i></i><i></i><i></i></span><span class="voce">Menu<span class="lungo"> del sito</span></span></button><a class="marca" href="index.html" aria-label="Magazzini Corvalto, pagina iniziale"><span class="marchio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h19v5.500H5zM0 9.250h14v5.500H0zM5 16.500h19V22H5z"/></svg><span>Corvalto</span></span></a><button type="button" class="b-cerca t14" aria-expanded="false" aria-controls="cerca"><span class="voce">Cerca<span class="lungo"> in magazzino</span></span><svg class="lente" viewBox="0 0 18 18" aria-hidden="true"><circle cx="8" cy="8" r="6.500"/><path d="M13 13l4 4"/></svg></button></div><button type="button" class="chiudi">Chiudi<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14"/></svg></button></header>
+<div class="pannello menu" id="menu" role="dialog" aria-label="Menu" inert><div class="in largo"><div class="griglia"><i class="lb o" style="--d:0s;"></i><i class="lb v" style="--d:0.5s;left:calc(var(--u)*600)"></i><i class="lb v" style="--d:1s;left:calc(50% + var(--u)*300)"></i><nav class="m-nav" aria-label="Principale"><h2 class="t14" data-w>Pagine</h2><ul><li><a class="g" href="azienda.html" data-w>Magazzini Corvalto</a><ul class="sotto"><li><a class="p" href="azienda.html" data-w>La storia</a></li><li><a class="p" href="azienda.html#settori" data-w>I cinque settori</a></li></ul></li><li><a class="g" href="reparti.html" data-w>Reparti</a></li><li><a class="g" href="marchi.html" data-w>Marchi</a></li><li><a class="g" href="servizi.html" data-w>Servizi</a></li><li><a class="g" href="cantieri.html" data-w>Cantieri</a></li><li><a class="g" href="scuola.html" data-w>Scuola</a></li><li><a class="g" href="quaderno.html" data-w>Quaderno</a></li><li><a class="g" href="sedi.html" data-w>Sedi</a></li></ul></nav>
+<div class="cella"><h2 class="t14" data-w>Reparti</h2><ul><li><a class="p" href="reparti.html?apri=calci-e-cementi"><span data-w>Calci e cementi</span><i class="segue" data-foto="calce-1"></i></a></li><li><a class="p" href="reparti.html?apri=laterizi-e-solai"><span data-w>Laterizi e solai</span><i class="segue" data-foto="mattoni-1"></i></a></li><li><a class="p" href="reparti.html?apri=legno-da-costruzione"><span data-w>Legno da costruzione</span><i class="segue" data-foto="legno-1"></i></a></li><li><a class="p" href="reparti.html?apri=pavimenti-e-pietre"><span data-w>Pavimenti e pietre</span><i class="segue" data-foto="pavimento-1"></i></a></li><li><a class="p" href="reparti.html?apri=porte-e-finestre"><span data-w>Porte e finestre</span><i class="segue" data-foto="porta-1"></i></a></li><li><a class="p" href="reparti.html?apri=bagno-e-rubinetti"><span data-w>Bagno e rubinetti</span><i class="segue" data-foto="bagno-1"></i></a></li><li><a class="p" href="reparti.html?apri=cucine-e-tavoli"><span data-w>Cucine e tavoli</span><i class="segue" data-foto="cucina-1"></i></a></li><li><a class="p" href="reparti.html?apri=lampade-e-tessuti"><span data-w>Lampade e tessuti</span><i class="segue" data-foto="lampada-1"></i></a></li><li><a class="p" href="reparti.html?apri=esterni-e-vasche"><span data-w>Esterni e vasche</span><i class="segue" data-foto="piscina-1"></i></a></li></ul></div><div class="cella"><h2 class="t14" data-w>Settori</h2><ul><li><a class="p" href="settore-cantiere.html"><span data-w>Cantiere</span><i class="segue" data-foto="cantiere-1"></i></a></li><li><a class="p" href="settore-legno.html"><span data-w>Legno</span><i class="segue" data-foto="legno-2"></i></a></li><li><a class="p" href="settore-casa.html"><span data-w>Casa</span><i class="segue" data-foto="soggiorno-1"></i></a></li><li><a class="p" href="settore-acqua.html"><span data-w>Acqua</span><i class="segue" data-foto="bagno-2"></i></a></li><li><a class="p" href="settore-utensili.html"><span data-w>Utensili</span><i class="segue" data-foto="utensili-1"></i></a></li></ul></div>
+<div class="cella"><i class="lb o" style="--d:1s;"></i><h2 class="t14" data-w>Marchi</h2><ul class="fila"><li><a class="p" href="marchio-ambrolta.html"><span data-w>Ambrolta</span><i class="segue" data-foto="pavimento-2"></i></a></li><li><a class="p" href="marchio-arzivola.html"><span data-w>Arzivola</span><i class="segue" data-foto="bagno-3"></i></a></li><li><a class="p" href="marchi.html?filtro=calci-e-cementi"><span data-w>Bastiole</span><i class="segue" data-foto="calce-2"></i></a></li><li><a class="p" href="marchi.html?filtro=laterizi-e-solai"><span data-w>Brennuto</span><i class="segue" data-foto="mattoni-2"></i></a></li><li><a class="p" href="marchi.html?filtro=calci-e-cementi"><span data-w>Calcenera</span><i class="segue" data-foto="calce-1"></i></a></li><li><a class="p" href="marchi.html?filtro=lampade-e-tessuti"><span data-w>Cardolisse</span><i class="segue" data-foto="lampada-3"></i></a></li><li><a class="p" href="marchio-cepparola.html"><span data-w>Cepparola</span><i class="segue" data-foto="legno-4"></i></a></li><li><a class="p" href="marchi.html?filtro=pavimenti-e-pietre"><span data-w>Dolmetta</span><i class="segue" data-foto="pavimento-3"></i></a></li><li><a class="p" href="marchi.html?filtro=porte-e-finestre"><span data-w>Durvino</span><i class="segue" data-foto="porta-2"></i></a></li><li><a class="p" href="marchi.html?filtro=laterizi-e-solai"><span data-w>Fornarda</span><i class="segue" data-foto="mattoni-1"></i></a></li><li><a class="p" href="marchi.html?filtro=calci-e-cementi"><span data-w>Gessolina</span><i class="segue" data-foto="calce-3"></i></a></li><li><a class="p" href="marchi.html?filtro=bagno-e-rubinetti"><span data-w>Golvera</span><i class="segue" data-foto="bagno-5"></i></a></li><li><a class="p" href="marchio-illuva.html"><span data-w>Illuva</span><i class="segue" data-foto="lampada-1"></i></a></li><li><a class="p" href="marchi.html?filtro=pavimenti-e-pietre"><span data-w>Lastrona</span><i class="segue" data-foto="pavimento-1"></i></a></li><li><a class="p" href="marchi.html?filtro=lampade-e-tessuti"><span data-w>Lentavia</span><i class="segue" data-foto="lampada-2"></i></a></li><li><a class="p" href="marchio-malvenga.html"><span data-w>Malvenga</span><i class="segue" data-foto="cucina-3"></i></a></li><li><a class="p" href="marchi.html?filtro=cucine-e-tavoli"><span data-w>Mozzalba</span><i class="segue" data-foto="soggiorno-4"></i></a></li><li><a class="p" href="marchi.html?filtro=legno-da-costruzione"><span data-w>Nodarno</span><i class="segue" data-foto="legno-5"></i></a></li><li><a class="p" href="marchi.html?filtro=esterni-e-vasche"><span data-w>Ondaserra</span><i class="segue" data-foto="terrazza-1"></i></a></li><li><a class="p" href="marchio-orvanta.html"><span data-w>Orvanta</span><i class="segue" data-foto="porta-3"></i></a></li><li><a class="p" href="marchi.html?filtro=legno-da-costruzione"><span data-w>Pialvera</span><i class="segue" data-foto="legno-3"></i></a></li><li><a class="p" href="marchi.html?filtro=pavimenti-e-pietre"><span data-w>Pietrolce</span><i class="segue" data-foto="pavimento-4"></i></a></li><li><a class="p" href="marchi.html?filtro=cucine-e-tavoli"><span data-w>Quadrivia</span><i class="segue" data-foto="cucina-4"></i></a></li><li><a class="p" href="marchi.html?filtro=cucine-e-tavoli"><span data-w>Rovellana</span><i class="segue" data-foto="cucina-2"></i></a></li><li><a class="p" href="marchi.html?filtro=esterni-e-vasche"><span data-w>Sassorba</span><i class="segue" data-foto="terrazza-2"></i></a></li><li><a class="p" href="marchi.html?filtro=legno-da-costruzione"><span data-w>Scandovra</span><i class="segue" data-foto="casa-legno-2"></i></a></li><li><a class="p" href="marchi.html?filtro=porte-e-finestre"><span data-w>Serrambra</span><i class="segue" data-foto="porta-1"></i></a></li><li><a class="p" href="marchi.html?filtro=bagno-e-rubinetti"><span data-w>Stagnora</span><i class="segue" data-foto="bagno-4"></i></a></li><li><a class="p" href="marchi.html?filtro=laterizi-e-solai"><span data-w>Tegolina</span><i class="segue" data-foto="mattoni-3"></i></a></li><li><a class="p" href="marchi.html?filtro=bagno-e-rubinetti"><span data-w>Tilvenza</span><i class="segue" data-foto="bagno-2"></i></a></li><li><a class="p" href="marchio-vascolta.html"><span data-w>Vascolta</span><i class="segue" data-foto="piscina-3"></i></a></li><li><a class="p" href="marchi.html?filtro=calci-e-cementi"><span data-w>Zolfara</span><i class="segue" data-foto="cantiere-3"></i></a></li></ul></div><div class="cella"><i class="lb o" style="--d:1.5s;"></i><h2 class="t14" data-w>Recapiti</h2><ul><li><a class="p" href="mailto:banco@corvalto.example" data-w>banco@corvalto.example</a></li><li><a class="p" href="tel:+3900005501" data-w>+39 0000 5501</a></li></ul><ul style="margin-top:calc(var(--u)*35)"><li><a class="p" href="sedi.html?apri=scalo" data-w>Scalo</a></li><li><a class="p" href="sedi.html?apri=filanda" data-w>Filanda</a></li><li><a class="p" href="sedi.html?apri=cava" data-w>Cava</a></li></ul><p class="legale t14"><a href="privacy.html" data-w>Dati personali</a><a href="segnalazioni.html" data-w>Segnalazioni</a></p></div></div><div class="fondo t18"><i class="lb o" style="--d:0.5s;"></i><span class="marchio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h19v5.500H5zM0 9.250h14v5.500H0zM5 16.500h19V22H5z"/></svg></span><span data-w>Magazzini Corvalto S.r.l.</span></div></div></div>
+<div class="pannello cerca" id="cerca" role="dialog" aria-label="Ricerca" inert><div class="in largo"><form class="riga-c riga" role="search" action="index.html"><i class="lb o"></i><input type="search" aria-label="Parola da cercare" placeholder="Materiale, sede, parola" autocomplete="off"><button class="btn">Cerca<span class="lente-campo"><svg class="lente" viewBox="0 0 18 18" aria-hidden="true"><circle cx="8" cy="8" r="6.500"/><path d="M13 13l4 4"/></svg></span><span class="x-campo" hidden><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 2l12 12M14 2L2 14"/></svg></span></button><i class="lb o" style="top:auto;bottom:0"></i></form><div class="corpo"><div class="proposte"><div class="due"><i class="lb v" style="--d:0.3s;left:50%"></i><div><h2 class="t34">Officine da guardare</h2><div class="minia"><a href="marchio-ambrolta.html"><span><i data-foto="pavimento-2"></i></span><b>Ambrolta</b></a><a href="marchio-arzivola.html"><span><i data-foto="bagno-3"></i></span><b>Arzivola</b></a><a href="marchio-cepparola.html"><span><i data-foto="legno-4"></i></span><b>Cepparola</b></a><a href="marchio-illuva.html"><span><i data-foto="lampada-1"></i></span><b>Illuva</b></a><a href="marchio-malvenga.html"><span><i data-foto="cucina-3"></i></span><b>Malvenga</b></a><a href="marchio-orvanta.html"><span><i data-foto="porta-3"></i></span><b>Orvanta</b></a><a href="marchio-vascolta.html"><span><i data-foto="piscina-3"></i></span><b>Vascolta</b></a><a href="marchi.html?filtro=calci-e-cementi"><span><i data-foto="calce-2"></i></span><b>Bastiole</b></a><a href="marchi.html?filtro=laterizi-e-solai"><span><i data-foto="mattoni-2"></i></span><b>Brennuto</b></a><a href="marchi.html?filtro=calci-e-cementi"><span><i data-foto="calce-1"></i></span><b>Calcenera</b></a><a href="marchi.html?filtro=lampade-e-tessuti"><span><i data-foto="lampada-3"></i></span><b>Cardolisse</b></a><a href="marchi.html?filtro=pavimenti-e-pietre"><span><i data-foto="pavimento-3"></i></span><b>Dolmetta</b></a></div></div><div><h2 class="t34">Cantieri recenti</h2><div class="minia"><a href="cantiere-casa-sul-crinale.html"><span><i data-foto="villa-1"></i></span><b>Casa sul crinale di Colle Bruno</b></a><a href="cantiere-locanda-del-traghetto.html"><span><i data-foto="camera-1"></i></span><b>Locanda del Traghetto, undici camere</b></a><a href="cantiere-villa-tre-pini.html"><span><i data-foto="villa-3"></i></span><b>Villa ai Tre Pini</b></a><a href="cantiere-forno-di-piazza.html"><span><i data-foto="negozio-1"></i></span><b>Forno di piazza Mazzoleda</b></a><a href="cantiere-scuola-del-rio.html"><span><i data-foto="casa-legno-1"></i></span><b>Scuola materna del Rio</b></a><a href="cantiere-attico-dei-tetti.html"><span><i data-foto="soggiorno-3"></i></span><b>Attico sopra i tetti</b></a><a href="cantiere-cantina-ferrante.html"><span><i data-foto="mattoni-2"></i></span><b>Cantina di Poggio Ferrante</b></a><a href="cantiere-bagno-doppio-sereni.html"><span><i data-foto="bagno-4"></i></span><b>Bagno doppio in casa Sereni</b></a><a href="cantiere-casa-delle-due-sorelle.html"><span><i data-foto="cucina-4"></i></span><b>Casa delle due sorelle</b></a><a href="cantiere-fienile-valpersa.html"><span><i data-foto="soggiorno-6"></i></span><b>Fienile abitato</b></a><a href="cantiere-terrazza-del-molo.html"><span><i data-foto="terrazza-1"></i></span><b>Terrazza del molo</b></a><a href="cantiere-studio-medico-olmo.html"><span><i data-foto="porta-2"></i></span><b>Studio medico all’Olmo</b></a></div></div></div><div class="tag"><i class="lb o" style="--d:0.3s;"></i><h2 class="t34">Parole già pronte</h2><div><button type="button">calce stagionata</button><button type="button">legno di abete</button><button type="button">rovere oliato</button><button type="button">travi curve</button><button type="button">porte a filo muro</button><button type="button">doccia senza gradino</button><button type="button">coppi di recupero</button><button type="button">noleggio levigatrice</button><button type="button">campioni a casa</button><button type="button">pietra da esterno</button><button type="button">vasca di nove metri</button><button type="button">cucina smontabile</button><button type="button">corso di posa</button><button type="button">finestre basse</button><button type="button">fuga chiara</button><button type="button">ricambi rubinetti</button><button type="button">telaio in abete</button><button type="button">lampada a sospensione</button><button type="button">reso rimanenze</button><button type="button">taglio su misura</button><button type="button">pergola in larice</button><button type="button">intonaco in argilla</button><button type="button">cementine</button><button type="button">affilatura lame</button><button type="button">scheda cantiere</button><button type="button">isolamento in canapa</button><button type="button">lana di legno</button><button type="button">rilievo laser</button></div></div></div><div class="esiti" hidden></div><p class="stato sr" role="status"></p></div></div></div><main id="contenuto" tabindex="-1"><section class="cover centro" data-intro><div class="sfondo"><img src="assets/img/disegno-2.webp" alt="Prospetti e piante di tre case a schiera" fetchpriority="high" decoding="async" draggable="false"></div><h1 class="t140 parole">Distinta dei materiali</h1></section><section class="dopo"><i class="linea tira"></i><p class="eti t14">Quantità</p><h2 class="nastro t277 appare titolone" aria-label="contare prima di comprare"><span aria-hidden="true"><b style="font-weight:500;padding-right:.7em" class="ini">contare prima di comprare</b><b style="font-weight:500;padding-right:.7em" class="ini">contare prima di comprare</b><b style="font-weight:500;padding-right:.7em" class="ini">contare prima di comprare</b></span><span aria-hidden="true"><b style="font-weight:500;padding-right:.7em" class="ini">contare prima di comprare</b><b style="font-weight:500;padding-right:.7em" class="ini">contare prima di comprare</b><b style="font-weight:500;padding-right:.7em" class="ini">contare prima di comprare</b></span></h2><div class="col"><h2 class="t40 parole">Ogni ambiente ha la sua riga. Metri, pezzi, sfrido e scorta sono in colonne separate, così si vede subito quanta parte dell’ordine finirà tagliata.</h2><div class=""><p class="parole">Lavoriamo su disegni di qualsiasi provenienza, anche a mano, purché quotati.</p><p class="parole">Una casa da centoventi metri occupa in media quattro fogli e due giorni di lavoro.</p></div></div></section><section class="dopo"><i class="linea tira"></i><p class="eti t14">Ordine di arrivo</p><h2 class="nastro t277 appare titolone" aria-label="prima il massetto"><span aria-hidden="true"><b style="font-weight:500;padding-right:.7em" class="ini">prima il massetto</b><b style="font-weight:500;padding-right:.7em" class="ini">prima il massetto</b><b style="font-weight:500;padding-right:.7em" class="ini">prima il massetto</b></span><span aria-hidden="true"><b style="font-weight:500;padding-right:.7em" class="ini">prima il massetto</b><b style="font-weight:500;padding-right:.7em" class="ini">prima il massetto</b><b style="font-weight:500;padding-right:.7em" class="ini">prima il massetto</b></span></h2><div class="col"><h2 class="t40 parole">Il camion segue il calendario del cantiere. Quello che serve per ultimo viaggia per ultimo: meno polvere sulle porte, meno bancali da spostare a mano fra una stanza e l’altra.</h2><div class=""><p class="parole">Le date restano provvisorie fino a dieci giorni prima. Poi si bloccano.</p><p class="parole">Se piove e il getto salta, basta una chiamata entro le quindici del giorno precedente.</p></div></div></section><section class="dopo"><i class="linea tira"></i><p class="eti t14">Resti</p><h2 class="nastro t277 appare titolone" aria-label="il foglio dei rientri"><span aria-hidden="true"><b style="font-weight:500;padding-right:.7em" class="ini">il foglio dei rientri</b><b style="font-weight:500;padding-right:.7em" class="ini">il foglio dei rientri</b><b style="font-weight:500;padding-right:.7em" class="ini">il foglio dei rientri</b></span><span aria-hidden="true"><b style="font-weight:500;padding-right:.7em" class="ini">il foglio dei rientri</b><b style="font-weight:500;padding-right:.7em" class="ini">il foglio dei rientri</b><b style="font-weight:500;padding-right:.7em" class="ini">il foglio dei rientri</b></span></h2><div class="col"><h2 class="t40 parole">L’ultima pagina è già pronta per il reso. Elenca le confezioni che probabilmente avanzeranno e la data limite per riportarle.</h2><div class=""><p class="parole">La media dei rientri è del sei per cento.</p><p class="parole">Il rimborso arriva sullo stesso conto del pagamento.</p></div></div></section><div class="scor galleria larga appare" data-per="2"><div class="guida"><div class="rotaia"><div class="pezzo" role="slider" tabindex="0" aria-label="Posizione nella sequenza" aria-valuemin="1" aria-valuemax="6" aria-valuenow="1"></div></div><div class="conta"><button type="button" class="indietro" aria-label="Precedente"><svg viewBox="0 0 4 8" aria-hidden="true"><path d="M0 0l4 4-4 4z"/></svg></button><span>01 - 06</span><button type="button" class="avanti" aria-label="Successivo"><svg viewBox="0 0 4 8" aria-hidden="true"><path d="M0 0l4 4-4 4z"/></svg></button></div></div><div class="finestra"><div class="fila"><div><img src="assets/img/disegno-2.webp" alt="Prospetti e piante di tre case a schiera" loading="lazy" decoding="async" draggable="false"></div><div><img src="assets/img/mattoni-2.webp" alt="Catasta di laterizi forati" loading="lazy" decoding="async" draggable="false"></div><div><img src="assets/img/magazzino-1.webp" alt="Cassone aperto con un transpallet" loading="lazy" decoding="async" draggable="false"></div><div><img src="assets/img/legno-1.webp" alt="Travi in abete sugli scaffali del deposito" loading="lazy" decoding="async" draggable="false"></div><div><img src="assets/img/magazzino-2.webp" alt="Piazzale di carico visto dall’alto" loading="lazy" decoding="async" draggable="false"></div><div><img src="assets/img/calce-2.webp" alt="Malta fresca con l’impronta di una foglia" loading="lazy" decoding="async" draggable="false"></div></div></div></div><section class="altri-sett"><i class="linea tira"></i><p class="eti t14">Reparti</p><div class="scor  appare"><div class="guida"><div class="rotaia"><div class="pezzo" role="slider" tabindex="0" aria-label="Posizione nella sequenza" aria-valuemin="1" aria-valuemax="9" aria-valuenow="1"></div></div><div class="conta"><button type="button" class="indietro" aria-label="Precedente"><svg viewBox="0 0 4 8" aria-hidden="true"><path d="M0 0l4 4-4 4z"/></svg></button><span>01 - 09</span><button type="button" class="avanti" aria-label="Successivo"><svg viewBox="0 0 4 8" aria-hidden="true"><path d="M0 0l4 4-4 4z"/></svg></button></div></div><div class="finestra"><div class="fila"><div><a class="scheda" href="reparti.html?apri=calci-e-cementi"><span class="foto"><img src="assets/img/calce-1.webp" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="r"><b class="t26" role="heading" aria-level="3">Calci e cementi</b></span><span class="btn scuro">Apri la scheda<span class="fr"><svg viewBox="0 0 4 8" aria-hidden="true"><path d="M0 0l4 4-4 4z"/></svg></span></span></a></div><div><a class="scheda" href="reparti.html?apri=laterizi-e-solai"><span class="foto"><img src="assets/img/mattoni-1.webp" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="r"><b class="t26" role="heading" aria-level="3">Laterizi e solai</b></span><span class="btn scuro">Apri la scheda<span class="fr"><svg viewBox="0 0 4 8" aria-hidden="true"><path d="M0 0l4 4-4 4z"/></svg></span></span></a></div><div><a class="scheda" href="reparti.html?apri=legno-da-costruzione"><span class="foto"><img src="assets/img/legno-1.webp" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="r"><b class="t26" role="heading" aria-level="3">Legno da costruzione</b></span><span class="btn scuro">Apri la scheda<span class="fr"><svg viewBox="0 0 4 8" aria-hidden="true"><path d="M0 0l4 4-4 4z"/></svg></span></span></a></div><div><a class="scheda" href="reparti.html?apri=pavimenti-e-pietre"><span class="foto"><img src="assets/img/pavimento-1.webp" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="r"><b class="t26" role="heading" aria-level="3">Pavimenti e pietre</b></span><span class="btn scuro">Apri la scheda<span class="fr"><svg viewBox="0 0 4 8" aria-hidden="true"><path d="M0 0l4 4-4 4z"/></svg></span></span></a></div><div><a class="scheda" href="reparti.html?apri=porte-e-finestre"><span class="foto"><img src="assets/img/porta-1.webp" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="r"><b class="t26" role="heading" aria-level="3">Porte e finestre</b></span><span class="btn scuro">Apri la scheda<span class="fr"><svg viewBox="0 0 4 8" aria-hidden="true"><path d="M0 0l4 4-4 4z"/></svg></span></span></a></div><div><a class="scheda" href="reparti.html?apri=bagno-e-rubinetti"><span class="foto"><img src="assets/img/bagno-1.webp" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="r"><b class="t26" role="heading" aria-level="3">Bagno e rubinetti</b></span><span class="btn scuro">Apri la scheda<span class="fr"><svg viewBox="0 0 4 8" aria-hidden="true"><path d="M0 0l4 4-4 4z"/></svg></span></span></a></div><div><a class="scheda" href="reparti.html?apri=cucine-e-tavoli"><span class="foto"><img src="assets/img/cucina-1.webp" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="r"><b class="t26" role="heading" aria-level="3">Cucine e tavoli</b></span><span class="btn scuro">Apri la scheda<span class="fr"><svg viewBox="0 0 4 8" aria-hidden="true"><path d="M0 0l4 4-4 4z"/></svg></span></span></a></div><div><a class="scheda" href="reparti.html?apri=lampade-e-tessuti"><span class="foto"><img src="assets/img/lampada-1.webp" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="r"><b class="t26" role="heading" aria-level="3">Lampade e tessuti</b></span><span class="btn scuro">Apri la scheda<span class="fr"><svg viewBox="0 0 4 8" aria-hidden="true"><path d="M0 0l4 4-4 4z"/></svg></span></span></a></div><div><a class="scheda" href="reparti.html?apri=esterni-e-vasche"><span class="foto"><img src="assets/img/piscina-1.webp" alt="" loading="lazy" decoding="async" draggable="false"></span><span class="r"><b class="t26" role="heading" aria-level="3">Esterni e vasche</b></span><span class="btn scuro">Apri la scheda<span class="fr"><svg viewBox="0 0 4 8" aria-hidden="true"><path d="M0 0l4 4-4 4z"/></svg></span></span></a></div></div></div></div></section><section class="scrivi"><p class="eti t14">Contatti</p><a class="mail t160 rosso" href="mailto:banco@corvalto.example">banco@<wbr>corvalto.example</a><div class="nastro corre t160" aria-hidden="true"><span><b style="font-weight:500;padding-right:1em">banco@corvalto.example</b><b style="font-weight:500;padding-right:1em">banco@corvalto.example</b></span><span><b style="font-weight:500;padding-right:1em">banco@corvalto.example</b><b style="font-weight:500;padding-right:1em">banco@corvalto.example</b></span></div><div class="due"><a class="btn scuro " href="sedi.html">Le cinque sedi<span class="fr"><svg viewBox="0 0 4 8" aria-hidden="true"><path d="M0 0l4 4-4 4z"/></svg></span></a><a class="btn scuro " href="mailto:banco@corvalto.example">Scrivere al banco<span class="fr"><svg viewBox="0 0 4 8" aria-hidden="true"><path d="M0 0l4 4-4 4z"/></svg></span></a></div></section></main><footer class="piede"><a class="su t14" href="#cima">Torna in alto</a><div class="colonne"><nav aria-label="Pagine"><h2 class="t18">Pagine</h2><ul class="t34"><li><a href="azienda.html">Magazzini Corvalto</a></li><li><a href="reparti.html">Reparti</a></li><li><a href="marchi.html">Marchi</a></li><li><a href="servizi.html">Servizi</a></li><li><a href="cantieri.html">Cantieri</a></li><li><a href="scuola.html">Scuola</a></li><li><a href="quaderno.html">Quaderno</a></li><li><a href="sedi.html">Sedi</a></li></ul></nav><nav aria-label="Reparti"><h2 class="t18">Reparti</h2><ul class="t22"><li><a href="reparti.html?apri=calci-e-cementi">Calci e cementi</a></li><li><a href="reparti.html?apri=laterizi-e-solai">Laterizi e solai</a></li><li><a href="reparti.html?apri=legno-da-costruzione">Legno da costruzione</a></li><li><a href="reparti.html?apri=pavimenti-e-pietre">Pavimenti e pietre</a></li><li><a href="reparti.html?apri=porte-e-finestre">Porte e finestre</a></li><li><a href="reparti.html?apri=bagno-e-rubinetti">Bagno e rubinetti</a></li><li><a href="reparti.html?apri=cucine-e-tavoli">Cucine e tavoli</a></li><li><a href="reparti.html?apri=lampade-e-tessuti">Lampade e tessuti</a></li><li><a href="reparti.html?apri=esterni-e-vasche">Esterni e vasche</a></li></ul></nav><nav aria-label="Settori"><h2 class="t18">Settori</h2><ul class="t22"><li><a href="settore-cantiere.html">Cantiere</a></li><li><a href="settore-legno.html">Legno</a></li><li><a href="settore-casa.html">Casa</a></li><li><a href="settore-acqua.html">Acqua</a></li><li><a href="settore-utensili.html">Utensili</a></li></ul></nav></div><div class="firma"><p class="t160">Magazzini Corvalto<br><a href="tel:+3900005501">+39 0000 5501</a></p><ul class="soc"><li><a href="sedi.html?apri=scalo">Scalo</a></li><li><a href="sedi.html?apri=filanda">Filanda</a></li><li><a href="sedi.html?apri=cava">Cava</a></li></ul></div><div class="bassa t14"><div><span class="marchio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h19v5.500H5zM0 9.250h14v5.500H0zM5 16.500h19V22H5z"/></svg><span>Corvalto</span></span><p>P. IVA 00000000000</p></div><nav aria-label="Note legali"><a href="privacy.html">Dati personali</a><a href="segnalazioni.html">Segnalazioni</a></nav><p>Azienda inventata, sito dimostrativo</p></div></footer><div class="sipario" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2h19v5.500H5zM0 9.250h14v5.500H0zM5 16.500h19V22H5z"/></svg></div><div class="punto" aria-hidden="true"><b>Apri</b></div><script type="application/json" id="voci">[["Reparti","Calci e cementi","reparti.html?apri=calci-e-cementi","Sacchi, sabbie e malte pronte Il reparto più vecchio, aperto con il primo deposito del 1974. Trentadue tipi di legante su bancale coperto, dal grassello stagionato ventiquattro mesi al cemento per getti in acqua. Al banco si prova l’impasto prima di comprarlo: un secchio, la sabbia del cantiere e mezz’ora di attesa. Chi restaura muri antichi porta un frammento di intonaco e riceve la ricetta scritta."],["Reparti","Laterizi e solai","reparti.html?apri=laterizi-e-solai","Mattoni, blocchi e coperture Blocchi portanti, tavelle, coppi e pianelle da quattro fornaci entro centoventi chilometri. Ogni bancale porta il lotto di cottura, utile quando il muro si allunga due anni dopo. Teniamo da parte anche i pezzi di recupero: coppi scelti a mano, puliti e contati, venduti con la foto del tetto da cui provengono."],["Reparti","Legno da costruzione","reparti.html?apri=legno-da-costruzione","Travi, tavole e telai tagliati su lista Abete, larice e castagno in sezioni fino a ventiquattro centimetri. La segheria taglia dalla lista del carpentiere e numera ogni pezzo sulla testa, così il montaggio segue il disegno. L’umidità si misura davanti al cliente. Sopra il diciotto per cento la trave torna in essiccatoio e la consegna slitta di una settimana, scritta sull’ordine."],["Reparti","Pavimenti e pietre","reparti.html?apri=pavimenti-e-pietre","Lastre, tavole e cementine da calpestare Duecentodieci campioni posati a terra, non appesi al muro: ci si cammina sopra con le scarpe che si usano a casa. Le lastre di pietra arrivano intere e si tagliano in Cava. Per ogni ambiente calcoliamo lo sfrido e lo scriviamo a parte. Le scatole non aperte rientrano entro novanta giorni al prezzo pagato."],["Reparti","Porte e finestre","reparti.html?apri=porte-e-finestre","Telai, ante e maniglie da provare Quarantasei porte montate su cerniera, da aprire e chiudere finché si capisce il peso giusto. Accanto, sei finestre con il vetro sezionato e la temperatura scritta sui due lati. Il falso telaio parte quindici giorni prima dell’anta. Se il muro è fuori squadra lo vediamo nel rilievo e la battuta si corregge in officina."],["Reparti","Bagno e rubinetti","reparti.html?apri=bagno-e-rubinetti","Lavabi, vasche e rubinetti collegati all’acqua Alla Darsena ventidue rubinetti sono in pressione: si apre, si ascolta il getto e si legge quanti litri passano in un minuto. Le docce hanno la stessa prova, dietro un vetro. Il disegno del bagno nasce dagli scarichi esistenti. Prima dei colori mettiamo in pianta pendenze, colonna e distanza dal muro."],["Reparti","Cucine e tavoli","reparti.html?apri=cucine-e-tavoli","Piani, basi e sedie per otto ore al giorno Cinque cucine funzionanti alla Filanda, una usata ogni mercoledì a pranzo dal personale. I segni sul piano restano visibili, perché servono a chi deve scegliere il materiale. Tavoli e sedie si provano per il tempo di un caffè. Le misure più richieste stanno in deposito, le altre si costruiscono in cinque settimane."],["Reparti","Lampade e tessuti","reparti.html?apri=lampade-e-tessuti","Luci accese e tende stese alla finestra Una stanza senza finestre, con dodici punti luce comandati dal tavolo: ogni lampada si accende da sola e si confronta sullo stesso muro bianco. I tessuti si guardano in due ore diverse della giornata. Prestiamo teli da due metri per una settimana, con cauzione restituita alla riconsegna."],["Reparti","Esterni e vasche","reparti.html?apri=esterni-e-vasche","Terrazze, pergole e acqua all’aperto In Cava un piazzale di tremila metri tiene pavimenti posati dal 1996: si vede come invecchiano con il gelo, le foglie e le sedie trascinate. Per le vasche seguiamo scavo, getto e bordo con la stessa squadra. L’impianto si dimensiona sul numero di bagnanti e sulle ore di sole del terreno."],["Settori","Cantiere","settore-cantiere.html","Alle sei e trenta il cancello dello Scalo è già aperto: chi costruisce carica prima del traffico e paga a fine mese. Undici corsie coperte tengono leganti, laterizi, ferro e isolanti in quantità da cantiere. Il magazziniere conosce il codice, il cliente può portare anche solo il pezzo rotto. Per i lavori lunghi apriamo una scheda di cantiere: prezzi bloccati per sei mesi, bolle divise per piano e un riepilogo ogni venerdì."],["Settori","Legno","settore-legno.html","La Segheria lavora tronchi di tre vallate vicine e consegna telai pronti da alzare, con i fori già fatti e la sequenza segnata. Due linee di taglio, un essiccatoio da ottanta metri cubi e un tavolo di prova dove il telaio si monta una volta prima di partire. Oltre ai tetti prepariamo case intere, sopraelevazioni leggere e pergole. Lo scarto diventa pellet per il riscaldamento delle cinque sedi."],["Settori","Casa","settore-casa.html","Nella vecchia filanda ventotto stanze arredate hanno il soffitto alla stessa altezza di una casa vera, due metri e settanta. Ci si siede, si apre il frigorifero, si spegne la luce. Il consulente arriva quando lo si chiama con il campanello sul tavolo. Al terzo piano stanno i pezzi usciti dalle esposizioni: un anno di vita, prezzo ridotto di un terzo, difetti elencati sul cartellino."],["Settori","Acqua","settore-acqua.html","Alla Darsena si entra con l’asciugamano: due cabine complete servono per provare getto, rumore e temperatura prima di firmare. Gli idraulici convenzionati sono diciannove e lavorano a listino. Il prezzo della posa compare sul preventivo insieme a quello del lavabo. Ricambi garantiti per quindici anni su ogni rubinetto venduto, conservati in una cassettiera aperta al pubblico."],["Settori","Utensili","settore-utensili.html","Seimila articoli a scaffale e centoquaranta macchine a noleggio, dalla levigatrice al miniescavatore, con mezz’ora di spiegazione compresa. Ogni macchina rientrata passa dal banco di prova: olio, cavo, lama e firma del meccanico. Il foglio resta legato al manico. L’affilatura di scalpelli e seghe si fa il martedì mentre si aspetta. Le lame troppo consumate finiscono nella cassa del ferro."],["Marchi","Ambrolta","marchio-ambrolta.html","Pavimenti e pietre Una sola essenza, il rovere, piallata in tavole lunghe fino a cinque metri. Ambrolta non vernicia: consegna il legno oliato due volte e lascia al calpestio il compito di chiudere il poro, inverno dopo inverno."],["Marchi","Arzivola","marchio-arzivola.html","Bagno e rubinetti Lavabi colati in un pezzo unico, spessi dodici millimetri e senza foro del troppo pieno. Arzivola disegna soltanto la parte bagnata del bagno: catini, piatti doccia, vasche appoggiate a terra e qualche mensola dello stesso impasto."],["Marchi","Bastiole","marchi.html?filtro=calci-e-cementi","Calci e cementi "],["Marchi","Brennuto","marchi.html?filtro=laterizi-e-solai","Laterizi e solai "],["Marchi","Calcenera","marchi.html?filtro=calci-e-cementi","Calci e cementi "],["Marchi","Cardolisse","marchi.html?filtro=lampade-e-tessuti","Lampade e tessuti "],["Marchi","Cepparola","marchio-cepparola.html","Legno da costruzione Una carpenteria di diciassette persone che incolla lamelle di abete e larice in travi curve. Cepparola lavora con noi dal primo tetto della Segheria, e da allora ogni campata oltre i nove metri passa dal suo tavolo."],["Marchi","Dolmetta","marchi.html?filtro=pavimenti-e-pietre","Pavimenti e pietre Esterni e vasche "],["Marchi","Durvino","marchi.html?filtro=porte-e-finestre","Porte e finestre "],["Marchi","Fornarda","marchi.html?filtro=laterizi-e-solai","Laterizi e solai "],["Marchi","Gessolina","marchi.html?filtro=calci-e-cementi","Calci e cementi "],["Marchi","Golvera","marchi.html?filtro=bagno-e-rubinetti","Bagno e rubinetti "],["Marchi","Illuva","marchio-illuva.html","Lampade e tessuti Paralumi in lamiera tornita e una sola lampadina, sostituibile senza attrezzi. Illuva produce sei modelli dal 1967 e cambia il catalogo raramente: quando succede, i ricambi dei precedenti restano ordinabili."],["Marchi","Lastrona","marchi.html?filtro=pavimenti-e-pietre","Pavimenti e pietre "],["Marchi","Lentavia","marchi.html?filtro=lampade-e-tessuti","Lampade e tessuti "],["Marchi","Malvenga","marchio-malvenga.html","Cucine e tavoli Cucine a moduli da sessanta centimetri che si smontano con una chiave sola. Malvenga le pensa per chi trasloca: fianchi finiti su ogni lato, piedini alti e piani che si accorciano senza cambiare la base."],["Marchi","Mozzalba","marchi.html?filtro=cucine-e-tavoli","Cucine e tavoli Lampade e tessuti "],["Marchi","Nodarno","marchi.html?filtro=legno-da-costruzione","Legno da costruzione "],["Marchi","Ondaserra","marchi.html?filtro=esterni-e-vasche","Esterni e vasche "],["Marchi","Orvanta","marchio-orvanta.html","Porte e finestre Porte a tutta altezza con il telaio annegato nell’intonaco. Orvanta fornisce anta, cerniere e maniglia già regolate, più una dima di cartone che il muratore usa per lasciare il vano della misura giusta."],["Marchi","Pialvera","marchi.html?filtro=legno-da-costruzione","Legno da costruzione "],["Marchi","Pietrolce","marchi.html?filtro=pavimenti-e-pietre","Pavimenti e pietre "],["Marchi","Quadrivia","marchi.html?filtro=cucine-e-tavoli","Cucine e tavoli "],["Marchi","Rovellana","marchi.html?filtro=cucine-e-tavoli","Cucine e tavoli "],["Marchi","Sassorba","marchi.html?filtro=esterni-e-vasche","Esterni e vasche Pavimenti e pietre "],["Marchi","Scandovra","marchi.html?filtro=legno-da-costruzione","Legno da costruzione "],["Marchi","Serrambra","marchi.html?filtro=porte-e-finestre","Porte e finestre "],["Marchi","Stagnora","marchi.html?filtro=bagno-e-rubinetti","Bagno e rubinetti "],["Marchi","Tegolina","marchi.html?filtro=laterizi-e-solai","Laterizi e solai "],["Marchi","Tilvenza","marchi.html?filtro=bagno-e-rubinetti","Bagno e rubinetti "],["Marchi","Vascolta","marchio-vascolta.html","Esterni e vasche Vasche prefabbricate in calcestruzzo, calate con la gru in una mattina. Vascolta ne fa di sole tre lunghezze, sei, nove e dodici metri, e concentra il lavoro sul bordo: pietra, legno oppure erba fino al filo dell’acqua."],["Marchi","Zolfara","marchi.html?filtro=calci-e-cementi","Calci e cementi "],["Servizi","Rilievo delle misure","servizio-rilievo.html","Un tecnico, un laser e due ore in casa. Il disegno quotato arriva in tre giorni e resta vostro anche senza ordine."],["Servizi","Campioni a domicilio","servizio-campioni-a-casa.html","Una valigia con dodici campioni grandi, lasciata una settimana nella stanza da rifare. Il ritiro è compreso."],["Servizi","Distinta dei materiali","servizio-distinta-materiali.html","Dal progetto ricaviamo quantità, sfridi e ordine di arrivo. Un foglio per piano, leggibile anche da chi posa e da chi paga le bolle."],["Servizi","Posa seguita","servizio-posa-seguita.html","Le squadre sono di artigiani esterni, il controllo è nostro: visita a metà lavoro, elenco delle correzioni e chiusura firmata in tre."],["Servizi","Consegna contata","servizi.html","Quindici camion, settanta chilometri attorno a Montalvaro, scarico al piano con carrello elevatore su prenotazione."],["Servizi","Rientro delle rimanenze","servizi.html","Scatole chiuse e sacchi asciutti tornano indietro entro novanta giorni, rimborsati per intero."],["Cantieri","Casa sul crinale di Colle Bruno","cantiere-casa-sul-crinale.html","Colle Bruno Due volumi intonacati a calce seguono la pendenza. Fra l’uno e l’altro, un corridoio di vetro lungo undici metri. Ambrolta, Orvanta, Malvenga Pavimento in rovere continuo su quattro livelli Quattordici porte a filo parete Cucina smontata e riusata dalla casa precedente Pavimenti e pietre Cucine e tavoli Porte e finestre"],["Cantieri","Locanda del Traghetto, undici camere","cantiere-locanda-del-traghetto.html","Porto Lavina Una vecchia rimessa di barche ospita undici stanze. I lavori sono durati un inverno, con la locanda aperta al piano terra. Arzivola, Illuva, Stagnora Undici bagni montati fuori opera Lampade abbassate a un metro e sessanta Tende lavabili in lavatrice Bagno e rubinetti Lampade e tessuti"],["Cantieri","Villa ai Tre Pini","cantiere-villa-tre-pini.html","Valpersa La casa era finita da vent’anni. Mancavano l’ombra, un pavimento che non scottasse e nove metri d’acqua. Vascolta, Sassorba, Ondaserra Vasca calata in una mattina Pietra chiara posata a secco Pergola in larice da montare a mano Esterni e vasche Pavimenti e pietre"],["Cantieri","Forno di piazza Mazzoleda","cantiere-forno-di-piazza.html","Montalvaro Il banco è stato spostato di due metri per liberare la volta in mattoni, coperta dal 1958 da un controsoffitto. Fornarda, Lastrona Volta pulita con spazzole e acqua Cementine disegnate sul vecchio motivo Lavori chiusi in ventisei notti Pavimenti e pietre Laterizi e solai"],["Cantieri","Scuola materna del Rio","cantiere-scuola-del-rio.html","Rocca Lenta Sei aule in telaio di abete, alzate in diciannove giorni durante le vacanze di Pasqua. Cepparola, Bastiole Ottocento pezzi numerati in Segheria Intonaci in argilla stesi dai genitori Finestre basse, a sessanta centimetri da terra Legno da costruzione Calci e cementi"],["Cantieri","Attico sopra i tetti","cantiere-attico-dei-tetti.html","Montalvaro Settantotto metri quadrati senza corridoio. Le pareti mobili si aprono quando arrivano ospiti e spariscono dietro la libreria. Quadrivia, Mozzalba, Durvino Tre pareti scorrevoli su binario a soffitto Cucina alta quanto il davanzale Un solo tipo di lampada in tutta la casa Cucine e tavoli Lampade e tessuti Porte e finestre"],["Cantieri","Cantina di Poggio Ferrante","cantiere-cantina-ferrante.html","Poggio Ferrante Novecento metri di muro nuovo, costruito con il mattone della fornace che servì quello vecchio nel 1911. Brennuto, Calcenera Giunti larghi, stilati a legno Quattro aperture verso nord per l’aria Malta colorata con la terra dello scavo Laterizi e solai Calci e cementi"],["Cantieri","Bagno doppio in casa Sereni","cantiere-bagno-doppio-sereni.html","Montalvaro Due persone, due sveglie puntate alla stessa ora e una stanza di nove metri quadrati. Il disegno parte dagli specchi. Tilvenza, Golvera Due mobili separati da novanta centimetri Rubinetti in ottone non trattato Specchi ovali che si inclinano a mano Bagno e rubinetti"],["Cantieri","Casa delle due sorelle","cantiere-casa-delle-due-sorelle.html","Valpersa Un appartamento diviso in due senza toccare i muri portanti. In comune sono rimasti l’ingresso e il forno. Malvenga, Rovellana, Dolmetta Due cucine specchiate Parete doppia riempita di canapa Una porta che resta quasi sempre aperta Cucine e tavoli Pavimenti e pietre"],["Cantieri","Fienile abitato","cantiere-fienile-valpersa.html","Valpersa Le capriate del 1890 sono ancora al loro posto. Attorno è cresciuto un guscio isolato, staccato di quattro centimetri. Nodarno, Pialvera, Serrambra Sei capriate riparate con innesti Scala appesa a una trave sola Finestra grande quanto il portone Legno da costruzione Porte e finestre"],["Cantieri","Terrazza del molo","cantiere-terrazza-del-molo.html","Porto Lavina Trecento metri di tavole di larice sopra la sabbia, smontate a ottobre e rimesse a maggio. Ondaserra, Pialvera Moduli da due metri con numero inciso Viti in acciaio marino Magazzino invernale compreso Esterni e vasche"],["Cantieri","Studio medico all’Olmo","cantiere-studio-medico-olmo.html","Rocca Lenta Cinque ambulatori dove non si sente parlare la stanza accanto. Le porte pesano cinquantotto chili l’una. Orvanta, Lentavia Guarnizione doppia sui quattro lati Luce calda in attesa, neutra in visita Pavimento unico senza soglie Porte e finestre Lampade e tessuti"],["Cantieri","Quattro case basse","cantiere-case-basse-rocca.html","Rocca Lenta Quattro famiglie, un solo cantiere e un solo ordine di materiali. Il risparmio è diventato un forno comune. Cepparola, Tegolina Tetti prefabbricati a terra Muro degli orti in mattoni di recupero Orti già tracciati nel progetto Legno da costruzione Laterizi e solai Calci e cementi"],["Cantieri","Palazzo Salviera, piano nobile","cantiere-palazzo-salviera.html","Montalvaro Stucchi, camini e trecento metri di spina di pesce. Un anno di lavoro per far sembrare che nessuno sia passato. Ambrolta, Gessolina Listelli smontati, numerati, rimessi Stucchi ricostruiti da due calchi Impianti nascosti nei camini spenti Pavimenti e pietre Calci e cementi Lampade e tessuti"],["Cantieri","Officina biciclette Borri","cantiere-officina-borri.html","Colle Bruno Un banco lungo nove metri e un pavimento che beve l’olio senza macchiarsi. Fornarda, Quadrivia Cemento lucidato a cera Ganci saldati ai pilastri Portone richiuso in vetro Laterizi e solai Cucine e tavoli"],["Scuola","Posa del rovere a spina: due giorni in ginocchio","corso-posa-del-rovere.html","Pavimenti Sabato e domenica, dodici posti, un pavimento di venti metri quadrati da posare, levigare e portarsi via in fotografia."],["Scuola","Intonaco a calce: impasto, stesura, attesa","corso-intonaco-a-calce.html","Leganti Una parete a testa e tre mattine non consecutive, perché fra uno strato e l’altro la calce deve asciugare con calma."],["Scuola","Montare un telaio in legno con quattro persone","corso-telaio-in-legno.html","Legno Una giornata in Segheria per capire come si solleva, si mette a piombo e si controventa una parete da seicento chili."],["Quaderno","Quanto pesa una porta silenziosa","articolo-quanto-pesa-una-porta.html","Abbiamo messo un fonometro dietro undici ante e una radio accesa davanti. A parità di guarnizione, dai trenta chili in su ogni dieci chili tolgono circa due decibel. Oltre i sessanta il guadagno quasi scompare e le cerniere si lamentano. Il risultato peggiore non dipendeva dall’anta: era lo spazio di nove millimetri lasciato sotto. Una soglia a ghigliottina da ventidue euro ha fatto più di venti chili di truciolare. Le undici porte restano montate alla Filanda fino a febbraio, con la radio."],["Quaderno","I mattoni del 1911 hanno trovato un muro","articolo-i-mattoni-del-1911.html","Tremila e duecento pezzi, smontati a mano da una stalla di Poggio Ferrante e ricontati tre volte. Li abbiamo puliti con acqua e spazzola di saggina, scartando quelli che suonavano sordi. Ne abbiamo tenuti ottantasei su cento. Ora chiudono gli orti di quattro case basse a Rocca Lenta. Chi passa li riconosce dallo spigolo, segnato dal pollice di chi li formò."],["Quaderno","Una sera di musica fra le travi","articolo-sera-alla-segheria.html","Centosessanta sedie, un quartetto d’archi e l’essiccatoio spento per non coprire i violini. Il concerto di San Martino è alla settima edizione. L’incasso, milleottocento euro, compra legno per il laboratorio dell’istituto professionale. Il liutaio Ezio Marangon ha spiegato perché una tavola tagliata d’inverno suona diversamente. Il falegname accanto a me annuiva."],["Quaderno","Cinque bianchi sulla stessa parete","articolo-cinque-bianchi.html","Li abbiamo stesi in strisce da un metro e fotografati ogni due ore, dall’alba al buio. Alle dieci sembravano uguali. Alle quattro del pomeriggio uno era diventato rosa, un altro verde come una mela acerba. Il bianco con meno pigmento nero è quello che cambia di più. Funziona nelle stanze a nord, disturba dove entra il tramonto. Le strisce sono al primo piano della Filanda, accanto alla scala. Portate una sedia."],["Quaderno","Diciotto domande prima di demolire un muro","articolo-lista-per-chi-rifa-casa.html","Un foglio da stampare e attaccare alla porta, nell’ordine in cui le risposte servono davvero. Le prime sei riguardano ciò che non si vede: tubi, cavi, travi, amianto, vicini, permessi. Le altre dodici si possono discutere a tavola. La domanda più utile è l’undicesima: dove dormirete la terza settimana? Quasi nessuno ha una risposta pronta. Il foglio è gratuito in ogni sede, sul banco accanto alle matite."],["Quaderno","Fuga chiara, fuga scura: due anni dopo","articolo-fuga-chiara-fuga-scura.html","Nel 2024 abbiamo posato la stessa piastrella con sei stucchi diversi, davanti alla macchinetta del caffè. La chiara è diventata grigia in quattro mesi e poi si è fermata. La scura ha preso un alone bianco, più difficile da togliere dello sporco. Vince il tono medio, un gradino sotto il colore della piastrella. Non lo sceglie quasi nessuno."],["Quaderno","Il camion numero quindici è elettrico","articolo-camion-numero-quindici.html","Porta quattro tonnellate, fa centonovanta chilometri e parte per primo, perché alle cinque non sveglia nessuno. Serve il centro storico di Montalvaro, dove le strade sono strette e i balconi bassi. I quattordici compagni a gasolio restano per i colli. Lo guida Lidia Ronconi, che sul cruscotto annota i consumi con una matita da falegname."],["Quaderno","Duemila sacchi di cemento, una notte d’acqua","articolo-la-piena-del-1994.html","Trentadue anni fa il Rio uscì dagli argini alle due di notte. Lo Scalo si svegliò con un metro d’acqua nelle corsie. Il cemento bagnato fece presa sui bancali. Ci vollero nove giorni e due martelli pneumatici per liberare il pavimento, con i clienti che venivano ad aiutare dopo il turno. Da allora la prima fila sta a ottanta centimetri da terra. Un blocco di sacchi pietrificati è rimasto accanto alla pesa: si vede ancora la trama della carta."],["Quaderno","Cosa resta di una terrazza dopo il gelo","articolo-cosa-resta-dopo-il-gelo.html","Ventinove pavimenti lasciati all’aperto in Cava, alcuni dal 1996, con la data incisa sul bordo. La pietra tagliata nel verso sbagliato si sfoglia al terzo inverno. Il larice ingrigisce in due stagioni e poi tiene per quindici. Nessun materiale sopporta l’acqua ferma: contano più i due centimetri di pendenza che il prezzo al metro."],["Sedi","Scalo","sedi.html?apri=scalo","Leganti, laterizi, ferro, noleggio Via dello Scalo 4, Montalvaro"],["Sedi","Filanda","sedi.html?apri=filanda","Cucine, porte, lampade, pavimenti Vicolo dei Telai 11, Montalvaro"],["Sedi","Cava","sedi.html?apri=cava","Pietra, esterni, vasche Strada della Cava 90, Colle Bruno"],["Sedi","Segheria","sedi.html?apri=segheria","Travi, telai, corsi Località Tre Ponti, Valpersa"],["Sedi","Darsena","sedi.html?apri=darsena","Bagni, rubinetti, ricambi Banchina Sud 2, Porto Lavina"]]</script><script>(() => {
+  const d = document, h = d.documentElement, $ = (s, r = d) => r.querySelector(s), $$ = (s, r = d) => [...r.querySelectorAll(s)];
+  const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const verticale = matchMedia('(orientation: portrait)');
+  const attesa = (ms) => new Promise((r) => setTimeout(r, ms));
+  const deposito = { leggi: (k) => { try { return sessionStorage.getItem(k); } catch { return null; } }, scrivi: (k, v) => { try { v === null ? sessionStorage.removeItem(k) : sessionStorage.setItem(k, v); } catch { /* senza memoria di sessione si va avanti */ } } };
+
+  /* le foto nascoste si caricano quando servono */
+  const stampa = (i) => { const m = new Image(); m.src = `assets/img/${i.dataset.foto}.webp`; m.alt = ''; m.className = i.className; m.draggable = false; i.replaceWith(m); return m; };
+
+  /* parole separate, una alla volta */
+  const spezza = (el, passo) => {
+    if (el.dataset.fatto) return; el.dataset.fatto = 1;
+    const testi = []; const w = d.createTreeWalker(el, 4); while (w.nextNode()) testi.push(w.currentNode);
+    let n = 0; const tot = el.textContent.trim().split(/\s+/).length; const p = passo ?? (tot > 15 ? .015 : .05);
+    testi.forEach((t) => {
+      const f = d.createDocumentFragment();
+      t.data.split(/(\s+)/).forEach((x) => { if (!x) return; if (/^\s+$/.test(x)) { f.append(' '); return; } const s = d.createElement('span'); s.className = 'w'; s.textContent = x; s.style.setProperty('--d', (n++ * p).toFixed(3) + 's'); f.append(s); });
+      t.replaceWith(f);
+    });
+    el.classList.add('pronte');
+  };
+  $$('.parole').forEach((e) => spezza(e));
+
+  /* comparsa guidata dalla posizione di scorrimento */
+  let inAttesa = $$('.parole,.appare,.cresce,.tira,.apre').filter((e) => !e.closest('.pannello,.cassetto,[data-intro]'));
+  let pronto = false;
+  const guarda = () => {
+    if (!pronto) return; const y = innerHeight * .85, fine = scrollY + innerHeight >= h.scrollHeight - 4;
+    inAttesa = inAttesa.filter((e) => { const r = e.getBoundingClientRect(); if (!r.width && !r.height) return true; if (r.top < y || fine) { e.classList.add('via'); return false; } return true; });
+  };
+
+  /* scorrimento morbido con la rotella */
+  let anima = 0; const curva = (t) => Math.min(1, 1.001 - 2 ** (-10 * t));
+  const vai = (y, durata = 1200, exp = 10) => {
+    cancelAnimationFrame(anima); y = Math.max(0, Math.min(y, h.scrollHeight - innerHeight));
+    if (calmo) { scrollTo(0, y); return; }
+    const da = scrollY, t0 = performance.now(); let ultimo = da;
+    const giro = (t) => { if (Math.abs(scrollY - ultimo) > 3) return; const k = Math.min(1, (t - t0) / durata); const v = k === 1 ? y : da + (y - da) * (exp === 10 ? curva(k) : Math.min(1, 1.001 - 2 ** (-exp * k))); scrollTo(0, v); ultimo = scrollY; if (k < 1) anima = requestAnimationFrame(giro); else anima = 0; };
+    anima = requestAnimationFrame(giro);
+  };
+  let meta = 0;
+  if (!calmo && matchMedia('(pointer: fine)').matches) addEventListener('wheel', (e) => {
+    if (e.ctrlKey || e.shiftKey || Math.abs(e.deltaX) > Math.abs(e.deltaY) || e.target.closest('.pannello,.cassetto,select')) return;
+    e.preventDefault(); const passo = e.deltaMode === 1 ? e.deltaY * 18 : e.deltaY; meta = (anima ? meta : scrollY) + passo; meta = Math.max(0, Math.min(meta, h.scrollHeight - innerHeight)); vai(meta);
+  }, { passive: false });
+
+  /* testata: sale scendendo, torna risalendo */
+  const testa = $('.testa'); let prima = scrollY;
+  const scorri = () => { const y = scrollY; if (Math.abs(y - prima) > 2) { testa.classList.toggle('su', y > prima && y > innerHeight / 2); prima = y; } guarda(); };
+  addEventListener('scroll', scorri, { passive: true }); addEventListener('resize', guarda);
+
+  /* pannelli: menu, ricerca */
+  const menu = $('#menu'), cerca = $('#cerca'), bM = $('.b-menu'), bC = $('.b-cerca'); let aperto = null, ritorno = null;
+  const intrappola = (box, extra = []) => (e) => {
+    if (e.key !== 'Tab') return; const f = [...extra, ...$$('a[href],button,input,select', box)].filter((x) => x.offsetParent !== null && !x.closest('[hidden],[inert]')); if (!f.length) return;
+    const i = f.indexOf(d.activeElement); if (e.shiftKey && i <= 0) { e.preventDefault(); f.at(-1).focus(); } else if (!e.shiftKey && i === f.length - 1) { e.preventDefault(); f[0].focus(); }
+  };
+  const chiudi = () => { if (!aperto) return; aperto.classList.remove('on'); aperto.inert = true; testa.classList.remove('aperta'); [bM, bC].forEach((b) => { b.classList.remove('attivo'); b.setAttribute('aria-expanded', 'false'); }); aperto = null; $('main').inert = false; $('.piede').inert = false; h.style.overflow = ''; ritorno?.focus({ preventScroll: true }); };
+  const apri = (p, b) => {
+    if (aperto === p) return chiudi(); if (aperto) chiudi(); aperto = p; ritorno = b;
+    $$('.minia i[data-foto]', p).forEach(stampa);
+    p.inert = false; p.classList.add('on'); testa.classList.add('aperta'); testa.classList.remove('su'); b.classList.add('attivo'); b.setAttribute('aria-expanded', 'true');
+    $('main').inert = true; $('.piede').inert = true; h.style.overflow = 'hidden';
+  };
+  $$('[data-w]', menu).forEach((e, i) => { spezza(e, .02); $$('.w', e).forEach((w) => w.style.setProperty('--d', `calc(${(.3 + Math.min(i, 26) * .025).toFixed(3)}s + ${w.style.getPropertyValue('--d')})`)); });
+  bM.onclick = () => apri(menu, bM);
+  bC.onclick = () => { apri(cerca, bC); if (aperto) setTimeout(() => $('input', cerca).focus(), 60); };
+  $('.chiudi').onclick = chiudi;
+  addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (cassetto?.classList.contains('on')) chiudiC(); else chiudi(); } if (aperto) intrappola(aperto, [bM, $('.barra .marca'), bC, $('.chiudi')])(e); else if (cassetto?.classList.contains('on')) intrappola(cassetto)(e); });
+
+  /* immagine che segue il puntatore */
+  d.addEventListener('mousemove', (e) => { const a = e.target.closest?.('a'); const s = a && $('.segue', a); if (!s) return; const r = a.getBoundingClientRect(); s.style.setProperty('--sx', ((e.clientX - r.left - r.width / 2) / 3.5).toFixed(1) + 'px'); s.style.setProperty('--sy', ((e.clientY - r.top - r.height / 2) / 3.5).toFixed(1) + 'px'); });
+  d.addEventListener('mouseover', (e) => { const i = e.target.closest?.('a')?.querySelector('i.segue[data-foto]'); if (i) stampa(i); });
+
+  /* ricerca */
+  const V = JSON.parse($('#voci').textContent), campo = $('input', cerca), esiti = $('.esiti', cerca), proposte = $('.proposte', cerca), corpo = $('.corpo', cerca); let t = 0;
+  const piano = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/’/g, "'");
+  const el = (n, c, x) => { const e = d.createElement(n); if (c) e.className = c; if (x) e.textContent = x; return e; };
+  const cercaOra = async () => {
+    const q = piano(campo.value.trim()); corpo.classList.add('muta'); await attesa(calmo ? 0 : 300);
+    const vuoto = q.length < 2; proposte.hidden = !vuoto; esiti.hidden = vuoto; esiti.textContent = '';
+    $('.x-campo', cerca).hidden = !campo.value; $('.lente-campo', cerca).hidden = !!campo.value;
+    if (!vuoto) {
+      const g = {}; V.forEach(([tipo, nome, url, extra]) => { if (piano(nome + ' ' + extra).includes(q)) (g[tipo] ||= []).push([nome, url]); });
+      const k = Object.keys(g); const box = el('div', 'gruppi');
+      k.forEach((x) => { const s = el('div', 'gruppo'); s.append(el('h2', 't34', x)); const u = el('ul'); g[x].slice(0, 9).forEach(([n, l]) => { const li = el('li'); const a = el('a', '', n); a.href = l; li.append(a); u.append(li); }); s.append(u); box.append(s); });
+      if (k.length) esiti.append(box); else esiti.append(el('p', 'niente t34', `Nessun risultato per «${campo.value.trim()}».`));
+      const tg = $$('.tag button', proposte).map((b) => b.textContent).filter((x) => piano(x).includes(q) || k.length === 0).slice(0, 12);
+      if (tg.length) { const s = el('div', 'tag'); s.append(el('h2', 't34', k.length ? 'Parole vicine' : 'Provate con')); const f = el('div'); tg.forEach((x) => { const b = el('button', '', x); b.type = 'button'; f.append(b); }); s.append(f); esiti.append(s); }
+      $('.stato', cerca).textContent = k.length ? `${k.reduce((a, x) => a + g[x].length, 0)} risultati` : 'Nessun risultato';
+    }
+    corpo.classList.remove('muta');
+  };
+  campo.addEventListener('input', () => { clearTimeout(t); t = setTimeout(cercaOra, 300); });
+  $('form', cerca).addEventListener('submit', (e) => { e.preventDefault(); if (!$('.x-campo', cerca).hidden) { campo.value = ''; campo.focus(); } clearTimeout(t); cercaOra(); });
+  cerca.addEventListener('click', (e) => { const b = e.target.closest('.tag button'); if (b) { campo.value = b.textContent.split(' ').sort((a, z) => z.length - a.length).map((x) => [x, V.filter((v) => piano(v[1] + ' ' + v[3]).includes(piano(x))).length]).find(([x, n]) => n && x.length > 3)?.[0] ?? b.textContent; cercaOra(); cerca.scrollTo({ top: 0 }); } });
+
+  /* cursori */
+  $$('.scor').forEach((s) => {
+    const pieno = s.hasAttribute('data-pieno'), fila = $('.fila', s), fin = $('.finestra', s), veri = [...fila.children], n = veri.length, pezzo = $('.pezzo', s), rot = $('.rotaia', s), conta = $('.conta span', s);
+    const copia = () => veri.map((v) => { const c = v.cloneNode(true); c.setAttribute('aria-hidden', 'true'); c.inert = true; $$('.w', c).forEach((w) => { w.style.opacity = 1; w.style.transform = 'none'; }); $$('.appare,.parole', c).forEach((x) => x.classList.add('via')); return c; });
+    copia().forEach((c) => fila.append(c)); copia().reverse().forEach((c) => fila.prepend(c));
+    let i = 0, larg = 0, gap = pieno ? 0 : 10, dur = pieno ? 1500 : 1000, giro = 0, timer = 0, fermo = false, occupato = 0;
+    const base = () => (i + n) * (larg + gap) - (fin.clientWidth - larg - gap) / 2;
+    const metti = (x, ms) => { fila.style.transition = ms && !calmo ? `transform ${ms}ms cubic-bezier(.165,.84,.44,1)` : 'none'; fila.style.transform = `translate3d(${-x}px,0,0)`; };
+    const due = (x) => String(x).padStart(2, '0');
+    const segna = () => { const k = ((i % n) + n) % n; if (conta) conta.textContent = `${due(k + 1)} - ${due(n)}`; pezzo.style.transform = `translateX(${n > 1 ? k / (n - 1) * (rot.clientWidth - pezzo.offsetWidth) : 0}px)`; pezzo.setAttribute('aria-valuenow', k + 1); veri.forEach((v, j) => { v.inert = pieno && j !== k; }); };
+    const misura = () => { const per = pieno ? 1 : verticale.matches ? 1.2 : Number(s.dataset.per || 3.5); larg = pieno ? fin.clientWidth : (fin.clientWidth - 10 * (per - 1)) / per - 0; s.style.setProperty('--w', larg + 'px'); metti(base(), 0); segna(); };
+    const a = (k, ms = dur) => { clearTimeout(giro); if (occupato) { i = ((i % n) + n) % n; metti(base(), 0); fila.offsetWidth; } i += k; occupato = 1; metti(base(), ms); segna(); giro = setTimeout(() => { occupato = 0; if (i < 0 || i >= n) { i = ((i % n) + n) % n; metti(base(), 0); } }, calmo ? 0 : ms); };
+    const riparti = () => { clearInterval(timer); if (!calmo) timer = setInterval(() => { if (!fermo && !d.hidden && !aperto) a(1); }, 5000); };
+    $('.indietro', s)?.addEventListener('click', () => { a(-1); riparti(); }); $('.avanti', s)?.addEventListener('click', () => { a(1); riparti(); });
+    s.addEventListener('mouseenter', () => { fermo = true; }); s.addEventListener('mouseleave', () => { fermo = false; });
+    s.addEventListener('focusin', () => { fermo = true; }); s.addEventListener('focusout', () => { fermo = false; });
+    let x0 = null, dx = 0, mosso = false;
+    fin.addEventListener('pointerdown', (e) => { if (e.button) return; x0 = e.clientX; dx = 0; mosso = false; delete fin.dataset.mosso; });
+    addEventListener('pointermove', (e) => { if (x0 === null) return; dx = e.clientX - x0; if (Math.abs(dx) > 6) { mosso = true; fin.dataset.mosso = 1; fin.classList.add('tira'); metti(base() - dx, 0); } });
+    const lascia = () => { if (x0 === null) return; x0 = null; fin.classList.remove('tira'); if (!mosso) return; const k = Math.abs(dx) > 40 ? -Math.sign(dx) * Math.max(1, Math.round(Math.abs(dx) / (larg + gap))) : 0; a(k, 500); riparti(); };
+    addEventListener('pointerup', lascia); addEventListener('pointercancel', lascia);
+    fin.addEventListener('click', (e) => { if (mosso) { e.preventDefault(); e.stopPropagation(); mosso = false; } }, true); fin.addEventListener('dragstart', (e) => e.preventDefault());
+    const allaRotaia = (e) => { const r = rot.getBoundingClientRect(), w = pezzo.offsetWidth; return Math.round(Math.max(0, Math.min(1, (e.clientX - r.left - w / 2) / (r.width - w))) * (n - 1)); };
+    let tr = false; const porta = (e) => { const k = allaRotaia(e), c = ((i % n) + n) % n; if (k !== c) a(k - c, 500); };
+    rot.addEventListener('pointerdown', (e) => { tr = true; rot.setPointerCapture(e.pointerId); porta(e); riparti(); }); rot.addEventListener('pointermove', (e) => { if (tr) porta(e); }); rot.addEventListener('pointerup', () => { tr = false; }); rot.addEventListener('pointercancel', () => { tr = false; });
+    pezzo.addEventListener('keydown', (e) => { const k = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (k) { e.preventDefault(); a(k); } });
+    misura(); addEventListener('resize', misura); riparti();
+  });
+
+  /* nastri: cinquanta punti al secondo, venti in verticale */
+  const nastri = () => $$('.nastro').forEach((x) => { const s = x.firstElementChild; x.style.setProperty('--dur', (s.offsetWidth / (verticale.matches ? 20 : 50)).toFixed(1) + 's'); });
+  nastri(); addEventListener('resize', nastri); d.fonts?.ready.then(nastri);
+
+  /* elenchi con filtro, vista, ordine, pagine */
+  const E = $('.elenco');
+  if (E) {
+    const Q = new URLSearchParams(location.search), per = Number(E.dataset.pag), tit = $('h2.grande', E), corpoF = $('.f-corpo', E), viste = { griglia: $('.f-griglia', E), lista: $('.f-lista', E) };
+    let f = Q.get('filtro') || '', vista = Q.get('vista') || E.dataset.vista, za = false, pag = 0; const scelte = $$('.scelte .btn', E), sel = $('.scegli', E); if (f && !scelte.some((b) => b.dataset.f === f)) f = '';
+    const mostra = () => {
+      Object.entries(viste).forEach(([k, v]) => { v.hidden = k !== vista; $(`[data-v=${k}]`, E).classList.toggle('on', k === vista); $(`[data-v=${k}]`, E).setAttribute('aria-pressed', k === vista); });
+      Object.values(viste).forEach((v) => { const voci = [...v.children].sort((a, b) => a.dataset.o - b.dataset.o); if (za) voci.reverse(); const ok = voci.filter((x) => !f || x.dataset.f.split(' ').includes(f)); voci.forEach((x) => { x.hidden = true; v.append(x); }); ok.slice(pag * per, pag * per + per).forEach((x, i) => { x.hidden = false; const num = $('.i', x); if (num) num.textContent = String(pag * per + i + 1).padStart(2, '0'); if (!calmo && pronto) { x.classList.add('nuovo'); setTimeout(() => x.classList.remove('nuovo'), 60 + i * (v === viste.lista ? 40 : 90)); } });
+        const tot = Math.ceil(ok.length / per); $('.pagine', E).hidden = tot < 2; $('.succ', E).hidden = pag >= tot - 1; $('.prec', E).hidden = pag === 0; $('.stato-e', E).textContent = `${ok.length} voci`; });
+      scelte.forEach((b) => { b.classList.toggle('on', b.dataset.f === f); b.setAttribute('aria-pressed', b.dataset.f === f); }); if (sel) sel.value = f;
+      const nome = scelte.find((b) => b.dataset.f === f)?.textContent.trim(); tit.textContent = nome || tit.dataset.tutti; tit.className = 'grande ' + (nome ? 't140' : 't277 rosso');
+    };
+    const cambia = async (su) => { corpoF.classList.add('muta'); tit.classList.add('muta'); await attesa(calmo ? 0 : 350); mostra(); const u = new URL(location.href); f ? u.searchParams.set('filtro', f) : u.searchParams.delete('filtro'); vista !== E.dataset.vista ? u.searchParams.set('vista', vista) : u.searchParams.delete('vista'); try { history.replaceState(null, '', u); } catch { /* file locale */ } corpoF.classList.remove('muta'); if (su) vai(tit.getBoundingClientRect().top + scrollY - 120); guarda(); };
+    scelte.forEach((b) => { b.onclick = () => { f = f === b.dataset.f ? '' : b.dataset.f; pag = 0; cambia(); }; });
+    if (sel) sel.onchange = () => { f = sel.value; pag = 0; cambia(); };
+    $('.tutti', E).onclick = () => { f = ''; pag = 0; cambia(); };
+    $$('[data-v]', E).forEach((b) => { b.onclick = () => { vista = b.dataset.v; cambia(); }; });
+    const ord = $('.ordine', E); if (ord) ord.onclick = () => { za = !za; pag = 0; ord.classList.toggle('za', za); $('span', ord).textContent = za ? 'Dalla Z alla A' : 'Dalla A alla Z'; cambia(); };
+    $('.succ', E).onclick = () => { pag++; cambia(true); }; $('.prec', E).onclick = () => { pag--; cambia(true); };
+    mostra();
+  }
+
+  /* cassetto laterale */
+  const punto = $('.punto');
+  const cassetto = $('.cassetto'), velo = $('.velo'); let cur = 0, tornaC = null; const modelli = $$('template[data-m]');
+  const riempi = () => { const x = $('.dentro', cassetto); x.replaceChildren(modelli[cur].content.cloneNode(true)); x.scrollTop = 0; cassetto.setAttribute('aria-label', $('h2', x).textContent); };
+  const apriC = (id, da) => { cur = Math.max(0, modelli.findIndex((m) => m.dataset.m === id)); tornaC = da; riempi(); cassetto.inert = false; cassetto.classList.add('on'); punto.classList.remove('apri-p'); velo.classList.add('on'); h.style.overflow = 'hidden'; $('.x', cassetto).focus({ preventScroll: true }); };
+  const chiudiC = () => { cassetto.classList.remove('on'); cassetto.inert = true; velo.classList.remove('on'); h.style.overflow = ''; tornaC?.focus({ preventScroll: true }); };
+  if (cassetto) {
+    const giraC = async (k) => { const x = $('.dentro', cassetto); x.classList.add('muta'); await attesa(calmo ? 0 : 350); cur = (cur + k + modelli.length) % modelli.length; riempi(); x.classList.remove('muta'); };
+    $('.x', cassetto).onclick = chiudiC; velo.onclick = chiudiC; $('.prec-m', cassetto)?.addEventListener('click', () => giraC(-1)); $('.succ-m', cassetto)?.addEventListener('click', () => giraC(1));
+    d.addEventListener('click', (e) => { const a = e.target.closest('[data-apri]'); if (!a || a.closest('[data-mosso]')) return; e.preventDefault(); e.stopPropagation(); if (aperto) chiudi(); apriC(a.dataset.apri, a); if (a.dataset.verso) $('.' + a.dataset.verso, cassetto)?.scrollIntoView({ block: 'center' }); }, true);
+    const q = new URLSearchParams(location.search).get('apri'); if (q && modelli.some((m) => m.dataset.m === q)) setTimeout(() => apriC(q, null), calmo ? 0 : 1200);
+  }
+
+  /* puntatore */
+  if (!calmo && matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    let x = -40, y = -40, X = -40, Y = -40; addEventListener('mousemove', (e) => { X = e.clientX; Y = e.clientY; const c = e.target.closest?.('a,button,.rotaia'); punto.classList.toggle('apri-p', !!e.target.closest?.('a.scheda')); punto.classList.toggle('largo-p', !!c && !c.matches('a.scheda')); }, { passive: true });
+    const passo = () => { x += (X - x) * .2; y += (Y - y) * .2; punto.style.transform = `translate3d(${x}px,${y}px,0)`; requestAnimationFrame(passo); }; passo();
+  }
+
+  /* passaggio fra le pagine */
+  const sip = $('.sipario'), logo = $('svg', sip), P4 = 'cubic-bezier(.77,0,.175,1)', P2i = 'cubic-bezier(.55,.085,.68,.53)', P2o = 'cubic-bezier(.25,.46,.45,.94)';
+  d.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href]'); if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.button || a.target) return; const l = a.getAttribute('href');
+    if (l === '#cima') { e.preventDefault(); vai(0, 2000, 7); return; } if (!/^[\w-]+\.html/.test(l) || calmo) return;
+    e.preventDefault(); deposito.scrivi('corvalto-arrivo', '1'); h.classList.remove('arriva'); sip.style.visibility = 'visible';
+    sip.animate([{ clipPath: 'inset(50%)' }, { clipPath: 'inset(0)' }], { duration: 1100, easing: P4, fill: 'forwards' });
+    logo.animate([{ opacity: 0, transform: 'scale(.95)' }, { opacity: 1, transform: 'scale(1.1)' }], { duration: 700, delay: 400, easing: P2o, fill: 'forwards' });
+    setTimeout(() => { location.href = a.href; }, 1130);
+  });
+  addEventListener('pageshow', (e) => { if (e.persisted) { sip.getAnimations({ subtree: true }).forEach((x) => x.cancel()); sip.style.visibility = 'hidden'; h.classList.remove('arriva'); } });
+
+  /* avvio */
+  const arrivo = h.classList.contains('arriva'), hero = $('.hero');
+  const parti = async () => {
+    if (arrivo) {
+      deposito.scrivi('corvalto-arrivo', null);
+      logo.animate([{ opacity: 1, transform: 'scale(1.1)' }, { opacity: 0, transform: 'scale(.95)' }], { duration: 600, easing: P2i, fill: 'forwards' });
+      const x = sip.animate([{ clipPath: 'inset(0)' }, { clipPath: 'inset(50%)' }], { duration: 1200, delay: 100, easing: P4, fill: 'forwards' }); x.onfinish = () => { h.classList.remove('arriva'); sip.style.visibility = 'hidden'; };
+      await attesa(700);
+    }
+    if (hero) {
+      const lungo = h.classList.contains('prima'), sf = $('.sfondo', hero), tre = $('.tre', hero), voci = (s) => $$(s, hero).forEach((e) => e.classList.add('via')); testa.style.opacity = 0;
+      if (lungo) {
+        deposito.scrivi('corvalto-visto', '1'); const m = verticale.matches ? 'inset(25% 13%)' : 'inset(25% 40%)'; const Q3 = 'cubic-bezier(.65,0,.35,1)'; await attesa(500);
+        sf.animate([{ clipPath: 'inset(50% 50%)' }, { clipPath: m }], { duration: 2000, easing: Q3, fill: 'forwards' }); $('img', sf).animate([{ transform: 'scale(1.1)' }, { transform: 'scale(1.1)' }], { duration: 2400 });
+        await attesa(1700); tre.style.opacity = 1; voci('.tre .parole'); await attesa(700); sf.animate([{ clipPath: m }, { clipPath: 'inset(0% 0%)' }], { duration: 2000, easing: Q3, fill: 'forwards' }); $('img', sf).animate([{ transform: 'scale(1.1)' }, { transform: 'none' }], { duration: 2000, easing: Q3 });
+        await attesa(1100); tre.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 400, fill: 'forwards' }); await attesa(500);
+      } else { sf.animate([{ opacity: 0, transform: 'scale(1.1)' }, { opacity: 1, transform: 'none' }], { duration: 2000, easing: 'cubic-bezier(.65,0,.35,1)' }); await attesa(700); }
+      voci('h1.parole'); testa.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 500 }); testa.style.opacity = ''; await attesa(200); voci('.parole,.appare'); h.classList.remove('prima'); sf.getAnimations().forEach((x) => { if (x.playState === 'finished') x.cancel(); });
+    }
+    else $$('[data-intro] .parole,[data-intro] .appare').forEach((e) => e.classList.add('via'));
+    pronto = true; guarda();
+  };
+  if (calmo) { h.classList.remove('arriva', 'prima'); $$('[data-intro] .parole,[data-intro] .appare').forEach((e) => e.classList.add('via')); pronto = true; guarda(); } else parti();
+  if (location.hash.length > 1) { const x = $(location.hash); if (x) setTimeout(() => x.scrollIntoView(), 50); }
+})();
+</script></body></html>

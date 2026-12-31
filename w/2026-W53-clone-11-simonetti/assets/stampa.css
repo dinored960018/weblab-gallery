@@ -1,0 +1,34 @@
+/* solo per la carta: collegato con media=print */
+@page{size:A4;margin:14mm}
+:root{--u:.5px;--mx:0px}
+*,*::before,*::after{transition:none!important;animation:none!important}
+.js .w,.js .appare,.js .cresce{opacity:1!important;transform:none!important}
+.js .parole{visibility:visible!important}.js .apre{clip-path:none!important}.js .linea.tira{transform:none!important}
+.salta,.testa,.pannello,.cassetto,.velo,.sipario,.punto,.scrivi,.guida,.btn,.filtri,.pagine,.hero .tre,.hero .giu,.reparti .alto>.t140,.piede .su,.piede .colonne,.piede .soc,.piede nav,.casella:not(.piena),.scor [aria-hidden=true],.nastro>span+span,.nastro [aria-hidden=true]:not(.w){display:none!important}
+html,body,main section,.piede{background:none!important;color:#1a1a1a!important;height:auto!important;min-height:0!important}
+body{font-size:10pt;line-height:1.45}
+main section{padding:0 0 8mm!important;margin:0!important;display:block!important;overflow:visible!important}
+.eti,.col,.col.fisso,.intro,.dett,.hero h1,.cover h1,.hero .sotto,.cover .piede-c,.piede-c,.recapiti .grosso{position:static!important;transform:none!important;width:auto!important;max-width:none!important;margin:0 0 4mm!important;padding:0!important;text-align:left!important;color:#1a1a1a!important}
+h1,.nastro h1,.nastro.t277,.nastro.titolone{font-size:26pt!important;line-height:1.1!important;letter-spacing:-.02em!important;white-space:normal!important;overflow:visible!important;padding:0!important;margin:0 0 4mm!important}
+main h2{font-size:15pt!important;line-height:1.25!important;letter-spacing:0!important;break-after:avoid}
+main h3,.scheda .r b,.dett h3{font-size:11pt!important;line-height:1.3!important;letter-spacing:0!important}
+.hero .sfondo,.cover .sfondo,.presenta .foto-larga,.meta .apre{position:static!important;width:100%!important;height:62mm!important;clip-path:none!important;overflow:hidden}
+.hero .sfondo::after,.cover .sfondo::after,.quadro::after{display:none!important}
+img{filter:none!important;transform:none!important}
+.hero .sfondo img,.cover .sfondo img,.foto-larga img,.meta .apre img{width:100%;height:100%;object-fit:cover}
+.finestra{overflow:visible!important;height:auto!important}
+.scor .fila,.tris,.f-griglia:not([hidden]){display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:5mm!important;transform:none!important;width:auto!important;height:auto!important;padding:0!important}
+.scor .fila>div,.scheda{width:auto!important;height:auto!important;position:static!important;break-inside:avoid}
+.quadro,.scheda .foto,.galleria .fila>div img{position:static!important;width:100%!important;height:34mm!important;aspect-ratio:auto!important}
+.quadro img,.scheda .foto img{width:100%;height:100%;object-fit:cover}
+.scheda .r{padding:2mm 0 0!important;text-align:left!important;display:block!important}.scheda .r b{width:auto!important;display:block}
+.caselle{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:6mm!important;border:0!important;width:auto!important;margin:0!important}
+.casella.piena{min-height:0!important;height:auto!important;padding:0!important;border:0!important;break-inside:avoid;display:block!important}.casella.piena::before,.casella.piena::after{display:none!important}
+.casella .num{display:inline-block}
+.riga{height:auto!important;padding:1.5mm 0!important;font-size:9.5pt!important;break-inside:avoid}
+.nomi>span{display:block!important;font-size:11pt;line-height:1.4;letter-spacing:0;white-space:normal}.nomi b{padding:0 3mm 0 0!important}
+.nastro.nomi,.nomi>span{display:block!important;white-space:normal!important;min-width:0!important;font-size:11pt!important}.nomi b{display:inline-block!important}.nomi h1{font-size:inherit!important}
+.hero .sotto p{text-align:left!important;margin:0!important;max-width:none!important}.casella .num{margin:0 0 2mm!important;position:static!important}.casella h3{margin:0 0 1mm!important}
+.vetrina .dett{padding-top:2mm!important}.vetrina *{color:#1a1a1a!important}
+.spazio,.stacco{display:none!important}
+.piede{padding:4mm 0 0!important;border-top:1px solid #1a1a1a;break-inside:avoid}.piede .firma{margin:0!important;display:block!important}.piede .firma p{font-size:13pt!important;line-height:1.3!important;letter-spacing:0!important}.piede .bassa{border:0;margin:3mm 0 0;padding:0}
