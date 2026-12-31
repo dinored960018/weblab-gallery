@@ -1,0 +1,150 @@
+/* 꽃같은소리. 짜임과 치수는 Codrops 「Thumbnail Grid with Expanding Preview」를 고친 것이다. LICENSE-template.txt */
+@import url(fonts/fonts.css);
+:root{--ground:#fff;--wall:#e5e5e9;--ink:#2b2527;--soft:#5d5558;--tulip:#a10e30;--arw:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 12'%3E%3Cpath d='M0 6h16M11 1l5 5-5 5' fill='none' stroke='%23000' stroke-width='2'/%3E%3C/svg%3E")}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{height:100%}
+body{font:400 16px/1.6 "KK Batang",serif;font-synthesis:none;background:var(--ground);color:var(--ink);overflow-x:hidden;overflow-y:scroll;word-break:keep-all}
+a{color:inherit;text-underline-offset:4px}
+b,strong,th{font-weight:400}
+button,input,textarea,select{font:inherit;color:inherit;border:0;border-radius:0;background:none}
+button{cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--tulip);outline-offset:3px}
+.container{position:relative;width:100%}
+.top{display:flex;gap:8px 28px;line-height:24px;padding:8px 14px;border-bottom:1px solid var(--wall)}
+.top nav{display:flex;gap:24px;margin-left:auto}
+.top a{text-decoration:none}
+.top a:hover,.top [aria-current]{color:var(--tulip)}
+.top [aria-current]{text-decoration:underline}
+header{max-width:1240px;margin:0 auto;padding:34px 30px 8px;text-align:center}
+h1{font-size:36px;line-height:44px;font-weight:400}
+h1 span{display:block;font-size:20px;line-height:30px}
+.find{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 44px;margin-top:20px;font-size:17px;line-height:40px}
+.when{display:flex;flex-wrap:wrap;justify-content:center;column-gap:24px}
+.when button,.opt{line-height:40px}
+.when button:hover,.when [aria-pressed=true],.opt:hover,.opt[aria-pressed=true]{color:var(--tulip)}
+.when [aria-pressed=true],.opt[aria-pressed=true]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:7px}
+#ask{display:flex;border-bottom:1px solid var(--ink)}
+#ask input{width:260px;height:40px}
+#ask input:focus{outline:0}
+#ask:focus-within{border-color:var(--tulip);box-shadow:0 1px 0 var(--tulip)}
+#ask ::placeholder{color:var(--soft);opacity:1}
+#ask button:hover{color:var(--tulip)}
+#answer{font-size:17px;line-height:32px;padding-top:8px}
+#answer:empty{display:none}
+#answer .txt,#answer a{margin:0 6px}
+
+.og-grid{list-style:none;padding:12px 0 20px;margin:0 auto;text-align:center;width:100%;font-size:0}
+.og-grid>li{display:inline-block;width:250px;margin:10px 6.5px 0;vertical-align:top;font-size:16px}
+.og-thumb{position:relative;display:block;width:100%;padding-bottom:16px;text-align:center}
+.og-thumb img{display:block;width:250px;height:250px;background:var(--wall)}
+.og-thumb span{display:block}
+.og-thumb .say{font:400 25px/32px "KK Pen",cursive;margin-top:8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.say i{display:none;font-style:normal}
+.og-thumb .nm{line-height:24px;color:var(--soft);white-space:nowrap}
+.plain .nm{margin-top:12px;font-size:17px}
+.og-thumb b{color:var(--ink)}
+.og-thumb .why{display:none;line-height:24px;color:var(--tulip)}
+.told .why{display:block}.no .say{display:none!important}.no .nm{margin-top:10px}
+.og-thumb:focus-visible{outline-offset:-2px}
+.og-expanded>.og-thumb::after{content:"";position:absolute;left:50%;bottom:-10px;margin-left:-15px;border:15px solid transparent;border-top-width:0;border-bottom-color:var(--wall);pointer-events:none}
+
+.og-expander{position:absolute;left:0;width:100%;height:0;margin-top:10px;overflow:hidden;background:var(--wall);text-align:left;transition:height .35s ease}
+.og-grid>li{transition:height .35s ease}
+.og-inner{height:100%;padding:50px 30px;display:flex}
+.og-close{position:absolute;z-index:1;top:16px;right:16px;width:48px;height:48px}
+.og-close::before,.og-close::after{content:"";position:absolute;left:4px;width:40px;top:50%;height:1px;background:var(--soft);transform:rotate(45deg)}
+.og-close::after{transform:rotate(-45deg)}
+.og-close:hover::before,.og-close:hover::after{background:var(--ink)}
+.og-fullimg,.og-details{width:50%;height:100%;position:relative}
+.og-fullimg{text-align:center}
+.og-fullimg img{display:inline-block;width:auto;height:auto;max-width:100%;max-height:100%;animation:in .35s ease}
+@keyframes in{from{opacity:0}}
+.og-details{padding:0 40px 0 20px;font-size:17px;line-height:28px}
+.og-details>*{max-width:560px}
+.og-details h2{font-weight:400;font-size:44px;line-height:1.2;padding:4px 0 10px}
+.og-details h2:focus{outline:0}
+.card{display:block;width:100%;margin-top:14px}
+.card span{display:block;font-size:16px;color:var(--soft)}
+.card textarea,.card q{display:block;width:100%;height:124px;padding:16px 24px;background:#fff;font:400 34px/46px "KK Pen",cursive;resize:none;quotes:none}
+.card q{height:auto;min-height:78px}
+.card .list{font:400 16px/28px "KK Batang",serif;height:144px}
+.txt{font-size:16px;line-height:32px;text-decoration:underline;text-underline-offset:5px}
+.txt:hover{color:var(--tulip)}
+.go{display:inline-block;font-size:17px;line-height:26px;padding:10px 20px;border:2px solid var(--ink)}
+.go::before{content:"";display:inline-block;width:18px;height:12px;margin-right:12px;background:currentColor;-webkit-mask:var(--arw) center/contain no-repeat;mask:var(--arw) center/contain no-repeat}
+.go:hover{border-color:var(--tulip);color:var(--tulip)}
+.go:disabled{opacity:.45;cursor:default}
+.acts{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;margin-top:14px}
+.line{display:flex;justify-content:space-between;align-items:baseline;gap:20px;font-size:16px;color:var(--soft)}
+.line .txt{color:var(--ink)}
+.who{display:flex;flex-wrap:wrap;column-gap:20px;font-size:16px}
+.who span{color:var(--soft);line-height:40px}
+.note,.tips p{font-size:16px}
+.note:empty{display:none}
+.tips p,.err{color:var(--tulip)}
+.tips .txt{color:var(--ink)}
+.hist ol{list-style:none}
+.hist li{display:flex;align-items:baseline;gap:6px;font-size:16px;line-height:32px}
+.hist li span{flex:none;color:var(--soft)}
+.hist q{font:400 22px/28px "KK Pen",cursive;quotes:none;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hist li .txt{flex:none;margin-left:auto}
+.steps{margin:4px 0 8px}
+.steps ol{list-style:none}
+.steps li{display:flex;justify-content:space-between;font-size:16px;line-height:30px;max-width:420px;border-bottom:1px solid #c9c9d0}
+.steps p{font-size:16px}
+.two{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}
+.og-details form label{display:block;margin-top:10px;font-size:16px}
+.og-details form :is([type=text],[type=tel],select){display:block;width:100%;height:40px;border-bottom:1px solid var(--ink)}
+.og-details form :is([type=text],[type=tel],select):focus{outline:0;border-bottom:3px solid var(--tulip)}
+.og-details form .pick{display:inline-block;margin-right:22px}
+.og-details form [type=radio]{accent-color:var(--tulip);width:17px;height:17px;vertical-align:-2px;margin-right:6px}
+.at .ready{align-self:end}
+.at .ready:has(.steps){grid-column:1/-1}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:16px;line-height:26px}
+caption{text-align:left;color:var(--soft);line-height:30px}
+th,td{text-align:left;vertical-align:top;padding:7px 0;border-top:1px solid #c9c9d0}
+th{width:7em;padding-right:16px;color:var(--soft)}
+td span{display:block}
+td q{display:block;font:400 24px/30px "KK Pen",cursive;quotes:none}
+.bad td{color:var(--tulip)}
+.err:empty{display:none}
+
+.band{background:var(--wall)}
+.band .og-inner{max-width:1440px;margin:0 auto}
+.band .og-fullimg img{max-height:560px}
+.band p+p{margin-top:10px}
+.gap{height:32px}
+.text{max-width:760px;margin:0 auto;padding:30px 30px 0;font-size:17px;line-height:30px;overflow-wrap:break-word}
+.text h2{font-weight:400;font-size:26px;line-height:36px;margin:34px 0 8px}
+.text p+p{margin-top:12px}
+.text ol{list-style-position:inside}
+.text li{padding:3px 0}
+.foot{text-align:center;padding:50px 20px;font-size:16px;line-height:28px}
+
+#ax-bar{position:fixed;z-index:5;left:0;right:0;bottom:0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 32px;padding:12px 30px;background:var(--ink);color:#fff;font-size:16px;line-height:26px}
+#ax-bar nav{display:flex;gap:24px}
+#ax-bar :focus-visible{outline-color:#fff}
+.ax{padding-bottom:var(--ax)}
+#answer.ax-point{width:fit-content;margin:8px auto 0;padding:4px 14px;outline-offset:0}
+.ax-point{outline:3px solid var(--tulip);outline-offset:6px}
+.tips.ax-point,.og-thumb.ax-point{outline-offset:1px}
+
+@media (max-width:1100px){.og-details{padding-right:0}}
+@media (max-width:830px){.og-details h2{font-size:32px}.two{grid-template-columns:1fr}}
+@media (max-width:650px){
+  .top{flex-wrap:wrap;justify-content:space-between}.top nav{order:3;width:100%;margin:0;justify-content:space-between;gap:12px}
+  header{padding:26px 20px 4px}h1{font-size:32px;line-height:40px}h1 span{font-size:17px;line-height:26px}
+  .find{margin-top:10px}.when{max-width:270px;column-gap:20px}#ask{width:100%}#ask input{flex:1;width:0}#ask button{padding-left:12px}
+  .og-grid{padding:8px 9px 20px;text-align:left}.og-grid>li{width:calc(50% - 10px);margin:10px 5px 0}
+  .og-thumb img{width:100%;height:auto;aspect-ratio:1}
+  .og-thumb .say{font-size:22px;line-height:26px;height:52px;white-space:normal;text-wrap:balance;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}.say i{display:inline}
+  .og-thumb .nm{font-size:15px;line-height:22px;overflow:hidden;text-overflow:ellipsis}.nm b{display:block}.og-thumb .why{font-size:15px;line-height:20px}.no .why{height:60px}
+  .og-fullimg{display:none}.og-details{width:100%;padding:0}.og-inner{padding:56px 20px 30px}
+  .card textarea,.card q{padding:14px 18px;font-size:30px;line-height:40px;height:148px}.card q{height:auto}
+  .who{column-gap:16px}.hist li{flex-wrap:wrap;gap:0 10px}.hist q{max-width:100%}
+  .band .og-inner{display:block}.band .og-fullimg{display:block;width:100%;height:auto}.band .og-fullimg img{width:240px}
+  .text{padding:20px 20px 0}#ax-bar{padding:10px 20px}th{width:6.4em;padding-right:10px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+@media print{.top,header,.foot,.og-thumb,.og-fullimg,.og-close,.acts,.note,#ax-bar,.og-grid>li:not(.og-expanded){display:none!important}.og-grid>li,.og-expander{position:static;height:auto!important;width:100%;background:none;overflow:visible}.og-details{width:100%}}
