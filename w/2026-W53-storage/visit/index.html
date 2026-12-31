@@ -1,131 +1,59 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>오시는 길 · 면회 시간 — 빈방</title>
-<meta name="description" content="빈방의 주소와 약도, 면회 시간과 접수대 시간입니다.">
-<meta name="theme-color" content="#0d5c45">
-<script>document.documentElement.className = 'js';</script>
-<link rel="stylesheet" href="../assets/fonts.css">
-<link rel="stylesheet" href="../assets/site.css">
-<link rel="stylesheet" href="../assets/pages.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d5c45'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ff7a2f'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>오시는 길 | 빈방</title>
+<meta name="description" content="빈방의 주소와 약도, 짐 내리는 자리, 연락처입니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 30C12 24 5 17 5 12a11 11 0 0 1 22 0c0 5-7 12-11 18z' fill='%23b5432a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/map.css">
+<link rel="stylesheet" href="../assets/page.css">
 </head>
-<body data-page="visit" data-rel="../">
-<a class="skip" href="#main">본문으로 가기</a>
-<header class="hd" id="hd">
-  <a class="logo" href="../" aria-label="빈방 첫 화면"><i aria-hidden="true"></i>빈방</a>
-  <nav class="gnb" aria-label="주요 차림"><a href="../rooms/">방 크기</a><a href="../price/">값</a><a href="../how/">맡기는 법</a><a href="../no/">안 받는 짐</a><a href="../visit/" aria-current="page">오시는 길</a></nav>
-  <button type="button" class="hd-ask" data-ask>물어보기</button>
-  <a class="cta" href="../price/#hold">방 잡기</a>
-  <button type="button" class="hd-menu" id="menu-open" aria-haspopup="dialog" aria-controls="menu"><span aria-hidden="true"></span>차림</button>
+<body class="paper">
+<header class="head">
+<a class="head__name" href="../">빈방</a>
+<h1>오시는 길</h1>
 </header>
-<dialog class="menu" id="menu" aria-label="전체 차림">
-  <div class="menu-in">
-    <div class="menu-top"><span class="logo"><i aria-hidden="true"></i>빈방</span><button type="button" class="menu-x" id="menu-close">닫기</button></div>
-    <nav aria-label="전체 차림"><ul class="menu-list"><li><a href="../">첫 화면</a></li><li><a href="../rooms/">방 크기</a></li><li><a href="../price/">값</a></li><li><a href="../how/">맡기는 법</a></li><li><a href="../no/">안 받는 짐</a></li><li><a href="../visit/" aria-current="page">오시는 길</a></li><li><a href="../ledger/">숙박부</a></li><li><a href="../faq/">자주 묻는 말</a></li><li><a href="../about/">가게 소개</a></li><li><a href="../terms/">약관</a></li></ul></nav>
-    <div class="menu-foot"><button type="button" class="btn btn-line-p" data-ask>물어보기</button><a class="btn btn-lamp" href="../price/#hold">방 잡기</a></div>
-  </div>
-</dialog>
-<main id="main">
-<section class="ph ">
-  <div class="ph-in">
-    <p class="kick">오시는 길 · 면회 시간</p>
-    <h1>짐은 매일<br>보러 오십시오.</h1>
-    <p class="ph-lead">서울 마포구 빈방로7길 12. 아침 여섯 시부터 밤 열두 시까지 현관이 열립니다.</p>
-  </div>
-  <div class="ph-art ph-art-wide"><img src="../assets/img/i-bike.webp" alt="세워 둔 자전거" width="705" height="486"></div>
+<main class="sheet">
+<section>
+<h2 id="map">서울 마포구 빈방로7길 12</h2>
+<figure class="way"><svg viewBox="-330 120 1500 1060" role="img" aria-label="약도. 빈방로 버스 정류장에서 약국 옆 골목으로 들어와 첫 갈림길에서 오른쪽으로 돌면 왼쪽에 빈방이 있습니다.">
+<path class="sr-road" d="M-560 680H1750M66 -420V1064M-560 1064H1750"/><path class="sr-mid" d="M-560 1064H1750"/>
+<rect class="sr-lot" x="-560" y="-420" width="540" height="190"/><rect class="sr-lot" x="-560" y="-200" width="540" height="260"/><rect class="sr-lot" x="-560" y="90" width="260" height="240"/><rect class="sr-lot" x="-280" y="90" width="260" height="240"/><rect class="sr-lot" x="-560" y="360" width="540" height="260"/><rect class="sr-lot" x="150" y="-420" width="330" height="260"/><rect class="sr-lot" x="510" y="-420" width="260" height="260"/><rect class="sr-lot" x="800" y="-420" width="420" height="260"/><rect class="sr-lot" x="1250" y="-420" width="500" height="260"/><rect class="sr-lot" x="150" y="-130" width="420" height="290"/><rect class="sr-lot" x="600" y="-130" width="300" height="290"/><rect class="sr-lot" x="930" y="-130" width="380" height="290"/><rect class="sr-lot" x="1340" y="-130" width="410" height="290"/><rect class="sr-lot" x="150" y="200" width="112" height="400"/><rect class="sr-lot" x="938" y="200" width="300" height="400"/><rect class="sr-lot" x="1268" y="200" width="482" height="400"/><rect class="sr-lot" x="-560" y="760" width="540" height="190"/><rect class="sr-lot" x="330" y="760" width="250" height="190"/><rect class="sr-lot" x="610" y="760" width="330" height="190"/><rect class="sr-lot" x="970" y="760" width="300" height="190"/><rect class="sr-lot" x="1300" y="760" width="450" height="190"/><rect class="sr-lot" x="-560" y="1180" width="900" height="200"/><rect class="sr-lot" x="380" y="1180" width="1370" height="200"/>
+<rect class="sr-lot sr-mark" x="150" y="760" width="150" height="190"/><rect class="sr-lot sr-mark" x="-190" y="962" width="130" height="24"/>
+<rect class="sr-house" x="300" y="200" width="600" height="400"/>
+<path class="sr-bay" d="M330 626H640V668H330Z"/>
+<path class="sr-way" d="M-125 1016H66V680H520"/>
+<g class="sr-flat"><text x="600" y="418" text-anchor="middle" class="sr-shop">빈방</text><text x="225" y="870" text-anchor="middle">약국</text><text x="-125" y="944" text-anchor="middle">버스 정류장</text><text x="700" y="694">빈방로7길</text><text x="520" y="1048">빈방로</text></g>
+</svg></figure>
+<ol class="ol">
+<li>빈방로 버스 정류장에서 내립니다.</li>
+<li>약국 옆 골목으로 들어와 첫 갈림길에서 오른쪽으로 돕니다.</li>
+<li>왼쪽 두 번째 건물입니다.</li>
+</ol>
 </section>
-<section class="sec" id="now" aria-labelledby="now-h">
-  <div class="sec-in split">
-    <div>
-      <p class="kick">지금</p>
-      <h2 class="sec-h" id="now-h"><span id="v-now">면회는 06시부터 24시까지입니다.</span></h2>
-      <p class="sec-lead" id="v-now-d">이 기기의 시계로 지금 문이 열렸는지 알려 드립니다.</p>
-      <p class="q-btns"><a class="btn btn-ink" href="../price/#hold">방 잡기</a><button type="button" class="btn btn-line-p" data-ask>물어보기</button></p>
-    </div>
-    <div class="split-ph rv"><img src="../assets/img/alley.webp" alt="전봇대와 낮은 건물이 이어진 동네 골목" width="991" height="1600" loading="lazy" decoding="async"></div>
-  </div>
+<section>
+<h2 id="car">차로 오실 때</h2>
+<p>건물 앞에 짐 내리는 자리가 한 칸 있습니다. 1톤 트럭까지 30분 동안 댈 수 있습니다. 승강기에는 퀸 매트리스가 세워서 들어갑니다.</p>
 </section>
-<section class="sec sec-line" id="hours" aria-labelledby="t-hours-h">
-  <div class="sec-in">
-    <p class="kick">면회 · 접수 시간</p>
-    <h2 class="sec-h" id="t-hours-h">열쇠는 손님에게 있고,<br>문은 열여덟 시간 열립니다.</h2>
-    <table class="tb" id="t-hours"><thead><tr><th scope="col">무엇</th><th scope="col">언제 · 얼마나</th><th scope="col">알아 둘 것</th></tr></thead>
-    <tbody><tr><th scope="row">면회(짐 넣고 빼기)</th><td data-l="언제 · 얼마나"><b>매일 06:00~24:00</b></td><td data-l="알아 둘 것">현관 번호를 누르고 들어옵니다</td></tr><tr><th scope="row">접수대</th><td data-l="언제 · 얼마나"><b>매일 10:00~19:00</b></td><td data-l="알아 둘 것">입실 · 퇴실 · 방 바꾸기</td></tr><tr><th scope="row">짐 내리는 자리</th><td data-l="언제 · 얼마나"><b>건물 앞 한 칸, 30분까지</b></td><td data-l="알아 둘 것">1톤 트럭까지 댈 수 있습니다</td></tr><tr><th scope="row">승강기</th><td data-l="언제 · 얼마나"><b>1.6m × 1.4m, 1,000kg</b></td><td data-l="알아 둘 것">퀸 매트리스가 세워서 들어갑니다</td></tr><tr><th scope="row">손수레</th><td data-l="언제 · 얼마나"><b>넉 대, 무료</b></td><td data-l="알아 둘 것">1층 접수대 옆</td></tr><tr><th scope="row">쉬는 날</th><td data-l="언제 · 얼마나"><b>설 · 추석 당일 접수대만</b></td><td data-l="알아 둘 것">면회는 됩니다</td></tr></tbody></table>
-  </div>
+<section>
+<h2 id="tel">연락처</h2>
+<p>접수대 02-000-0204, 매일 10:00~19:00<br>room@binbang.example</p>
 </section>
-<section class="sec sec-green on-dark" id="map" aria-labelledby="map-h">
-  <div class="sec-in split">
-    <div>
-      <p class="kick">약도</p>
-      <h2 class="sec-h" id="map-h">큰길에서<br>골목 두 번.</h2>
-      <ol class="way"><li><b>1</b>빈방로 큰길 버스 정류장에서 내립니다.</li><li><b>2</b>약국 골목으로 들어와 첫 갈림길에서 오른쪽.</li><li><b>3</b>초록 문에 주황 등이 켜진 건물입니다.</li></ol>
-      <p class="note">서울 마포구 빈방로7길 12 · 02-000-0204<br>지어낸 주소와 번호입니다. 지도에는 나오지 않습니다.</p>
-    </div>
-    <div class="map rv" role="img" aria-label="약도: 큰길 정류장에서 약국 골목으로 들어와 첫 갈림길에서 오른쪽으로 돌면 빈방이 있습니다.">
-      <svg viewBox="0 0 600 440" aria-hidden="true" focusable="false">
-        <rect x="0" y="0" width="600" height="440" fill="#083f30"/>
-        <rect x="0" y="330" width="600" height="64" fill="#f4f3f0"/>
-        <rect x="150" y="60" width="44" height="270" fill="#f4f3f0"/>
-        <rect x="150" y="150" width="330" height="44" fill="#f4f3f0"/>
-        <path d="M110 362 H172 V172 H400" fill="none" stroke="#ff7a2f" stroke-width="8" stroke-dasharray="2 18" stroke-linecap="round"/>
-        <rect x="70" y="342" width="56" height="40" fill="#14181a"/>
-        <rect x="204" y="270" width="80" height="50" fill="#0d5c45" stroke="#f4f3f0" stroke-width="3"/>
-        <rect x="380" y="66" width="120" height="78" fill="#14181a"/>
-        <circle cx="402" cy="172" r="15" fill="#ff7a2f"/>
-      </svg>
-      <p class="map-l map-l1">정류장</p><p class="map-l map-l2">약국</p><p class="map-l map-l3"><b>빈방</b></p><p class="map-l map-l4">빈방로 큰길</p>
-    </div>
-  </div>
-</section>
-<section class="sec" id="car" aria-labelledby="car-h">
-  <div class="sec-in split">
-    <div class="split-ph rv"><img src="../assets/img/lock.webp" alt="쇠사슬과 자물쇠를 채운 철문" width="1600" height="1067" loading="lazy" decoding="async"></div>
-    <div>
-      <p class="kick">문 여는 법</p>
-      <h2 class="sec-h" id="car-h">현관은 번호,<br>방은 손님 자물쇠.</h2>
-      <p class="sec-lead">현관 번호는 입실하실 때 알려 드리고 석 달마다 바뀝니다. 방 열쇠는 가게에 없습니다.</p>
-      <ul class="ticks"><li>차는 건물 앞 한 칸에 30분까지</li><li>승강기에 퀸 매트리스가 세워서 들어갑니다</li><li>손수레 넉 대는 1층 접수대 옆</li></ul>
-    </div>
-  </div>
-</section>
-<section class="nx"><a href="../faq/"><span class="nx-k">다음</span><span class="nx-b">자주 묻는 말 열다섯<i aria-hidden="true"> →</i></span></a></section>
 </main>
-<footer class="ft">
-  <p class="ft-big" aria-hidden="true">빈방 있습니다.</p>
-  <div class="ft-in">
-    <div class="ft-col">
-      <p class="ft-h">가게</p>
-      <p>서울 마포구 빈방로7길 12<br>지하 1층부터 4층까지 한 건물</p>
-      <p>02-000-0204<br>room@binbang.example</p>
-    </div>
-    <div class="ft-col">
-      <p class="ft-h">시간</p>
-      <p>면회 매일 06:00~24:00<br>접수대 매일 10:00~19:00</p>
-      <p><button type="button" class="ft-ask" data-ask>물어보기</button></p>
-    </div>
-    <nav class="ft-col" aria-label="발 차림">
-      <p class="ft-h">쪽</p>
-      <ul class="ft-nav"><li><a href="../rooms/">방 크기</a></li><li><a href="../price/">값</a></li><li><a href="../how/">맡기는 법</a></li><li><a href="../no/">안 받는 짐</a></li><li><a href="../visit/">오시는 길</a></li><li><a href="../ledger/">숙박부</a></li><li><a href="../faq/">자주 묻는 말</a></li><li><a href="../about/">가게 소개</a></li><li><a href="../terms/">약관</a></li></ul>
-    </nav>
-  </div>
-  <p class="ft-note">빈방은 지어낸 가게입니다. 주소 · 전화번호 · 값 · 호수판은 모두 지어낸 것이고, 이 사이트는 아무것도 받거나 보내지 않습니다. 사진은 <a href="https://unsplash.com/ko" rel="noopener">Unsplash</a>에서 받았고 출처는 <a href="../about/#credits">가게 소개</a>에 적었습니다. 글꼴은 Gothic A1(SIL OFL)입니다.</p>
-</footer>
-<dialog class="ask" id="ask" aria-labelledby="ask-h">
-  <div class="ask-in">
-    <div class="ask-top"><h2 id="ask-h">물어보기</h2><button type="button" class="ask-x" id="ask-close">닫기</button></div>
-    <p class="ask-note">방 크기표 · 값표 · 약관에서 찾아 답합니다. 표에 없는 것은 모른다고 답합니다. 사람이나 AI가 쓰는 답이 아닙니다.</p>
-    <div class="ask-log" id="ask-log" aria-live="polite"></div>
-    <div class="ask-eg" id="ask-eg"><button type="button">이불 두 채랑 상자 6개 얼마입니까</button><button type="button">밤에도 꺼낼 수 있습니까</button><button type="button">김치 맡겨도 됩니까</button></div>
-    <form class="ask-form" id="ask-form"><label class="vh" for="ask-q">물음</label><input id="ask-q" name="q" type="text" autocomplete="off" placeholder="맡길 짐이나 궁금한 것을 적어 주십시오" maxlength="120"><button type="submit" class="btn btn-ink">묻기</button></form>
-  </div>
-</dialog>
-<script src="../assets/data.js"></script>
-<script src="../assets/calc.js"></script>
-<script src="../assets/site.js"></script>
-<script src="../assets/pages.js"></script>
-<script src="../assets/tour.js"></script>
+<aside class="spaces-list" aria-label="빈방 목록">
+<form class="search" role="search" action="../">
+<input class="search__input" name="q" type="search" placeholder="층, 평수, 맡길 짐" aria-label="층, 평수, 맡길 짐으로 빈방 찾기" autocomplete="off" enterkeyhint="search">
+</form>
+<ul class="list">
+<li class="list__item" data-level="1" data-type="r03" data-size="0.3"><span class="list__group">이불과 상자 몇 개</span><a class="list__link" href="../#r03"><b>월 2만 5천원</b><span>0.3평 · 지하 1층</span><span class="list__free">B03 · B07 · B08 · B11호, 네 칸 비었습니다</span><span class="list__fit">겨울 이불 · 선풍기 · 상자 서너 개</span><img src="../assets/img/room-r03.webp" alt="" width="640" height="480" decoding="async"></a></li>
+<li class="list__item" data-level="3" data-type="r05" data-size="0.5"><span class="list__group">철 지난 살림</span><a class="list__link" href="../#r05"><b>월 3만 9천원</b><span>0.5평 · 2층</span><span class="list__free">204 · 209호, 두 칸 비었습니다</span><span class="list__fit">이불 · 캠핑 장비 · 상자 여섯 개</span><img src="../assets/img/room-r05.webp" alt="" width="640" height="480" decoding="async"></a></li>
+<li class="list__item" data-level="4" data-type="r10" data-size="1"><span class="list__group">원룸 짐</span><a class="list__link" href="../#r10"><b>월 6만 9천원</b><span>1평 · 3층</span><span class="list__free">305호, 한 칸 비었습니다</span><span class="list__fit">자전거 · 매트리스 · 책상 · 상자 스무 개</span><img src="../assets/img/room-r10.webp" alt="" width="640" height="480" decoding="async"></a></li>
+<li class="list__item" data-level="5" data-type="r20" data-size="2"><span class="list__group">투룸 짐</span><a class="list__link" href="../#r20"><b>월 11만 9천원</b><span>2평 · 4층</span><span class="list__free">402호, 한 칸 비었습니다</span><span class="list__fit">소파 · 냉장고 · 세탁기 · 침대 · 상자 서른 개</span><img src="../assets/img/room-r20.webp" alt="" width="640" height="480" decoding="async"></a></li>
+</ul>
+<nav class="more" aria-label="다른 쪽"><a href="../guide/">이용 안내</a><a href="../price/">요금</a><a href="../visit/" aria-current="page">오시는 길</a><a href="../about/">소개</a></nav>
+<p class="shop">서울 마포구 빈방로7길 12<br>접수대 02-000-0204<br>가상의 가게입니다. 주소와 전화번호, 값은 지어낸 것입니다.</p>
+</aside>
+<script src="../assets/page.js"></script>
 </body>
 </html>

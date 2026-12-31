@@ -1,121 +1,18 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>맡기는 법 — 빈방</title>
-<meta name="description" content="방 고르기, 입실, 면회, 퇴실 네 줄과 짐 싸는 법입니다.">
-<meta name="theme-color" content="#0d5c45">
-<script>document.documentElement.className = 'js';</script>
-<link rel="stylesheet" href="../assets/fonts.css">
-<link rel="stylesheet" href="../assets/site.css">
-<link rel="stylesheet" href="../assets/pages.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d5c45'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ff7a2f'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>옮긴 쪽 | 빈방</title>
+<meta name="description" content="이용 안내로 옮겼습니다.">
+<meta name="robots" content="noindex">
+<script>var q=location.search;location.replace((/[?&]ax=/.test(q)?'../':'../guide/')+q+location.hash)</script>
+<noscript><meta http-equiv="refresh" content="0;url=../guide/"></noscript>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 30C12 24 5 17 5 12a11 11 0 0 1 22 0c0 5-7 12-11 18z' fill='%23b5432a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/map.css">
+<link rel="stylesheet" href="../assets/page.css">
 </head>
-<body data-page="how" data-rel="../">
-<a class="skip" href="#main">본문으로 가기</a>
-<header class="hd" id="hd">
-  <a class="logo" href="../" aria-label="빈방 첫 화면"><i aria-hidden="true"></i>빈방</a>
-  <nav class="gnb" aria-label="주요 차림"><a href="../rooms/">방 크기</a><a href="../price/">값</a><a href="../how/" aria-current="page">맡기는 법</a><a href="../no/">안 받는 짐</a><a href="../visit/">오시는 길</a></nav>
-  <button type="button" class="hd-ask" data-ask>물어보기</button>
-  <a class="cta" href="../price/#hold">방 잡기</a>
-  <button type="button" class="hd-menu" id="menu-open" aria-haspopup="dialog" aria-controls="menu"><span aria-hidden="true"></span>차림</button>
-</header>
-<dialog class="menu" id="menu" aria-label="전체 차림">
-  <div class="menu-in">
-    <div class="menu-top"><span class="logo"><i aria-hidden="true"></i>빈방</span><button type="button" class="menu-x" id="menu-close">닫기</button></div>
-    <nav aria-label="전체 차림"><ul class="menu-list"><li><a href="../">첫 화면</a></li><li><a href="../rooms/">방 크기</a></li><li><a href="../price/">값</a></li><li><a href="../how/" aria-current="page">맡기는 법</a></li><li><a href="../no/">안 받는 짐</a></li><li><a href="../visit/">오시는 길</a></li><li><a href="../ledger/">숙박부</a></li><li><a href="../faq/">자주 묻는 말</a></li><li><a href="../about/">가게 소개</a></li><li><a href="../terms/">약관</a></li></ul></nav>
-    <div class="menu-foot"><button type="button" class="btn btn-line-p" data-ask>물어보기</button><a class="btn btn-lamp" href="../price/#hold">방 잡기</a></div>
-  </div>
-</dialog>
-<main id="main">
-<section class="ph ">
-  <div class="ph-in">
-    <p class="kick">맡기는 법</p>
-    <h1>네 줄이면<br>맡깁니다.</h1>
-    <p class="ph-lead">고르고, 들이고, 보러 오고, 비웁니다. 계약서는 숙박부 한 장입니다.</p>
-  </div>
-  <div class="ph-art ph-art-tall"><img src="../assets/img/i-twobox.webp" alt="포개 놓은 종이 상자 두 개" width="520" height="800"></div>
-</section>
-<section class="sec" id="steps" aria-labelledby="steps-h">
-  <div class="sec-in">
-    <h2 class="vh" id="steps-h">맡기는 순서</h2>
-    <ol class="hs">
-      <li class="hs-i" id="step-1">
-        <div class="hs-ph rv"><img src="../assets/img/shelf.webp" alt="선반에 놓인 종이 상자 네 개" width="1067" height="1600" loading="lazy" decoding="async"></div>
-        <div class="hs-tx"><p class="hs-no" aria-hidden="true">1</p><p class="hs-nm">방 고르기</p><h3>상자가 몇 개인지만 세어 오십시오.</h3><p>짐을 고르거나 한 줄로 적으면 가장 작은 방과 한 달 값이 바로 나옵니다.</p></div>
-      </li>
-      <li class="hs-i" id="step-2">
-        <div class="hs-ph rv"><img src="../assets/img/corridor2.webp" alt="양쪽으로 방문이 늘어선 창고 복도" width="1200" height="1344" loading="lazy" decoding="async"></div>
-        <div class="hs-tx"><p class="hs-no" aria-hidden="true">2</p><p class="hs-nm">입실</p><h3>오늘 짐을 들이셔도 됩니다.</h3><p>접수대에서 숙박부를 쓰고 호수를 받습니다. 손수레와 승강기는 그냥 쓰시면 됩니다.</p></div>
-      </li>
-      <li class="hs-i" id="step-3">
-        <div class="hs-ph rv"><img src="../assets/img/key.webp" alt="열쇠 꾸러미를 든 손" width="1600" height="1067" loading="lazy" decoding="async"></div>
-        <div class="hs-tx"><p class="hs-no" aria-hidden="true">3</p><p class="hs-nm">면회</p><h3>열쇠는 손님만 갖습니다.</h3><p>아침 6시부터 밤 12시까지 매일 오실 수 있습니다. 현관은 번호로, 방은 손님 자물쇠로 엽니다.</p></div>
-      </li>
-      <li class="hs-i" id="step-4">
-        <div class="hs-ph rv"><img src="../assets/img/emptyroom.webp" alt="짐을 다 뺀 빈방" width="1600" height="1067" loading="lazy" decoding="async"></div>
-        <div class="hs-tx"><p class="hs-no" aria-hidden="true">4</p><p class="hs-nm">퇴실</p><h3>방을 비우면 끝입니다.</h3><p>이레 전에만 알려 주십시오. 자물쇠를 풀면 퇴실이고, 남은 날의 방값은 날짜로 나눠 돌려 드립니다.</p></div>
-      </li>
-    </ol>
-  </div>
-</section>
-<section class="sec sec-green on-dark" id="pack" aria-labelledby="pack-h">
-  <div class="sec-in">
-    <p class="kick">짐 싸는 법</p>
-    <h2 class="sec-h" id="pack-h">잘 싸면 한 칸 작은 방에 듭니다.</h2>
-    <ol class="pack"><li class="rv" id="pack-box"><b>1</b><h3>상자는 같은 크기로</h3><p>크기가 같아야 천장까지 반듯하게 쌓입니다. 이사 상자 중형(50 × 40 × 35cm)을 권합니다.</p></li><li class="rv" id="pack-heavy"><b>2</b><h3>20kg 넘는 짐은 바닥에</h3><p>책 상자 · 세탁기 · 냉장고는 선반 위 칸에 올리지 않습니다. 숙박부에 「바닥」이라고 적어 둡니다.</p></li><li class="rv" id="pack-dry"><b>3</b><h3>젖은 것은 말려서</h3><p>텐트는 말리고, 냉장고와 세탁기는 물을 빼고 문을 열어 둡니다. 젖은 채로는 받지 않습니다.</p></li><li class="rv" id="pack-aisle"><b>4</b><h3>자주 꺼낼 짐은 문 앞에</h3><p>캠핑 장비와 자전거는 문 쪽에 둡니다. 값 쪽에서 「자주 꺼낼 짐」을 고르면 길을 남겨 방을 고릅니다.</p></li><li class="rv" id="pack-label"><b>5</b><h3>상자 옆면에 이름을</h3><p>윗면에 쓰면 쌓았을 때 보이지 않습니다. 무엇이 들었는지 옆면에 적어 주십시오.</p></li></ol>
-  </div>
-</section>
-<section class="sec" id="bring" aria-labelledby="bring-h">
-  <div class="sec-in split">
-    <div>
-      <p class="kick">입실 날</p>
-      <h2 class="sec-h" id="bring-h">챙길 것은<br>세 가지입니다.</h2>
-      <p class="sec-lead">눌러서 표시해 두십시오. 이 브라우저에만 남습니다.</p>
-    </div>
-    <ul class="bring" id="bring-list">
-      <li><label class="chk"><input type="checkbox" data-k="id"><span><b>신분증</b>숙박부에 이름을 적을 때 한 번 봅니다.</span></label></li>
-      <li><label class="chk"><input type="checkbox" data-k="lock"><span><b>자물쇠</b>없으면 접수대에서 5,000원에 삽니다.</span></label></li>
-      <li><label class="chk"><input type="checkbox" data-k="list"><span><b>짐 목록</b>값 쪽에서 확정한 견적이 그대로 숙박부가 됩니다.</span></label></li>
-    </ul>
-  </div>
-</section>
-<section class="nx"><a href="../no/"><span class="nx-k">다음</span><span class="nx-b">안 받는 짐 여섯 가지<i aria-hidden="true"> →</i></span></a></section>
-</main>
-<footer class="ft">
-  <p class="ft-big" aria-hidden="true">빈방 있습니다.</p>
-  <div class="ft-in">
-    <div class="ft-col">
-      <p class="ft-h">가게</p>
-      <p>서울 마포구 빈방로7길 12<br>지하 1층부터 4층까지 한 건물</p>
-      <p>02-000-0204<br>room@binbang.example</p>
-    </div>
-    <div class="ft-col">
-      <p class="ft-h">시간</p>
-      <p>면회 매일 06:00~24:00<br>접수대 매일 10:00~19:00</p>
-      <p><button type="button" class="ft-ask" data-ask>물어보기</button></p>
-    </div>
-    <nav class="ft-col" aria-label="발 차림">
-      <p class="ft-h">쪽</p>
-      <ul class="ft-nav"><li><a href="../rooms/">방 크기</a></li><li><a href="../price/">값</a></li><li><a href="../how/">맡기는 법</a></li><li><a href="../no/">안 받는 짐</a></li><li><a href="../visit/">오시는 길</a></li><li><a href="../ledger/">숙박부</a></li><li><a href="../faq/">자주 묻는 말</a></li><li><a href="../about/">가게 소개</a></li><li><a href="../terms/">약관</a></li></ul>
-    </nav>
-  </div>
-  <p class="ft-note">빈방은 지어낸 가게입니다. 주소 · 전화번호 · 값 · 호수판은 모두 지어낸 것이고, 이 사이트는 아무것도 받거나 보내지 않습니다. 사진은 <a href="https://unsplash.com/ko" rel="noopener">Unsplash</a>에서 받았고 출처는 <a href="../about/#credits">가게 소개</a>에 적었습니다. 글꼴은 Gothic A1(SIL OFL)입니다.</p>
-</footer>
-<dialog class="ask" id="ask" aria-labelledby="ask-h">
-  <div class="ask-in">
-    <div class="ask-top"><h2 id="ask-h">물어보기</h2><button type="button" class="ask-x" id="ask-close">닫기</button></div>
-    <p class="ask-note">방 크기표 · 값표 · 약관에서 찾아 답합니다. 표에 없는 것은 모른다고 답합니다. 사람이나 AI가 쓰는 답이 아닙니다.</p>
-    <div class="ask-log" id="ask-log" aria-live="polite"></div>
-    <div class="ask-eg" id="ask-eg"><button type="button">이불 두 채랑 상자 6개 얼마입니까</button><button type="button">밤에도 꺼낼 수 있습니까</button><button type="button">김치 맡겨도 됩니까</button></div>
-    <form class="ask-form" id="ask-form"><label class="vh" for="ask-q">물음</label><input id="ask-q" name="q" type="text" autocomplete="off" placeholder="맡길 짐이나 궁금한 것을 적어 주십시오" maxlength="120"><button type="submit" class="btn btn-ink">묻기</button></form>
-  </div>
-</dialog>
-<script src="../assets/data.js"></script>
-<script src="../assets/calc.js"></script>
-<script src="../assets/site.js"></script>
-<script src="../assets/pages.js"></script>
-<script src="../assets/tour.js"></script>
+<body class="paper">
+<main class="sheet"><h1>옮긴 쪽입니다</h1><p><a href="../guide/">이용 안내로 가기</a></p></main>
 </body>
 </html>

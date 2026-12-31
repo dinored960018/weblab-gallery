@@ -1,10 +1,10 @@
-// 빈방 — 셈. 짐 부피를 더해 방을 고르고 값을 센다. 첫 화면 · 값 · 방 크기 · 물어보기 · 숙박부가 이 한 곳을 같이 쓴다.
+// 빈방 — 셈. 짐 부피를 더해 방을 고르고 값을 센다. 지도와 목록, 요금 쪽을 만드는 build.mjs 가 이 한 곳을 같이 쓴다.
 // 규칙(화면에도 같은 말로 적는다)
 //  1. 짐 부피를 더한다.
 //  2. 방 부피의 70%를 「채울 수 있는 부피」로 본다. 자주 꺼낼 짐이면 50%.
 //  3. 짐이 그 안에 들어가는 가장 작은 방을 고른다.
 //  4. 세울 수 있는 짐은 방 높이, 세울 수 없는 짐은 바닥의 긴 변보다 짧아야 한다. 길면 한 칸 큰 방.
-//  5. 방값 × 달수 − 장기 투숙 할인 + 자물쇠.
+//  5. 방값 × 달수 − 달수 할인 + 자물쇠.
 (function (G) {
   'use strict';
   const D = G.BBD;
@@ -12,6 +12,10 @@
   const room = (id) => D.ROOMS.find((r) => r.id === id);
   const c = (n) => Math.round(n * 100); // 0.01㎥ 단위 정수
   const won = (n) => n.toLocaleString('ko-KR') + '원';
+  const ko = (v) => { const m = Math.floor(v / 10000), k = Math.floor((v % 10000) / 1000); return (m ? m + '만' : '') + (k ? (m ? ' ' : '') + k + '천' : '') + '원'; }; // 3만 9천원
+  const mo = (n) => ['', '한', '두', '석', '넉', '다섯', '여섯', '일곱', '여덟', '아홉', '열', '열한', '열두'][n] + ' 달';
+  const man = (v) => (v / 10000).toFixed(1).replace(/\.0$/, '') + '만'; // 핀에 적는 3.9만
+  const josa = (w, a, b) => { const x = w.charCodeAt(w.length - 1); if (x < 0xac00 || x > 0xd7a3) return w + (/[013678]$/.test(w) ? a : b); return w + ((x - 0xac00) % 28 ? a : b); }; // 받침 있으면 a
   const m3 = (cc) => (cc / 100).toFixed(2) + '㎥';
   const capOf = (r, fill) => Math.floor(r.w * r.d * r.h * fill * 100 + 1e-6);
 
@@ -52,49 +56,52 @@
     const months = Math.max(1, Math.min(36, st.months || 1)), t = stay(months), r = p.room;
     const base = r.price * months, off = Math.round(base * t.off / 100), lock = st.lock === false ? 0 : D.LOCK;
     const lines = [
-      { key: 'room', label: `${r.name} ${r.kind} 방값`, calc: `${won(r.price)} × ${months}달`, amount: base, rule: '방 크기표의 한 달 값', src: ['rooms/', 'row-' + r.id] },
-      { key: 'off', label: `장기 투숙 할인 ${t.off}%`, calc: t.off ? `${t.name}` : '석 달부터 할인', amount: -off, rule: '장기 투숙 할인표', src: ['price/', 'stay-' + t.min] },
-      { key: 'lock', label: '자물쇠', calc: lock ? '첫 입실 때 한 번' : '가져오심', amount: lock, rule: '그 밖의 값', src: ['price/', 'etc-lock'] },
+      { key: 'room', label: `${r.name} 방값`, calc: `${won(r.price)} × ${months}달`, amount: base, rule: '방값', src: ['price/', 'row-' + r.id] },
+      { key: 'off', label: `달수 할인 ${t.off}%`, calc: t.off ? t.name : '석 달부터 뺍니다', amount: -off, rule: '할인표', src: ['price/', 'stay-' + t.min] },
+      { key: 'lock', label: '자물쇠', calc: lock ? '첫 달에 한 번' : '가져가십니다', amount: lock, rule: '그 밖의 값', src: ['price/', 'etc-lock'] },
     ];
     const monthly = Math.round((base - off) / months);
     return { pick: p, lines, ok: true, months, stay: t, monthly, total: base - off + lock, first: monthly + lock, room: r };
   }
 
   // 놓친 것 알림. 고칠 수 있는 것은 fix 를 단다
-  function alerts(st, banned) {
+  function alerts(st) {
     const out = [], q = quote(st), s = q.pick.sum;
-    for (const b of banned || []) out.push({ id: 'ban-' + b.ban.id, level: 'stop', t: `「${b.word}」은(는) 받지 않습니다.`, d: `${b.ban.name}: ${b.ban.why} 목록에 넣지 않았습니다.`, src: ['no/', 'ban-' + b.ban.id] });
     if (!s.n) return out;
     if (!q.ok) {
       const last = D.ROOMS[D.ROOMS.length - 1];
       const longFail = q.pick.tried.find((t) => t.r.id === last.id && t.why === 'long');
       out.push(longFail
-        ? { id: 'toolong', level: 'stop', t: `${longFail.it.name}(${longFail.it.long}m)가 가장 큰 방보다 깁니다.`, d: '2평 방 바닥의 긴 변은 3.0m입니다. 이 짐은 받지 못합니다.', src: ['rooms/', 'row-r20'] }
-        : { id: 'over', level: 'stop', t: `짐이 ${m3(s.vol)}라 2평에도 다 들지 않습니다.`, d: `2평에 채울 수 있는 부피는 ${m3(capOf(last, q.pick.fill))}입니다. 짐을 줄이시거나 방을 둘로 나누십시오. 이보다 큰 짐은 큰 창고가 쌉니다.`, src: ['rooms/', 'row-r20'] });
+        ? { id: 'toolong', t: `${josa(longFail.it.name, '이', '가')} 너무 깁니다.`, d: `길이가 ${longFail.it.long}m라 가장 큰 2평 방에도 들어가지 않습니다.`, src: ['price/', 'row-r20'] }
+        : { id: 'over', t: '2평 방에도 다 들어가지 않습니다.', d: `짐이 ${m3(s.vol)}인데 2평 방에는 ${m3(capOf(last, q.pick.fill))}까지 넣습니다. 짐을 줄이시거나 방을 두 칸 빌리셔야 합니다.`, src: ['price/', 'row-r20'] });
       return out;
     }
     const r = q.room;
     const bump = q.pick.tried.filter((t) => t.why === 'long').pop();
-    if (bump) out.push({ id: 'long', level: 'info', t: `${bump.it.name} 때문에 ${r.name}입니다.`, d: `${bump.it.name}는 ${bump.it.long}m인데 ${bump.r.name} 바닥의 긴 변은 ${bump.floorLong}m입니다. 부피는 남아도 한 칸 큰 방을 골랐습니다.`, src: ['rooms/', 'row-' + r.id] });
+    if (bump) out.push({ id: 'long', t: `${bump.it.name} 때문에 ${r.name}으로 골랐습니다.`, d: `${josa(bump.it.name, '은', '는')} ${bump.it.long}m인데 ${bump.r.name} 방 바닥은 ${bump.floorLong}m입니다.`, src: ['price/', 'row-' + r.id] });
     const humid = s.rows.filter((x) => x.it.humid);
     if (humid.length && !r.humid && !(st.ack || []).includes('humid')) {
       const up = D.ROOMS.find((x) => x.humid);
-      out.push({ id: 'humid', level: 'warn', t: `${humid.map((x) => x.it.name).join(' · ')}은(는) 습기에 약합니다.`, d: `지하 사물함은 제습기만 돌립니다. 2층부터는 습도를 45~55%로 맞춥니다.`, fix: [{ k: 'min', v: up.id, label: `2층 ${up.name}으로 올리기(+${won(up.price - r.price)})` }, { k: 'ack', v: 'humid', label: '그대로 두기' }], src: ['rooms/', 'row-r03'] });
+      out.push({ id: 'humid', t: `${josa(humid.map((x) => x.it.name).join(' · '), '은', '는')} 습기에 약합니다.`, d: '지하에는 제습기만 돌립니다. 2층부터는 습도를 45~55%로 맞춥니다.', fix: [{ k: 'min', v: up.id, label: `2층 방으로 바꾸기(한 달 ${ko(up.price - r.price)} 더)` }, { k: 'ack', v: 'humid', label: '지하에 두기' }], src: ['price/', 'row-r03'] });
     }
     const heavy = s.rows.filter((x) => x.it.kg > D.HEAVY);
-    if (heavy.length) out.push({ id: 'heavy', level: 'info', t: `${heavy.map((x) => `${x.it.name}(${x.it.kg}kg)`).join(' · ')}은(는) 바닥에 둡니다.`, d: `한 개가 ${D.HEAVY}kg을 넘는 짐은 선반 위 칸에 올리지 않습니다. 숙박부에 「바닥」으로 적어 둡니다.`, src: ['how/', 'pack-heavy'] });
-    if (s.rows.some((x) => x.it.id === 'fridge' || x.it.id === 'washer')) out.push({ id: 'power', level: 'info', t: '방 안에는 콘센트가 없습니다.', d: '냉장고와 세탁기는 비우고 말려서 문을 열어 둔 채 넣습니다.', src: ['how/', 'pack-dry'] });
+    if (heavy.length) out.push({ id: 'heavy', t: `${josa(heavy.map((x) => x.it.name).join(' · '), '은', '는')} 바닥에 둡니다.`, d: `한 개가 ${D.HEAVY}kg을 넘으면 선반에 올리지 않습니다.`, src: ['guide/', 'pack-heavy'] });
+    if (s.rows.some((x) => x.it.id === 'fridge' || x.it.id === 'washer')) out.push({ id: 'power', t: '방 안에는 콘센트가 없습니다.', d: '냉장고와 세탁기는 비우고 말려서 문을 열어 둡니다.', src: ['guide/', 'pack-dry'] });
     return out;
   }
 
   // 세 가지 안
   function options(items, months) {
     const mk = (mode, m, name, why) => { const q = quote({ items, months: m, mode }); return { mode, months: m, name, why, q }; };
-    return [
-      mk('cheap', months || 1, '가장 싸게', '방 부피의 70%까지 채웁니다. 꺼낼 때는 앞의 짐을 들어내야 합니다.'),
-      mk('often', months || 1, '자주 꺼낼 짐', '50%만 채워 문에서 안쪽까지 길을 남깁니다. 주말마다 꺼내는 캠핑 장비 · 자전거에 맞습니다.'),
-      mk('long', Math.max(12, months || 1), '오래 둘 짐', '습도를 맞추는 지상층 방만 고르고 열두 달로 묵어 15%를 뺍니다.'),
-    ];
+    const all = [
+      mk('cheap', months || 1, '가장 싸게', '방의 70%까지 채웁니다.'),
+      mk('often', months || 1, '자주 꺼낼 때', '방의 절반만 채워 드나들 자리를 남깁니다.'),
+      mk('long', Math.max(12, months || 1), '오래 둘 때', '습도를 맞추는 2층부터 고르고 열두 달로 셈합니다.'),
+    ].filter((o) => o.q.ok);
+    // 방과 값이 같으면 한 줄만 둔다. 짐이 방의 절반이 안 되면 앞의 두 가지가 같다
+    const [x, y] = all;
+    if (x && y && x.mode === 'cheap' && y.mode === 'often' && x.q.room.id === y.q.room.id) { x.why = '방의 절반도 안 차서 자주 꺼내기에도 넉넉합니다.'; all.splice(1, 1); }
+    return all;
   }
 
   // ── 문장 읽기 ──────────────────────────────────────────
@@ -160,5 +167,5 @@
   const vacant = (rid) => D.UNITS[rid].filter((u) => u.v);
   const vacantAll = () => D.ROOMS.reduce((n, r) => n + vacant(r.id).length, 0);
 
-  G.BB = { byId, room, sum, pick, quote, alerts, options, parse, parseLines, stay, capOf, won, m3, vacant, vacantAll };
+  G.BB = { byId, room, sum, pick, quote, alerts, options, parse, parseLines, stay, capOf, won, ko, mo, man, josa, m3, vacant, vacantAll };
 })(globalThis);

@@ -1,82 +1,38 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>없는 방 — 빈방</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>없는 쪽 | 빈방</title>
 <meta name="description" content="찾으시는 쪽이 없습니다.">
-<meta name="theme-color" content="#0d5c45">
-<script>document.documentElement.className = 'js';</script>
-<link rel="stylesheet" href="assets/fonts.css">
-<link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/pages.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d5c45'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ff7a2f'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 30C12 24 5 17 5 12a11 11 0 0 1 22 0c0 5-7 12-11 18z' fill='%23b5432a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/map.css">
+<link rel="stylesheet" href="assets/page.css">
 </head>
-<body data-page="notfound" data-rel="">
-<a class="skip" href="#main">본문으로 가기</a>
-<header class="hd" id="hd">
-  <a class="logo" href="./" aria-label="빈방 첫 화면"><i aria-hidden="true"></i>빈방</a>
-  <nav class="gnb" aria-label="주요 차림"><a href="rooms/">방 크기</a><a href="price/">값</a><a href="how/">맡기는 법</a><a href="no/">안 받는 짐</a><a href="visit/">오시는 길</a></nav>
-  <button type="button" class="hd-ask" data-ask>물어보기</button>
-  <a class="cta" href="price/#hold">방 잡기</a>
-  <button type="button" class="hd-menu" id="menu-open" aria-haspopup="dialog" aria-controls="menu"><span aria-hidden="true"></span>차림</button>
+<body class="paper">
+<header class="head">
+<a class="head__name" href="./">빈방</a>
+<h1>없는 쪽</h1>
 </header>
-<dialog class="menu" id="menu" aria-label="전체 차림">
-  <div class="menu-in">
-    <div class="menu-top"><span class="logo"><i aria-hidden="true"></i>빈방</span><button type="button" class="menu-x" id="menu-close">닫기</button></div>
-    <nav aria-label="전체 차림"><ul class="menu-list"><li><a href="./" aria-current="page">첫 화면</a></li><li><a href="rooms/">방 크기</a></li><li><a href="price/">값</a></li><li><a href="how/">맡기는 법</a></li><li><a href="no/">안 받는 짐</a></li><li><a href="visit/">오시는 길</a></li><li><a href="ledger/">숙박부</a></li><li><a href="faq/">자주 묻는 말</a></li><li><a href="about/">가게 소개</a></li><li><a href="terms/">약관</a></li></ul></nav>
-    <div class="menu-foot"><button type="button" class="btn btn-line-p" data-ask>물어보기</button><a class="btn btn-lamp" href="price/#hold">방 잡기</a></div>
-  </div>
-</dialog>
-<main id="main">
-<section class="ph ">
-  <div class="ph-in">
-    <p class="kick">없는 쪽</p>
-    <h1>없는 호수입니다.</h1>
-    <p class="ph-lead">찾으시는 쪽이 없습니다. 주소가 바뀌었거나 잘못 적혔습니다. 빈방은 아래에 있습니다.</p>
-  </div>
-  <div class="ph-art ph-art-box"><img src="assets/img/box.webp" alt="뚜껑이 열린 빈 종이 상자" width="1310" height="1020"></div>
-</section>
-<section class="sec" id="go" aria-labelledby="go-h">
-  <div class="sec-in">
-    <h2 class="sec-h" id="go-h">이쪽으로 가십시오.</h2>
-    <ul class="nf"><li><a href="./">첫 화면<i aria-hidden="true"> →</i></a></li><li><a href="rooms/">방 크기<i aria-hidden="true"> →</i></a></li><li><a href="price/">값<i aria-hidden="true"> →</i></a></li><li><a href="how/">맡기는 법<i aria-hidden="true"> →</i></a></li><li><a href="no/">안 받는 짐<i aria-hidden="true"> →</i></a></li><li><a href="visit/">오시는 길<i aria-hidden="true"> →</i></a></li><li><a href="ledger/">숙박부<i aria-hidden="true"> →</i></a></li><li><a href="faq/">자주 묻는 말<i aria-hidden="true"> →</i></a></li><li><a href="about/">가게 소개<i aria-hidden="true"> →</i></a></li><li><a href="terms/">약관<i aria-hidden="true"> →</i></a></li></ul>
-  </div>
+<main class="sheet">
+<section>
+<h2>찾으시는 쪽이 없습니다</h2>
+<p>주소가 바뀌었거나 잘못 적혔습니다. <a href="./">지도에서 빈방 보기</a></p>
 </section>
 </main>
-<footer class="ft">
-  <p class="ft-big" aria-hidden="true">빈방 있습니다.</p>
-  <div class="ft-in">
-    <div class="ft-col">
-      <p class="ft-h">가게</p>
-      <p>서울 마포구 빈방로7길 12<br>지하 1층부터 4층까지 한 건물</p>
-      <p>02-000-0204<br>room@binbang.example</p>
-    </div>
-    <div class="ft-col">
-      <p class="ft-h">시간</p>
-      <p>면회 매일 06:00~24:00<br>접수대 매일 10:00~19:00</p>
-      <p><button type="button" class="ft-ask" data-ask>물어보기</button></p>
-    </div>
-    <nav class="ft-col" aria-label="발 차림">
-      <p class="ft-h">쪽</p>
-      <ul class="ft-nav"><li><a href="rooms/">방 크기</a></li><li><a href="price/">값</a></li><li><a href="how/">맡기는 법</a></li><li><a href="no/">안 받는 짐</a></li><li><a href="visit/">오시는 길</a></li><li><a href="ledger/">숙박부</a></li><li><a href="faq/">자주 묻는 말</a></li><li><a href="about/">가게 소개</a></li><li><a href="terms/">약관</a></li></ul>
-    </nav>
-  </div>
-  <p class="ft-note">빈방은 지어낸 가게입니다. 주소 · 전화번호 · 값 · 호수판은 모두 지어낸 것이고, 이 사이트는 아무것도 받거나 보내지 않습니다. 사진은 <a href="https://unsplash.com/ko" rel="noopener">Unsplash</a>에서 받았고 출처는 <a href="about/#credits">가게 소개</a>에 적었습니다. 글꼴은 Gothic A1(SIL OFL)입니다.</p>
-</footer>
-<dialog class="ask" id="ask" aria-labelledby="ask-h">
-  <div class="ask-in">
-    <div class="ask-top"><h2 id="ask-h">물어보기</h2><button type="button" class="ask-x" id="ask-close">닫기</button></div>
-    <p class="ask-note">방 크기표 · 값표 · 약관에서 찾아 답합니다. 표에 없는 것은 모른다고 답합니다. 사람이나 AI가 쓰는 답이 아닙니다.</p>
-    <div class="ask-log" id="ask-log" aria-live="polite"></div>
-    <div class="ask-eg" id="ask-eg"><button type="button">이불 두 채랑 상자 6개 얼마입니까</button><button type="button">밤에도 꺼낼 수 있습니까</button><button type="button">김치 맡겨도 됩니까</button></div>
-    <form class="ask-form" id="ask-form"><label class="vh" for="ask-q">물음</label><input id="ask-q" name="q" type="text" autocomplete="off" placeholder="맡길 짐이나 궁금한 것을 적어 주십시오" maxlength="120"><button type="submit" class="btn btn-ink">묻기</button></form>
-  </div>
-</dialog>
-<script src="assets/data.js"></script>
-<script src="assets/calc.js"></script>
-<script src="assets/site.js"></script>
-<script src="assets/pages.js"></script>
-<script src="assets/tour.js"></script>
+<aside class="spaces-list" aria-label="빈방 목록">
+<form class="search" role="search" action="./">
+<input class="search__input" name="q" type="search" placeholder="층, 평수, 맡길 짐" aria-label="층, 평수, 맡길 짐으로 빈방 찾기" autocomplete="off" enterkeyhint="search">
+</form>
+<ul class="list">
+<li class="list__item" data-level="1" data-type="r03" data-size="0.3"><span class="list__group">이불과 상자 몇 개</span><a class="list__link" href="./#r03"><b>월 2만 5천원</b><span>0.3평 · 지하 1층</span><span class="list__free">B03 · B07 · B08 · B11호, 네 칸 비었습니다</span><span class="list__fit">겨울 이불 · 선풍기 · 상자 서너 개</span><img src="./assets/img/room-r03.webp" alt="" width="640" height="480" decoding="async"></a></li>
+<li class="list__item" data-level="3" data-type="r05" data-size="0.5"><span class="list__group">철 지난 살림</span><a class="list__link" href="./#r05"><b>월 3만 9천원</b><span>0.5평 · 2층</span><span class="list__free">204 · 209호, 두 칸 비었습니다</span><span class="list__fit">이불 · 캠핑 장비 · 상자 여섯 개</span><img src="./assets/img/room-r05.webp" alt="" width="640" height="480" decoding="async"></a></li>
+<li class="list__item" data-level="4" data-type="r10" data-size="1"><span class="list__group">원룸 짐</span><a class="list__link" href="./#r10"><b>월 6만 9천원</b><span>1평 · 3층</span><span class="list__free">305호, 한 칸 비었습니다</span><span class="list__fit">자전거 · 매트리스 · 책상 · 상자 스무 개</span><img src="./assets/img/room-r10.webp" alt="" width="640" height="480" decoding="async"></a></li>
+<li class="list__item" data-level="5" data-type="r20" data-size="2"><span class="list__group">투룸 짐</span><a class="list__link" href="./#r20"><b>월 11만 9천원</b><span>2평 · 4층</span><span class="list__free">402호, 한 칸 비었습니다</span><span class="list__fit">소파 · 냉장고 · 세탁기 · 침대 · 상자 서른 개</span><img src="./assets/img/room-r20.webp" alt="" width="640" height="480" decoding="async"></a></li>
+</ul>
+<nav class="more" aria-label="다른 쪽"><a href="guide/">이용 안내</a><a href="price/">요금</a><a href="visit/">오시는 길</a><a href="about/">소개</a></nav>
+<p class="shop">서울 마포구 빈방로7길 12<br>접수대 02-000-0204<br>가상의 가게입니다. 주소와 전화번호, 값은 지어낸 것입니다.</p>
+</aside>
+<script src="assets/page.js"></script>
 </body>
 </html>

@@ -1,106 +1,18 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>자주 묻는 말 — 빈방</title>
-<meta name="description" content="입실 · 값 · 면회 · 안 받는 짐에 대해 자주 묻는 말 열다섯 가지입니다.">
-<meta name="theme-color" content="#0d5c45">
-<script>document.documentElement.className = 'js';</script>
-<link rel="stylesheet" href="../assets/fonts.css">
-<link rel="stylesheet" href="../assets/site.css">
-<link rel="stylesheet" href="../assets/pages.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d5c45'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ff7a2f'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>옮긴 쪽 | 빈방</title>
+<meta name="description" content="이용 안내로 옮겼습니다.">
+<meta name="robots" content="noindex">
+<script>var q=location.search;location.replace((/[?&]ax=/.test(q)?'../':'../guide/')+q+location.hash)</script>
+<noscript><meta http-equiv="refresh" content="0;url=../guide/"></noscript>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 30C12 24 5 17 5 12a11 11 0 0 1 22 0c0 5-7 12-11 18z' fill='%23b5432a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/map.css">
+<link rel="stylesheet" href="../assets/page.css">
 </head>
-<body data-page="faq" data-rel="../">
-<a class="skip" href="#main">본문으로 가기</a>
-<header class="hd" id="hd">
-  <a class="logo" href="../" aria-label="빈방 첫 화면"><i aria-hidden="true"></i>빈방</a>
-  <nav class="gnb" aria-label="주요 차림"><a href="../rooms/">방 크기</a><a href="../price/">값</a><a href="../how/">맡기는 법</a><a href="../no/">안 받는 짐</a><a href="../visit/">오시는 길</a></nav>
-  <button type="button" class="hd-ask" data-ask>물어보기</button>
-  <a class="cta" href="../price/#hold">방 잡기</a>
-  <button type="button" class="hd-menu" id="menu-open" aria-haspopup="dialog" aria-controls="menu"><span aria-hidden="true"></span>차림</button>
-</header>
-<dialog class="menu" id="menu" aria-label="전체 차림">
-  <div class="menu-in">
-    <div class="menu-top"><span class="logo"><i aria-hidden="true"></i>빈방</span><button type="button" class="menu-x" id="menu-close">닫기</button></div>
-    <nav aria-label="전체 차림"><ul class="menu-list"><li><a href="../">첫 화면</a></li><li><a href="../rooms/">방 크기</a></li><li><a href="../price/">값</a></li><li><a href="../how/">맡기는 법</a></li><li><a href="../no/">안 받는 짐</a></li><li><a href="../visit/">오시는 길</a></li><li><a href="../ledger/">숙박부</a></li><li><a href="../faq/" aria-current="page">자주 묻는 말</a></li><li><a href="../about/">가게 소개</a></li><li><a href="../terms/">약관</a></li></ul></nav>
-    <div class="menu-foot"><button type="button" class="btn btn-line-p" data-ask>물어보기</button><a class="btn btn-lamp" href="../price/#hold">방 잡기</a></div>
-  </div>
-</dialog>
-<main id="main">
-<section class="ph ">
-  <div class="ph-in">
-    <p class="kick">자주 묻는 말</p>
-    <h1>열다섯 번쯤<br>들은 말입니다.</h1>
-    <p class="ph-lead">답은 결론부터 적었습니다. 답마다 근거가 된 표를 달았습니다.</p>
-  </div>
-  <div class="ph-art ph-art-tall"><img src="../assets/img/i-books.webp" alt="쌓아 올린 책" width="654" height="800"></div>
-</section>
-<section class="sec" id="faq" aria-labelledby="faq-h">
-  <div class="sec-in">
-    <h2 class="vh" id="faq-h">묻고 답하기</h2>
-    <div class="fq-bar">
-      <label class="q-lb" for="fq-q">찾기</label>
-      <input id="fq-q" type="search" autocomplete="off" placeholder="곰팡이, 열쇠, 보증금">
-      <p class="seg seg-p" role="group" aria-label="갈래로 거르기"><button type="button" class="seg-b" data-t="" aria-pressed="true">전부</button><button type="button" class="seg-b" data-t="입실" aria-pressed="false">입실</button><button type="button" class="seg-b" data-t="값" aria-pressed="false">값</button><button type="button" class="seg-b" data-t="방" aria-pressed="false">방</button><button type="button" class="seg-b" data-t="면회" aria-pressed="false">면회</button><button type="button" class="seg-b" data-t="안 받는 짐" aria-pressed="false">안 받는 짐</button><button type="button" class="seg-b" data-t="약관" aria-pressed="false">약관</button></p>
-    </div>
-    <p class="fq-n" id="fq-n" aria-live="polite">15개를 보여 드립니다.</p>
-    <ul class="fq" id="faq-list">
-      <li id="faq-1" data-t="입실"><details open><summary><span class="fq-t">입실</span><span class="fq-q">오늘 바로 넣을 수 있습니까?</span></summary><div class="fq-a"><p>네, 빈방이 있으면 오늘 입실하실 수 있습니다. 접수대가 여는 10시부터 19시 사이에 오셔서 숙박부를 쓰시면 됩니다.</p><p class="fq-src">근거 <a href="../visit/#t-hours">면회 · 접수 시간</a></p></div></details></li>
-      <li id="faq-2" data-t="값"><details><summary><span class="fq-t">값</span><span class="fq-q">가장 짧게는 얼마나 맡길 수 있습니까?</span></summary><div class="fq-a"><p>한 달입니다. 그다음부터는 한 달씩 이어집니다.</p><p class="fq-src">근거 <a href="../price/#t-stay">장기 투숙 할인표</a></p></div></details></li>
-      <li id="faq-3" data-t="값"><details><summary><span class="fq-t">값</span><span class="fq-q">오래 맡기면 싸집니까?</span></summary><div class="fq-a"><p>네, 석 달 이상 5%, 여섯 달 이상 10%, 열두 달 이상 15%를 방값에서 뺍니다.</p><p class="fq-src">근거 <a href="../price/#t-stay">장기 투숙 할인표</a></p></div></details></li>
-      <li id="faq-4" data-t="값"><details><summary><span class="fq-t">값</span><span class="fq-q">보증금이 있습니까?</span></summary><div class="fq-a"><p>없습니다. 첫 달 방값과 자물쇠 값 5,000원만 받습니다. 자물쇠를 가져오시면 자물쇠 값도 없습니다.</p><p class="fq-src">근거 <a href="../price/#t-etc">그 밖의 값</a></p></div></details></li>
-      <li id="faq-5" data-t="방"><details><summary><span class="fq-t">방</span><span class="fq-q">방이 모자라면 어떻게 합니까?</span></summary><div class="fq-a"><p>큰 방으로 옮기실 수 있습니다. 남은 날의 방값은 새 방값에서 뺍니다. 2평보다 큰 짐은 받지 못합니다.</p><p class="fq-src">근거 <a href="../rooms/#t-rooms">방 크기표</a></p></div></details></li>
-      <li id="faq-6" data-t="면회"><details><summary><span class="fq-t">면회</span><span class="fq-q">밤에도 짐을 꺼낼 수 있습니까?</span></summary><div class="fq-a"><p>밤 12시까지 됩니다. 밤 12시부터 아침 6시까지는 현관이 잠깁니다.</p><p class="fq-src">근거 <a href="../visit/#t-hours">면회 · 접수 시간</a></p></div></details></li>
-      <li id="faq-7" data-t="면회"><details><summary><span class="fq-t">면회</span><span class="fq-q">제 방 열쇠를 가게도 갖고 있습니까?</span></summary><div class="fq-a"><p>아닙니다. 방은 손님 자물쇠로 잠그고 열쇠는 손님만 갖습니다. 열쇠를 잃어버리시면 신분증을 확인한 뒤 자물쇠를 자릅니다.</p><p class="fq-src">근거 <a href="../terms/#c-key">약관 3. 열쇠</a></p></div></details></li>
-      <li id="faq-8" data-t="방"><details><summary><span class="fq-t">방</span><span class="fq-q">이불이나 옷에 곰팡이가 피지 않습니까?</span></summary><div class="fq-a"><p>2층부터 4층은 습도를 45~55%로 맞춥니다. 지하 사물함은 제습기만 돌리므로 이불 · 옷 · 책은 지상층 방을 권합니다.</p><p class="fq-src">근거 <a href="../rooms/#t-rooms">방 크기표</a></p></div></details></li>
-      <li id="faq-9" data-t="안 받는 짐"><details><summary><span class="fq-t">안 받는 짐</span><span class="fq-q">냉장고를 켜 둘 수 있습니까?</span></summary><div class="fq-a"><p>아닙니다. 방 안에는 콘센트가 없습니다. 냉장고는 비우고 말려서 문을 열어 두셔야 합니다.</p><p class="fq-src">근거 <a href="../no/#t-ban">안 받는 짐 표</a></p></div></details></li>
-      <li id="faq-10" data-t="안 받는 짐"><details><summary><span class="fq-t">안 받는 짐</span><span class="fq-q">음식은 왜 안 됩니까?</span></summary><div class="fq-a"><p>벌레가 생기면 옆방 짐까지 상합니다. 뜯지 않은 통조림도 받지 않습니다.</p><p class="fq-src">근거 <a href="../no/#t-ban">안 받는 짐 표</a></p></div></details></li>
-      <li id="faq-11" data-t="입실"><details><summary><span class="fq-t">입실</span><span class="fq-q">짐을 대신 옮겨 줍니까?</span></summary><div class="fq-a"><p>아닙니다. 손수레 넉 대와 승강기를 내어 드립니다. 용달이 필요하시면 접수대에서 동네 기사님 연락처를 알려 드립니다.</p><p class="fq-src">근거 <a href="../visit/#t-hours">면회 · 접수 시간</a></p></div></details></li>
-      <li id="faq-12" data-t="약관"><details><summary><span class="fq-t">약관</span><span class="fq-q">불이 나거나 물이 새면 어떻게 됩니까?</span></summary><div class="fq-a"><p>가게 잘못으로 짐이 상하면 방마다 300만 원까지 물어 드립니다. 그보다 값진 짐은 숙박부에 따로 적어 주십시오.</p><p class="fq-src">근거 <a href="../terms/#c-pay">약관 5. 물어 드리는 범위</a></p></div></details></li>
-      <li id="faq-13" data-t="약관"><details><summary><span class="fq-t">약관</span><span class="fq-q">방값을 안 내면 짐은 어떻게 됩니까?</span></summary><div class="fq-a"><p>두 달 밀리면 방을 잠그고 연락드립니다. 석 달이 지나도 연락이 없으면 약관에 따라 짐을 정리합니다.</p><p class="fq-src">근거 <a href="../terms/#c-late">약관 4. 밀린 방값</a></p></div></details></li>
-      <li id="faq-14" data-t="면회"><details><summary><span class="fq-t">면회</span><span class="fq-q">택배를 방으로 받을 수 있습니까?</span></summary><div class="fq-a"><p>접수대가 여는 시간에 온 택배는 받아서 방 앞에 둡니다. 방 안으로 넣어 드리지는 않습니다.</p><p class="fq-src">근거 <a href="../visit/#t-hours">면회 · 접수 시간</a></p></div></details></li>
-      <li id="faq-15" data-t="방"><details><summary><span class="fq-t">방</span><span class="fq-q">방을 미리 볼 수 있습니까?</span></summary><div class="fq-a"><p>네, 접수대가 여는 시간에 오시면 빈방을 열어 보여 드립니다.</p><p class="fq-src">근거 <a href="../rooms/#board">오늘의 호수판</a></p></div></details></li>
-    </ul>
-    <p class="fq-0" id="fq-0" hidden>찾는 말이 든 물음이 없습니다. <button type="button" class="lnk" data-ask>물어보기</button>에 적어 보십시오.</p>
-  </div>
-</section>
-<section class="nx"><a href="../about/"><span class="nx-k">다음</span><span class="nx-b">빈방은 이런 가게입니다<i aria-hidden="true"> →</i></span></a></section>
-</main>
-<footer class="ft">
-  <p class="ft-big" aria-hidden="true">빈방 있습니다.</p>
-  <div class="ft-in">
-    <div class="ft-col">
-      <p class="ft-h">가게</p>
-      <p>서울 마포구 빈방로7길 12<br>지하 1층부터 4층까지 한 건물</p>
-      <p>02-000-0204<br>room@binbang.example</p>
-    </div>
-    <div class="ft-col">
-      <p class="ft-h">시간</p>
-      <p>면회 매일 06:00~24:00<br>접수대 매일 10:00~19:00</p>
-      <p><button type="button" class="ft-ask" data-ask>물어보기</button></p>
-    </div>
-    <nav class="ft-col" aria-label="발 차림">
-      <p class="ft-h">쪽</p>
-      <ul class="ft-nav"><li><a href="../rooms/">방 크기</a></li><li><a href="../price/">값</a></li><li><a href="../how/">맡기는 법</a></li><li><a href="../no/">안 받는 짐</a></li><li><a href="../visit/">오시는 길</a></li><li><a href="../ledger/">숙박부</a></li><li><a href="../faq/">자주 묻는 말</a></li><li><a href="../about/">가게 소개</a></li><li><a href="../terms/">약관</a></li></ul>
-    </nav>
-  </div>
-  <p class="ft-note">빈방은 지어낸 가게입니다. 주소 · 전화번호 · 값 · 호수판은 모두 지어낸 것이고, 이 사이트는 아무것도 받거나 보내지 않습니다. 사진은 <a href="https://unsplash.com/ko" rel="noopener">Unsplash</a>에서 받았고 출처는 <a href="../about/#credits">가게 소개</a>에 적었습니다. 글꼴은 Gothic A1(SIL OFL)입니다.</p>
-</footer>
-<dialog class="ask" id="ask" aria-labelledby="ask-h">
-  <div class="ask-in">
-    <div class="ask-top"><h2 id="ask-h">물어보기</h2><button type="button" class="ask-x" id="ask-close">닫기</button></div>
-    <p class="ask-note">방 크기표 · 값표 · 약관에서 찾아 답합니다. 표에 없는 것은 모른다고 답합니다. 사람이나 AI가 쓰는 답이 아닙니다.</p>
-    <div class="ask-log" id="ask-log" aria-live="polite"></div>
-    <div class="ask-eg" id="ask-eg"><button type="button">이불 두 채랑 상자 6개 얼마입니까</button><button type="button">밤에도 꺼낼 수 있습니까</button><button type="button">김치 맡겨도 됩니까</button></div>
-    <form class="ask-form" id="ask-form"><label class="vh" for="ask-q">물음</label><input id="ask-q" name="q" type="text" autocomplete="off" placeholder="맡길 짐이나 궁금한 것을 적어 주십시오" maxlength="120"><button type="submit" class="btn btn-ink">묻기</button></form>
-  </div>
-</dialog>
-<script src="../assets/data.js"></script>
-<script src="../assets/calc.js"></script>
-<script src="../assets/site.js"></script>
-<script src="../assets/pages.js"></script>
-<script src="../assets/tour.js"></script>
+<body class="paper">
+<main class="sheet"><h1>옮긴 쪽입니다</h1><p><a href="../guide/">이용 안내로 가기</a></p></main>
 </body>
 </html>

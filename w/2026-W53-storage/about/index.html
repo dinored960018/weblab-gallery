@@ -1,113 +1,49 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>가게 소개 — 빈방</title>
-<meta name="description" content="빈방이 하는 일과 하지 않는 일, 사진 출처입니다.">
-<meta name="theme-color" content="#0d5c45">
-<script>document.documentElement.className = 'js';</script>
-<link rel="stylesheet" href="../assets/fonts.css">
-<link rel="stylesheet" href="../assets/site.css">
-<link rel="stylesheet" href="../assets/pages.css">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230d5c45'/%3E%3Ccircle cx='16' cy='16' r='7' fill='%23ff7a2f'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소개 | 빈방</title>
+<meta name="description" content="빈방이 하는 일과 화면 짜임, 글꼴, 사진의 출처입니다.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 30C12 24 5 17 5 12a11 11 0 0 1 22 0c0 5-7 12-11 18z' fill='%23b5432a'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../assets/map.css">
+<link rel="stylesheet" href="../assets/page.css">
 </head>
-<body data-page="about" data-rel="../">
-<a class="skip" href="#main">본문으로 가기</a>
-<header class="hd" id="hd">
-  <a class="logo" href="../" aria-label="빈방 첫 화면"><i aria-hidden="true"></i>빈방</a>
-  <nav class="gnb" aria-label="주요 차림"><a href="../rooms/">방 크기</a><a href="../price/">값</a><a href="../how/">맡기는 법</a><a href="../no/">안 받는 짐</a><a href="../visit/">오시는 길</a></nav>
-  <button type="button" class="hd-ask" data-ask>물어보기</button>
-  <a class="cta" href="../price/#hold">방 잡기</a>
-  <button type="button" class="hd-menu" id="menu-open" aria-haspopup="dialog" aria-controls="menu"><span aria-hidden="true"></span>차림</button>
+<body class="paper">
+<header class="head">
+<a class="head__name" href="../">빈방</a>
+<h1>소개</h1>
 </header>
-<dialog class="menu" id="menu" aria-label="전체 차림">
-  <div class="menu-in">
-    <div class="menu-top"><span class="logo"><i aria-hidden="true"></i>빈방</span><button type="button" class="menu-x" id="menu-close">닫기</button></div>
-    <nav aria-label="전체 차림"><ul class="menu-list"><li><a href="../">첫 화면</a></li><li><a href="../rooms/">방 크기</a></li><li><a href="../price/">값</a></li><li><a href="../how/">맡기는 법</a></li><li><a href="../no/">안 받는 짐</a></li><li><a href="../visit/">오시는 길</a></li><li><a href="../ledger/">숙박부</a></li><li><a href="../faq/">자주 묻는 말</a></li><li><a href="../about/" aria-current="page">가게 소개</a></li><li><a href="../terms/">약관</a></li></ul></nav>
-    <div class="menu-foot"><button type="button" class="btn btn-line-p" data-ask>물어보기</button><a class="btn btn-lamp" href="../price/#hold">방 잡기</a></div>
-  </div>
-</dialog>
-<main id="main">
-<section class="ph ">
-  <div class="ph-in">
-    <p class="kick">가게 소개</p>
-    <h1>짐이 방을 차지하면<br>사람이 좁아집니다.</h1>
-    <p class="ph-lead">그래서 짐만 묵는 건물을 하나 냈습니다. 동네 안에, 걸어서 올 수 있는 곳에.</p>
-  </div>
-  <div class="ph-art ph-art-s"><img src="../assets/img/i-duvet.webp" alt="개어 쌓은 이불" width="880" height="900"></div>
+<main class="sheet">
+<section>
+<h2 id="shop">빈방</h2>
+<p>지하 1층부터 4층까지 한 건물을 짐 보관 방으로 빌려 드립니다. 방은 31칸이고 한 달부터 빌리실 수 있습니다. 지점은 이곳 하나입니다.</p>
+<p>2평보다 큰 방은 없습니다. 짐을 옮겨 드리거나 방에 전기를 넣어 드리지는 않습니다.</p>
+<p>빈방은 이 사이트를 만들려고 지어낸 가게입니다. 주소와 전화번호, 값도 지어냈습니다.</p>
 </section>
-<section class="sec" id="story" aria-labelledby="story-h">
-  <div class="sec-in split">
-    <div class="split-ph rv"><img src="../assets/img/boxroom.webp" alt="방 한쪽 벽을 다 가린 이삿짐 상자와 화분" width="1600" height="1060" loading="lazy" decoding="async"></div>
-    <div>
-      <p class="kick">왜 냈는가</p>
-      <h2 class="sec-h" id="story-h">방 하나가<br>짐에게 넘어가 있습니다.</h2>
-      <p class="sec-lead">철 지난 이불, 한 달에 한 번 쓰는 텐트, 버리지 못한 책. 한 평을 더 얻자고 이사하는 값보다 한 평을 빌리는 값이 쌉니다.</p>
-      <p class="about-p">빈방은 지점이 하나뿐인 동네 창고입니다. 가맹점을 모으지 않고, 첫 달 할인으로 부르지 않고, 방값을 전화로 알려 드리지도 않습니다. 값은 방 크기표에 다 적혀 있습니다.</p>
-    </div>
-  </div>
+<section>
+<h2 id="template">화면 짜임</h2>
+<p>첫 화면은 Codrops의 <a href="https://github.com/codrops/Interactive3DMallMap" rel="noopener">Interactive 3D Mall Map</a>을 바탕으로 만들었습니다. 층이 겹친 지도와 옆 목록, 움직이는 차례를 그대로 따랐고 도면과 글, 사진, 색, 글꼴을 바꿨습니다. <a href="LICENSE-template.txt">MIT 라이선스 전문</a></p>
+<p>글꼴은 <a href="../assets/fonts/OFL-do-hyeon.txt">도현체</a>와 <a href="../assets/fonts/OFL-gowun-dodum.txt">고운돋움</a>입니다. 둘 다 SIL 오픈 폰트 라이선스 1.1입니다.</p>
 </section>
-<section class="sec sec-ink on-dark" id="num" aria-labelledby="num-h">
-  <div class="sec-in">
-    <h2 class="vh" id="num-h">숫자로 본 가게</h2>
-    <ul class="nums"><li class="rv"><b>31</b><span>방</span></li><li class="rv"><b>8</b><span>지금 빈방</span></li><li class="rv"><b>18</b><span>하루 면회 시간</span></li><li class="rv"><b>0</b><span>보증금 · 관리비(원)</span></li></ul>
-  </div>
+<section>
+<h2 id="credits">사진 출처</h2>
+<ul class="cr"><li>지하 1층 0.3평 방. <a href="https://unsplash.com/photos/basement-corridor-with-white-block-walls-bnaaHewi-2c" rel="noopener">Unsplash</a></li><li>2층 0.5평 방. <a href="https://unsplash.com/photos/storage-unit-with-number-eight-r5WZMfrdQBY" rel="noopener">Unsplash</a></li><li>3층 1평 방. <a href="https://unsplash.com/photos/an-empty-room-with-a-window-and-tile-floor-zuQDro7y1KY" rel="noopener">Unsplash</a></li><li>4층 2평 방. <a href="https://unsplash.com/photos/empty-room-with-white-walls-and-concrete-floor-1D0wLyz7MWE" rel="noopener">Unsplash</a></li><li>방 설명의 복도. <a href="https://unsplash.com/photos/storage-unit-hallway-with-red-doors-zmCEXyZ8UJg" rel="noopener">Unsplash</a></li></ul>
 </section>
-<section class="sec" id="do" aria-labelledby="do-h">
-  <div class="sec-in">
-    <p class="kick">하는 일과 안 하는 일</p>
-    <h2 class="sec-h" id="do-h">못 하는 일은<br>못 한다고 적습니다.</h2>
-    <div class="dos">
-      <div><h3>합니다</h3><ul class="ticks"><li>짐을 고르면 방과 값을 바로 셉니다</li><li>오늘 입실, 한 달부터</li><li>아침 6시부터 밤 12시까지 면회</li><li>2층부터 습도를 맞춥니다</li><li>가게 잘못이면 방마다 300만 원까지 물어 드립니다</li></ul></div>
-      <div><h3>하지 않습니다</h3><ul class="ticks ticks-x"><li>짐을 대신 옮기지 않습니다</li><li>2평보다 큰 짐은 받지 않습니다</li><li>방에 전기를 넣지 않습니다</li><li>방 열쇠를 갖고 있지 않습니다</li><li>음식 · 산 것 · 불붙는 것은 받지 않습니다</li></ul></div>
-    </div>
-  </div>
-</section>
-<section class="sec sec-line" id="credits" aria-labelledby="credits-h">
-  <div class="sec-in">
-    <p class="kick">사진 출처</p>
-    <h2 class="sec-h" id="credits-h">사진은 Unsplash에서 받았습니다.</h2>
-    <p class="sec-lead">Unsplash 라이선스로 받은 사진 23장입니다. 짐 사진은 배경을 따서 썼습니다. 고친 곳은 줄마다 적었습니다.</p>
-    <ul class="cr"><li><span>빈 상자(첫 화면 · 짐 드는 장면 · 끝 장면 · 없는 쪽)</span><span>배경을 따고 줄임</span><a href="https://unsplash.com/photos/brown-cardboard-box-DcoB_NoNl6U" rel="noopener">원본 보기</a></li><li><span>개어 놓은 이불 더미</span><span>배경을 따고 줄임</span><a href="https://unsplash.com/photos/white-and-blue-knit-textile-53BjYSxca5g" rel="noopener">원본 보기</a></li><li><span>선풍기</span><span>배경을 따고 줄임</span><a href="https://unsplash.com/photos/white-desk-fan-7p8cFwM0Y1s" rel="noopener">원본 보기</a></li><li><span>캠핑 배낭</span><span>배경을 따고 줄임 · 가방 앞 상표를 옆 천으로 덮음</span><a href="https://unsplash.com/photos/green-and-black-backpack-on-brown-wooden-log-9aZ3T1q83CM" rel="noopener">원본 보기</a></li><li><span>자전거</span><span>배경을 따고 줄임 · 자전거만 잘라 씀 · 가방의 상표를 옆 천으로 덮음 · 바퀴 안에 남은 길바닥을 지우고 살을 다시 그음</span><a href="https://unsplash.com/photos/brown-cruiser-bike-MxVSPZ_OKic" rel="noopener">원본 보기</a></li><li><span>닫은 상자</span><span>배경을 따고 줄임</span><a href="https://unsplash.com/photos/a-brown-box-with-a-white-background-bYhDEWgqYLM" rel="noopener">원본 보기</a></li><li><span>상자 두 개</span><span>배경을 따고 줄임</span><a href="https://unsplash.com/photos/gray-cardboard-box-on-white-table-GiZ7JKT30Rk" rel="noopener">원본 보기</a></li><li><span>납작한 상자</span><span>배경을 따고 줄임</span><a href="https://unsplash.com/photos/brown-cardboard-box-on-white-surface-3l19r5EOZaw" rel="noopener">원본 보기</a></li><li><span>여행 가방 두 개</span><span>배경을 따고 줄임 · 가방 이름판의 상표 글자를 덮음</span><a href="https://unsplash.com/photos/black-and-gray-metal-bench-vXduK0SeYjU" rel="noopener">원본 보기</a></li><li><span>의자</span><span>배경을 따고 줄임</span><a href="https://unsplash.com/photos/a-blue-chair-with-a-woven-seat-pad-TSrlAWs0q_Y" rel="noopener">원본 보기</a></li><li><span>책 더미</span><span>배경을 따고 줄임</span><a href="https://unsplash.com/photos/stack-of-books-on-white-table-FSLWtjqMa0c" rel="noopener">원본 보기</a></li><li><span>베개 세 개</span><span>배경을 따고 줄임</span><a href="https://unsplash.com/photos/a-stack-of-pillows-sitting-on-top-of-a-wooden-table-cqYHy3WI1Vw" rel="noopener">원본 보기</a></li><li><span>스노보드</span><span>배경을 따고 줄임</span><a href="https://unsplash.com/photos/white-snowboard-with-pink-bindings-W_EsaMjsy_Y" rel="noopener">원본 보기</a></li><li><span>문이 늘어선 복도</span><span>가장자리를 자르고 줄임</span><a href="https://unsplash.com/photos/storage-unit-hallway-with-green-doors-jRd54xPFbRY" rel="noopener">원본 보기</a></li><li><span>복도 끝</span><span>가장자리를 자르고 줄임</span><a href="https://unsplash.com/photos/a-hallway-with-metal-walls--6I0fI1MqZk" rel="noopener">원본 보기</a></li><li><span>상자가 쌓인 방</span><span>줄임</span><a href="https://unsplash.com/photos/a-room-filled-with-lots-of-boxes-and-plants-j7vbBmTHmjY" rel="noopener">원본 보기</a></li><li><span>비운 방</span><span>줄임</span><a href="https://unsplash.com/photos/an-empty-room-with-hard-wood-floors-and-white-walls-OFzyANwBIwM" rel="noopener">원본 보기</a></li><li><span>자물쇠를 채운 문</span><span>줄임</span><a href="https://unsplash.com/photos/black-framed-eyeglasses-on-white-surface-ZnCMPhgAVL4" rel="noopener">원본 보기</a></li><li><span>열쇠</span><span>줄임</span><a href="https://unsplash.com/photos/a-person-holding-a-bunch-of-keys-in-their-hand-Ebj87ehFNNU" rel="noopener">원본 보기</a></li><li><span>동네 골목</span><span>줄임</span><a href="https://unsplash.com/photos/motorcycle-on-narrow-city-street-PTaiZ2REsN4" rel="noopener">원본 보기</a></li><li><span>선반 위 상자</span><span>줄임</span><a href="https://unsplash.com/photos/a-plant-in-a-cardboard-box-on-a-shelf-5w0ZbF8P5-4" rel="noopener">원본 보기</a></li><li><span>옷걸이에 걸린 겨울옷</span><span>줄임</span><a href="https://unsplash.com/photos/brown-and-white-coat-hanged-on-rack-my5cwTzhmNI" rel="noopener">원본 보기</a></li><li><span>볕 드는 빈방</span><span>줄임</span><a href="https://unsplash.com/photos/empty-room-with-wooden-floor-and-large-window-4YhNRgL59Fc" rel="noopener">원본 보기</a></li></ul>
-    <p class="note">글꼴은 Gothic A1(SIL Open Font License 1.1)입니다. 빈방은 지어낸 가게이고 주소 · 전화번호 · 값은 실제가 아닙니다.</p>
-  </div>
-</section>
-<section class="nx"><a href="../terms/"><span class="nx-k">다음</span><span class="nx-b">약관은 일곱 조<i aria-hidden="true"> →</i></span></a></section>
 </main>
-<footer class="ft">
-  <p class="ft-big" aria-hidden="true">빈방 있습니다.</p>
-  <div class="ft-in">
-    <div class="ft-col">
-      <p class="ft-h">가게</p>
-      <p>서울 마포구 빈방로7길 12<br>지하 1층부터 4층까지 한 건물</p>
-      <p>02-000-0204<br>room@binbang.example</p>
-    </div>
-    <div class="ft-col">
-      <p class="ft-h">시간</p>
-      <p>면회 매일 06:00~24:00<br>접수대 매일 10:00~19:00</p>
-      <p><button type="button" class="ft-ask" data-ask>물어보기</button></p>
-    </div>
-    <nav class="ft-col" aria-label="발 차림">
-      <p class="ft-h">쪽</p>
-      <ul class="ft-nav"><li><a href="../rooms/">방 크기</a></li><li><a href="../price/">값</a></li><li><a href="../how/">맡기는 법</a></li><li><a href="../no/">안 받는 짐</a></li><li><a href="../visit/">오시는 길</a></li><li><a href="../ledger/">숙박부</a></li><li><a href="../faq/">자주 묻는 말</a></li><li><a href="../about/">가게 소개</a></li><li><a href="../terms/">약관</a></li></ul>
-    </nav>
-  </div>
-  <p class="ft-note">빈방은 지어낸 가게입니다. 주소 · 전화번호 · 값 · 호수판은 모두 지어낸 것이고, 이 사이트는 아무것도 받거나 보내지 않습니다. 사진은 <a href="https://unsplash.com/ko" rel="noopener">Unsplash</a>에서 받았고 출처는 <a href="../about/#credits">가게 소개</a>에 적었습니다. 글꼴은 Gothic A1(SIL OFL)입니다.</p>
-</footer>
-<dialog class="ask" id="ask" aria-labelledby="ask-h">
-  <div class="ask-in">
-    <div class="ask-top"><h2 id="ask-h">물어보기</h2><button type="button" class="ask-x" id="ask-close">닫기</button></div>
-    <p class="ask-note">방 크기표 · 값표 · 약관에서 찾아 답합니다. 표에 없는 것은 모른다고 답합니다. 사람이나 AI가 쓰는 답이 아닙니다.</p>
-    <div class="ask-log" id="ask-log" aria-live="polite"></div>
-    <div class="ask-eg" id="ask-eg"><button type="button">이불 두 채랑 상자 6개 얼마입니까</button><button type="button">밤에도 꺼낼 수 있습니까</button><button type="button">김치 맡겨도 됩니까</button></div>
-    <form class="ask-form" id="ask-form"><label class="vh" for="ask-q">물음</label><input id="ask-q" name="q" type="text" autocomplete="off" placeholder="맡길 짐이나 궁금한 것을 적어 주십시오" maxlength="120"><button type="submit" class="btn btn-ink">묻기</button></form>
-  </div>
-</dialog>
-<script src="../assets/data.js"></script>
-<script src="../assets/calc.js"></script>
-<script src="../assets/site.js"></script>
-<script src="../assets/pages.js"></script>
-<script src="../assets/tour.js"></script>
+<aside class="spaces-list" aria-label="빈방 목록">
+<form class="search" role="search" action="../">
+<input class="search__input" name="q" type="search" placeholder="층, 평수, 맡길 짐" aria-label="층, 평수, 맡길 짐으로 빈방 찾기" autocomplete="off" enterkeyhint="search">
+</form>
+<ul class="list">
+<li class="list__item" data-level="1" data-type="r03" data-size="0.3"><span class="list__group">이불과 상자 몇 개</span><a class="list__link" href="../#r03"><b>월 2만 5천원</b><span>0.3평 · 지하 1층</span><span class="list__free">B03 · B07 · B08 · B11호, 네 칸 비었습니다</span><span class="list__fit">겨울 이불 · 선풍기 · 상자 서너 개</span><img src="../assets/img/room-r03.webp" alt="" width="640" height="480" decoding="async"></a></li>
+<li class="list__item" data-level="3" data-type="r05" data-size="0.5"><span class="list__group">철 지난 살림</span><a class="list__link" href="../#r05"><b>월 3만 9천원</b><span>0.5평 · 2층</span><span class="list__free">204 · 209호, 두 칸 비었습니다</span><span class="list__fit">이불 · 캠핑 장비 · 상자 여섯 개</span><img src="../assets/img/room-r05.webp" alt="" width="640" height="480" decoding="async"></a></li>
+<li class="list__item" data-level="4" data-type="r10" data-size="1"><span class="list__group">원룸 짐</span><a class="list__link" href="../#r10"><b>월 6만 9천원</b><span>1평 · 3층</span><span class="list__free">305호, 한 칸 비었습니다</span><span class="list__fit">자전거 · 매트리스 · 책상 · 상자 스무 개</span><img src="../assets/img/room-r10.webp" alt="" width="640" height="480" decoding="async"></a></li>
+<li class="list__item" data-level="5" data-type="r20" data-size="2"><span class="list__group">투룸 짐</span><a class="list__link" href="../#r20"><b>월 11만 9천원</b><span>2평 · 4층</span><span class="list__free">402호, 한 칸 비었습니다</span><span class="list__fit">소파 · 냉장고 · 세탁기 · 침대 · 상자 서른 개</span><img src="../assets/img/room-r20.webp" alt="" width="640" height="480" decoding="async"></a></li>
+</ul>
+<nav class="more" aria-label="다른 쪽"><a href="../guide/">이용 안내</a><a href="../price/">요금</a><a href="../visit/">오시는 길</a><a href="../about/" aria-current="page">소개</a></nav>
+<p class="shop">서울 마포구 빈방로7길 12<br>접수대 02-000-0204<br>가상의 가게입니다. 주소와 전화번호, 값은 지어낸 것입니다.</p>
+</aside>
+<script src="../assets/page.js"></script>
 </body>
 </html>
