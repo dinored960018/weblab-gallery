@@ -3,115 +3,90 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>잘보이는집 — 눈부터 재는 동네 안경원</title>
-<meta name="description" content="검안 30분, 검안비 없음. 테는 그다음에 고릅니다. 도수를 밀어 보고, 렌즈 값을 줄마다 까닭과 함께 셉니다.">
-<meta name="theme-color" content="#f4f3f0">
+<title>잘보이는집 | 눈부터 재는 동네 안경원</title>
+<meta name="description" content="서울 은평구 새터시장길 12, 동네 안경원 잘보이는집입니다. 질문 여섯 가지에 답하시면 예상 렌즈와 가격, 걸리는 시간을 접수표로 보여 드립니다.">
+<meta name="theme-color" content="#2a211d">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-<link rel="preload" href="assets/fonts/Pretendard-900.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
-<script>document.documentElement.classList.add('js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('mo')</script>
+<link rel="preload" href="assets/fonts/Sunflower-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/ask.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
-<body data-page="home" data-rel="" class="home">
-<a class="skip" href="#main">본문으로</a>
-<header class="hd" id="hd">
-<a class="logo" href="index.html"><svg class="lc " viewBox="0 0 50 50" aria-hidden="true"><path fill="currentColor" d="M25 0a25 25 0 1 0 24.5 30H39.1a15 15 0 1 1 0-10h10.4A25 25 0 0 0 25 0Z"/></svg><span>잘보이는집</span></a>
-<nav aria-label="주 메뉴"><a href="exam/index.html">검안</a><a href="frames/index.html">안경테</a><a href="lens/index.html">렌즈 값</a><a href="repair/index.html">수리 · 피팅</a><a href="visit/index.html">오시는 길</a></nav>
-<button class="ask-open" id="ask-open" type="button" aria-expanded="false" aria-controls="ask"><span>물어보기</span><i aria-hidden="true">?</i></button>
-<a class="cta" href="exam/index.html#book">검안 예약</a>
-<button class="mb" id="mb" type="button" aria-expanded="false" aria-controls="mn">메뉴</button>
+<body data-page="home" data-rel="">
+<div class="wrap photo" id="wrap">
+<picture class="look" id="look"><source media="(max-width: 840px)" srcset="assets/img/look-m.webp" width="883" height="1319"><img src="assets/img/look.webp" width="1920" height="1319" alt="안경테가 걸린 벽 앞에서 거울을 보며 안경을 쓰는 손님" fetchpriority="high"></picture>
+<header class="top">
+<h1><span>잘보이는집,</span> <span>눈부터 재는 동네 안경원</span></h1>
+<nav aria-label="바로 가기"><a href="#frames">안경테 68,000원부터</a><a href="#lens">렌즈 30,000원부터</a><a href="#way"><span class="wide">은평구 </span>새터시장길 12</a><a href="#hours">월~금 10:30~20:00</a></nav>
 </header>
-<div class="mn" id="mn" hidden><nav aria-label="전체 메뉴"><a href="exam/index.html" style="--i:0">검안</a><a href="frames/index.html" style="--i:1">안경테</a><a href="lens/index.html" style="--i:2">렌즈 값</a><a href="repair/index.html" style="--i:3">수리 · 피팅</a><a href="visit/index.html" style="--i:4">오시는 길</a><a href="kids/index.html" style="--i:5">아이 안경</a><a href="faq/index.html" style="--i:6">자주 묻는 말</a><a href="about/index.html" style="--i:7">가게 소개</a><a href="terms/index.html" style="--i:8">약관</a></nav></div>
-<main id="main">
-<section class="hero" id="hero" data-ground="paper" aria-label="첫 화면">
-<p class="kick">남한테 말고, <b>내 눈에.</b> 동네 안경원 잘보이는집입니다.</p>
-<div class="t blur" aria-hidden="true"><span>잘 보이고</span><span>싶습니다.</span></div>
-<i class="hole hole1"></i><i class="hole hole2"></i>
-<h1 class="t sharp"><span>잘 <b id="c1">보</b>이<b id="c2">고</b></span> <span>싶습니다.</span></h1>
-<img class="gl" id="gl" src="assets/img/glasses.webp" alt="" width="2280" height="1020" fetchpriority="high">
-<ol class="chart"><li><small>0.1</small><b style="--fs:86">검안</b></li><li><small>0.2</small><b style="--fs:58">30분</b></li><li><small>0.4</small><b style="--fs:38">검안비 없음</b></li><li><small>0.7</small><b style="--fs:25">테는 그다음에 고릅니다</b></li><li><small>1.0</small><b style="--fs:16">여기까지 읽히면 안 오셔도 됩니다</b></li></ol>
-<div class="bar" id="bar">
-<div class="b-sl"><label class="lb" for="pw"><span>도수를 밀어 보세요</span><output id="pw-v" for="pw">−2.50</output></label>
-<input type="range" id="pw" min="0" max="6" step="0.25" value="2.5" aria-valuetext="마이너스 2.50" style="--p:41.667%">
-<div class="tk" aria-hidden="true"><span>0.00</span><span>−2.00</span><span>−4.00</span><span>−6.00</span></div></div>
-<p class="say" id="say" aria-live="polite"><b>칠판 글씨가 흐린 눈입니다.</b><span>3미터 밖 간판이 이 제목처럼 보입니다.</span></p>
-<div class="res"><p><small>검안 30분 · 검안비 없음</small><b id="slot">오늘 16:30 비어 있음</b></p><a class="go" id="slot-go" href="exam/index.html#book">이 시간 잡기 →</a></div>
-</div>
+<main>
+<form id="form" class="form full" novalidate autocomplete="off">
+<section class="slip" id="slip" aria-labelledby="slip-h" hidden>
+<h2 id="slip-h" tabindex="-1">검안 전 접수표</h2>
+<p class="note">진단이 아니라 예상입니다. 도수와 렌즈는 가게에서 검안하고 정합니다.</p>
+<p class="note first" id="clinic" hidden>눈이 아프거나 갑자기 흐려졌으면 안과에 먼저 가십시오.</p>
+<dl><div><dt>예상 렌즈</dt><dd id="s-lens"></dd></div><div><dt>예상 가격</dt><dd id="s-price"></dd></div><div><dt>걸리는 시간</dt><dd id="s-time"></dd></div></dl>
+<p class="more-calc"><a href="lens/index.html" id="to-lens">난시와 처방전까지 넣어 계산하기</a></p>
+<section class="memo" id="memo" aria-labelledby="memo-h"><h2 id="memo-h">예약 내용</h2><div id="memo-t" aria-live="polite"></div>
+<label class="who">성함 <input name="who" type="text" maxlength="12" autocomplete="off"></label>
+<div class="do"><button class="btn submit" type="submit">예약 내용 복사</button><button class="btn" type="button" id="cal">달력에 넣기</button><button class="btn" type="button" id="memo-when">시간 고르기</button></div>
+<p id="said" role="status"></p></section>
+<h2 class="mine">적어 주신 내용</h2>
 </section>
-<section class="sc chartsc" id="chart" data-ground="paper" aria-labelledby="chart-h"><div class="pin">
-<h2 class="vh" id="chart-h">가게의 약속 일곱 줄</h2>
-<ol class="big" id="big"><li style="--s:196;--d:0deg"><small>0.1</small><b>먼저 잽니다</b><svg class="lc " viewBox="0 0 50 50" aria-hidden="true"><path fill="currentColor" d="M25 0a25 25 0 1 0 24.5 30H39.1a15 15 0 1 1 0-10h10.4A25 25 0 0 0 25 0Z"/></svg></li><li style="--s:128;--d:90deg"><small>0.2</small><b>30분 걸립니다</b><svg class="lc " viewBox="0 0 50 50" aria-hidden="true"><path fill="currentColor" d="M25 0a25 25 0 1 0 24.5 30H39.1a15 15 0 1 1 0-10h10.4A25 25 0 0 0 25 0Z"/></svg></li><li style="--s:88;--d:225deg"><small>0.3</small><b>검안비는 없습니다</b><svg class="lc " viewBox="0 0 50 50" aria-hidden="true"><path fill="currentColor" d="M25 0a25 25 0 1 0 24.5 30H39.1a15 15 0 1 1 0-10h10.4A25 25 0 0 0 25 0Z"/></svg></li><li style="--s:62;--d:180deg"><small>0.5</small><b>테는 그다음에 고릅니다</b><svg class="lc " viewBox="0 0 50 50" aria-hidden="true"><path fill="currentColor" d="M25 0a25 25 0 1 0 24.5 30H39.1a15 15 0 1 1 0-10h10.4A25 25 0 0 0 25 0Z"/></svg></li><li style="--s:42;--d:45deg"><small>0.7</small><b>필요 없는 렌즈는 없다고 말합니다</b><svg class="lc " viewBox="0 0 50 50" aria-hidden="true"><path fill="currentColor" d="M25 0a25 25 0 1 0 24.5 30H39.1a15 15 0 1 1 0-10h10.4A25 25 0 0 0 25 0Z"/></svg></li><li style="--s:29;--d:270deg"><small>1.0</small><b>처방전은 드립니다. 다른 데서 맞추셔도 됩니다</b><svg class="lc " viewBox="0 0 50 50" aria-hidden="true"><path fill="currentColor" d="M25 0a25 25 0 1 0 24.5 30H39.1a15 15 0 1 1 0-10h10.4A25 25 0 0 0 25 0Z"/></svg></li><li style="--s:20;--d:0deg"><small>1.5</small><b>다 읽으셨으면 2년 뒤에 뵙겠습니다</b><svg class="lc " viewBox="0 0 50 50" aria-hidden="true"><path fill="currentColor" d="M25 0a25 25 0 1 0 24.5 30H39.1a15 15 0 1 1 0-10h10.4A25 25 0 0 0 25 0Z"/></svg></li></ol>
-<i class="ptr" id="ptr" aria-hidden="true"></i>
-</div></section>
-<section class="sc street" id="street" data-ground="ink" aria-label="밤길"><div class="pin">
-<img class="st-b" src="assets/img/street-b.webp" alt="" width="640" height="360" loading="lazy">
-<div class="halo" aria-hidden="true"><i style="left:56%;top:16%;--h:26;--w:7s;--dl:0s"></i><i style="left:67%;top:40%;--h:17;--w:5.4s;--dl:-1.3s"></i><i style="left:79%;top:24%;--h:32;--w:8.2s;--dl:-2.6s"></i><i style="left:91%;top:46%;--h:21;--w:6.1s;--dl:-3.9000000000000004s"></i><i style="left:49%;top:58%;--h:14;--w:4.8s;--dl:-5.2s"></i><i style="left:73%;top:66%;--h:24;--w:7.4s;--dl:-6.5s"></i><i style="left:87%;top:78%;--h:15;--w:5.1s;--dl:-7.800000000000001s"></i><i style="left:61%;top:84%;--h:19;--w:6.6s;--dl:-9.1s"></i></div>
-<div class="st-s" id="st-s"><img src="assets/img/street.webp" srcset="assets/img/street-s.webp 820w, assets/img/street.webp 1600w" sizes="100vw" alt="비 오는 저녁 네거리. 신호등과 차 불빛이 젖은 길에 비칩니다" width="1920" height="1080" loading="lazy" decoding="async"></div>
-<i class="rim" id="rim" aria-hidden="true"></i>
-<div class="st-t"><h2><span class="fo">신호등이</span> <span class="fo">번집니까.</span></h2>
-<p class="fo">도수가 바뀌었을 수 있습니다. 30분이면 압니다.</p>
-<a class="ln" href="exam/index.html">무엇을 재는지 보기</a></div>
-</div></section>
-<section class="sc exam" id="exam" data-ground="paper" data-n="5" aria-labelledby="exam-h"><div class="pin">
-<div class="ex-h"><h2 id="exam-h">검안 30분 동안 하는 일</h2><p class="ex-min" aria-hidden="true"><b id="ex-min">0</b><span>분</span></p></div>
-<ol class="ex" id="ex"><li class="on"><figure><img src="assets/img/ask.webp" srcset="assets/img/ask-s.webp 820w, assets/img/ask.webp 1600w" sizes="(max-width:900px) 100vw, 50vw" alt="손바닥에 올린 뿔테 안경" width="1600" height="1067" loading="lazy" decoding="async"></figure><div><p class="ex-n"><b>0분</b> 문진</p><h3>불편한 것부터 묻습니다.</h3><p>화면을 하루 몇 시간 보는지, 운전을 하는지, 지금 안경이 언제 것인지 묻습니다.</p><p class="ex-w"><b>재는 것</b> 쓰임 · 지금 안경의 도수</p></div></li><li><figure><img src="assets/img/auto.webp" srcset="assets/img/auto-s.webp 820w, assets/img/auto.webp 1600w" sizes="(max-width:900px) 100vw, 50vw" alt="자동 굴절 검사기의 손잡이를 쥐고 기계를 맞추는 검사자" width="1600" height="1067" loading="lazy" decoding="async"></figure><div><p class="ex-n"><b>5분</b> 자동 굴절 검사</p><h3>기계가 먼저 어림합니다.</h3><p>턱을 대고 그림 하나를 봅니다. 여기서 나온 숫자는 출발점일 뿐입니다.</p><p class="ex-w"><b>재는 것</b> 굴절력 어림값 · 각막 곡률</p></div></li><li><figure><img src="assets/img/trial.webp" srcset="assets/img/trial-s.webp 820w, assets/img/trial.webp 1600w" sizes="(max-width:900px) 100vw, 50vw" alt="벽에 달린 은빛 포롭터. 둥근 다이얼과 렌즈 구멍이 양쪽에 있습니다" width="1600" height="1067" loading="lazy" decoding="async"></figure><div><p class="ex-n"><b>12분</b> 자각식 검사</p><h3>1번이 낫습니까, 2번이 낫습니까.</h3><p>렌즈를 바꿔 끼우며 묻습니다. 답은 손님 눈이 합니다.</p><p class="ex-w"><b>재는 것</b> 구면 도수 · 난시 도수와 축</p></div></li><li><figure><img src="assets/img/walk.webp" srcset="assets/img/walk-s.webp 820w, assets/img/walk.webp 1600w" sizes="(max-width:900px) 100vw, 50vw" alt="시험 렌즈 상자 위에 놓인 시험테" width="1600" height="1067" loading="lazy" decoding="async"></figure><div><p class="ex-n"><b>22분</b> 양안 균형</p><h3>두 눈이 같이 봐야 합니다.</h3><p>한 눈씩은 잘 보여도 같이 쓰면 어지러울 수 있습니다. 시험테를 쓰고 가게 안을 걸어 봅니다.</p><p class="ex-w"><b>재는 것</b> 두 눈의 균형 · 동공 사이 거리 · 가까운 거리(40cm)</p></div></li><li><figure><img src="assets/img/rx.webp" srcset="assets/img/rx-s.webp 820w, assets/img/rx.webp 1600w" sizes="(max-width:900px) 100vw, 50vw" alt="흰 종이 위에 놓인 금속테 안경" width="1600" height="1067" loading="lazy" decoding="async"></figure><div><p class="ex-n"><b>30분</b> 처방</p><h3>숫자를 적어 드립니다.</h3><p>처방전은 손님 것입니다. 테는 이제 고릅니다.</p><p class="ex-w"><b>재는 것</b> 처방전 한 장</p></div></li></ol>
-<div class="ex-line" aria-hidden="true"><i id="ex-bar"></i><span style="left:0%">0</span><span style="left:16.666666666666664%">5</span><span style="left:40%">12</span><span style="left:73.33333333333333%">22</span><span style="left:100%">30</span></div>
-</div></section>
-<section class="rg" id="rg" data-ground="rg" aria-labelledby="rg-h">
-<h2 id="rg-h"><span class="fo">안경 쓴 채로,</span> <span class="fo">어느 쪽이 더 또렷합니까.</span></h2>
-<div class="rg-g"><button type="button" class="rg-r" data-rg="r" aria-pressed="false"><svg class="lc a" viewBox="0 0 50 50" aria-hidden="true"><path fill="currentColor" d="M25 0a25 25 0 1 0 24.5 30H39.1a15 15 0 1 1 0-10h10.4A25 25 0 0 0 25 0Z"/></svg><svg class="lc b" viewBox="0 0 50 50" aria-hidden="true"><path fill="currentColor" d="M25 0a25 25 0 1 0 24.5 30H39.1a15 15 0 1 1 0-10h10.4A25 25 0 0 0 25 0Z"/></svg><svg class="lc c" viewBox="0 0 50 50" aria-hidden="true"><path fill="currentColor" d="M25 0a25 25 0 1 0 24.5 30H39.1a15 15 0 1 1 0-10h10.4A25 25 0 0 0 25 0Z"/></svg><span>빨강 쪽</span></button><button type="button" class="rg-v" data-rg="g" aria-pressed="false"><svg class="lc a" viewBox="0 0 50 50" aria-hidden="true"><path fill="currentColor" d="M25 0a25 25 0 1 0 24.5 30H39.1a15 15 0 1 1 0-10h10.4A25 25 0 0 0 25 0Z"/></svg><svg class="lc b" viewBox="0 0 50 50" aria-hidden="true"><path fill="currentColor" d="M25 0a25 25 0 1 0 24.5 30H39.1a15 15 0 1 1 0-10h10.4A25 25 0 0 0 25 0Z"/></svg><svg class="lc c" viewBox="0 0 50 50" aria-hidden="true"><path fill="currentColor" d="M25 0a25 25 0 1 0 24.5 30H39.1a15 15 0 1 1 0-10h10.4A25 25 0 0 0 25 0Z"/></svg><span>초록 쪽</span></button></div>
-<div class="rg-o"><p id="rg-out" aria-live="polite"><b>눌러서 답해 주십시오.</b><span>검안실에서 도수를 마지막에 맞춰 볼 때 쓰는 판입니다.</span></p><button type="button" data-rg="e" aria-pressed="false">둘이 똑같습니다</button></div>
-</section>
-<section class="sc thin" id="thin" data-ground="yel" aria-labelledby="thin-h"><div class="pin">
-<h2 id="thin-h">도수 −6.00, 렌즈를 옆에서 크게 보면</h2>
-<p class="th-n" aria-live="off"><b id="th-n">1.56</b></p>
-<div class="th-v"><p><b id="th-mm">5.1</b>mm</p><p id="th-say">기본 렌즈 · 30,000원</p></div>
-<svg class="th-s" id="th-s" viewBox="0 0 1200 260" role="img" aria-label="렌즈 단면. 가운데는 1.2mm로 같고 가장자리 두께가 굴절률에 따라 달라집니다"><path id="th-g" class="gh" d=""/><path id="th-p" d=""/><g class="dm"><path id="th-d" d=""/></g></svg>
-<ol class="th-t" id="th-t"><li><b>1.56</b><span>2.00까지</span></li><li><b>1.60</b><span>4.00까지</span></li><li><b>1.67</b><span>6.00까지</span></li><li><b>1.74</b><span>6.00 넘으면</span></li></ol>
-<a class="btn" href="lens/index.html">내 도수로 값 보기</a>
-</div></section>
-<section class="wall" id="wall" data-ground="paper" aria-label="안경테">
-<h2><span class="fo">테는</span> <span class="fo">그다음.</span></h2>
-<figure class="par"><img src="assets/img/wall.webp" srcset="assets/img/wall-s.webp 820w, assets/img/wall.webp 1600w" sizes="100vw" alt="투명한 선반에 줄지어 걸린 안경테들" width="1600" height="1066" loading="lazy" decoding="async"></figure>
-<div class="wl-r"><p class="lead fo">얼굴 폭과 코 높이를 넣으면 맞는 테만 남습니다.</p>
-<ul><li><a href="frames/index.html#f01"><svg class="fr" viewBox="-80 -30 160 60" aria-hidden="true"><path class="frm fill" stroke-width="1.4" d="M-57 0a23 22.08 0 1 0 46 0a23 22.08 0 1 0 -46 0ZM11 0a23 22.08 0 1 0 46 0a23 22.08 0 1 0 -46 0Z"/><path class="frm" stroke-width="1.6" d="M-12 -9.7152Q0 -14.7152 12 -9.7152"/><path class="frm" stroke-width="2" d="M-56 -11.4816H-66M56 -11.4816H66"/><path class="pad" d="M-8.4 -4.715199999999999v7M8.4 -4.715199999999999v7"/></svg><b>둥근 금속 46</b><span>금속테 · 89,000원</span></a></li><li><a href="frames/index.html#f04"><svg class="fr" viewBox="-80 -30 160 60" aria-hidden="true"><path class="frm fill" stroke-width="4.2" d="M-52.68 -17.68H-17.32Q-9 -17.68 -9 -9.36L-11.6 9.36Q-12.64 17.68 -21.48 17.68H-48.519999999999996Q-57.36 17.68 -58.4 9.36L-61 -9.36Q-61 -17.68 -52.68 -17.68ZM17.32 -17.68H52.68Q61 -17.68 61 -9.36L58.4 9.36Q57.36 17.68 48.519999999999996 17.68H21.48Q12.64 17.68 11.6 9.36L9 -9.36Q9 -17.68 17.32 -17.68Z"/><path class="frm" stroke-width="4.6" d="M-10 -7.072Q0 -10.072 10 -7.072"/><path class="frm" stroke-width="5" d="M-60 -9.1936H-71M60 -9.1936H71"/></svg><b>네모 뿔테 52</b><span>뿔테 · 68,000원</span></a></li><li><a href="frames/index.html#f08"><svg class="fr" viewBox="-80 -30 160 60" aria-hidden="true"><path class="gls" d="M-51.84 -17.34H-17.16Q-9 -17.34 -9 -9.18L-11.55 9.18Q-12.57 17.34 -21.240000000000002 17.34H-47.76Q-56.43 17.34 -57.45 9.18L-60 -9.18Q-60 -17.34 -51.84 -17.34ZM17.16 -17.34H51.84Q60 -17.34 60 -9.18L57.45 9.18Q56.43 17.34 47.76 17.34H21.240000000000002Q12.57 17.34 11.55 9.18L9 -9.18Q9 -17.34 17.16 -17.34Z"/><path class="frm" stroke-width="3" d="M-60 -6.2424V-9.18Q-60 -17.34 -51.84 -17.34H-17.160000000000004Q-9 -17.34 -9 -9.18V-6.2424M9 -6.2424V-9.18Q9 -17.34 17.16 -17.34H51.839999999999996Q60 -17.34 60 -9.18V-6.2424"/><path class="frm" stroke-width="1.6" d="M-10 -6.936Q0 -11.936 10 -6.936"/><path class="frm" stroke-width="2" d="M-59 -9.0168H-69M59 -9.0168H69"/><path class="pad" d="M-6.4 -1.936v7M6.4 -1.936v7"/></svg><b>반무테 51</b><span>반무테 · 98,000원</span></a></li><li><a href="frames/index.html#f09"><svg class="fr" viewBox="-80 -30 160 60" aria-hidden="true"><path class="gls" d="M-59.5 -7.739999999999999C-59.5 -21.5 -51.5 -21.5 -34.5 -21.5S-9.5 -21.5 -9.5 -7.739999999999999C-9.5 12.9 -21.5 21.5 -34.5 21.5S-59.5 12.9 -59.5 -7.739999999999999ZM9.5 -7.739999999999999C9.5 -21.5 17.5 -21.5 34.5 -21.5S59.5 -21.5 59.5 -7.739999999999999C59.5 12.9 47.5 21.5 34.5 21.5S9.5 12.9 9.5 -7.739999999999999Z"/><circle cx="-54.5" cy="-11.18" r="1.3" class="dot"/><circle cx="-14.5" cy="-9.46" r="1.3" class="dot"/><circle cx="14.5" cy="-9.46" r="1.3" class="dot"/><circle cx="54.5" cy="-11.18" r="1.3" class="dot"/><path class="frm" stroke-width="1.6" d="M-10.5 -9.46Q0 -14.46 10.5 -9.46"/><path class="frm" stroke-width="2" d="M-58.5 -11.18H-68M58.5 -11.18H68"/><path class="pad" d="M-6.9 -4.460000000000001v7M6.9 -4.460000000000001v7"/></svg><b>무테 50</b><span>무테 · 128,000원</span></a></li></ul>
-<a class="ln" href="frames/index.html">테 13가지 모두 보기</a></div>
-</section>
-<section class="dial" id="dial" data-ground="ink" aria-labelledby="dial-h"><div class="dl-t"><h2 id="dial-h"><span class="fo">어느 줄이</span> <span class="fo">가장 진합니까.</span></h2>
-<p class="fo">안경을 벗고 한 눈씩 보십시오. 진한 줄을 누르면 난시 방향을 어림합니다.</p>
-<p class="dl-o" id="dl-o" aria-live="polite"><b>아직 고르지 않았습니다.</b><span>줄이 모두 같아 보이면 아래를 누르십시오.</span></p>
-<button type="button" class="btn y" id="dl-e">모두 똑같습니다</button></div>
-<svg id="dl-s" viewBox="0 0 600 600" role="group" aria-label="난시 방사선 시표"><text x="436.0" y="73.4">1</text><text x="535.6" y="173.0">2</text><text x="572.0" y="309.0">3</text><text x="535.6" y="445.0">4</text><text x="436.0" y="544.6">5</text><text x="300.0" y="581.0">6</text><text x="164.0" y="544.6">7</text><text x="64.4" y="445.0">8</text><text x="28.0" y="309.0">9</text><text x="64.4" y="173.0">10</text><text x="164.0" y="73.4">11</text><text x="300.0" y="37.0">12</text><g class="ray" data-h="1" tabindex="0" role="button" aria-pressed="false" aria-label="1시와 7시를 잇는 줄"><path class="hit-a" d="M420.0 92.2L180.0 507.8"/><path class="r" d="M318.9 239.3L405.9 88.6M256.9 346.7L169.9 497.4M331.0 246.3L418.0 95.6M269.0 353.7L182.0 504.4M343.1 253.3L430.1 102.6M281.1 360.7L194.1 511.4"/></g><g class="ray" data-h="2" tabindex="0" role="button" aria-pressed="false" aria-label="2시와 8시를 잇는 줄"><path class="hit-a" d="M507.8 180.0L92.2 420.0"/><path class="r" d="M346.7 256.9L497.4 169.9M239.3 318.9L88.6 405.9M353.7 269.0L504.4 182.0M246.3 331.0L95.6 418.0M360.7 281.1L511.4 194.1M253.3 343.1L102.6 430.1"/></g><g class="ray" data-h="3" tabindex="0" role="button" aria-pressed="false" aria-label="3시와 9시를 잇는 줄"><path class="hit-a" d="M540.0 300.0L60.0 300.0"/><path class="r" d="M362.0 286.0L536.0 286.0M238.0 286.0L64.0 286.0M362.0 300.0L536.0 300.0M238.0 300.0L64.0 300.0M362.0 314.0L536.0 314.0M238.0 314.0L64.0 314.0"/></g><g class="ray" data-h="4" tabindex="0" role="button" aria-pressed="false" aria-label="4시와 10시를 잇는 줄"><path class="hit-a" d="M507.8 420.0L92.2 180.0"/><path class="r" d="M360.7 318.9L511.4 405.9M253.3 256.9L102.6 169.9M353.7 331.0L504.4 418.0M246.3 269.0L95.6 182.0M346.7 343.1L497.4 430.1M239.3 281.1L88.6 194.1"/></g><g class="ray" data-h="5" tabindex="0" role="button" aria-pressed="false" aria-label="5시와 11시를 잇는 줄"><path class="hit-a" d="M420.0 507.8L180.0 92.2"/><path class="r" d="M343.1 346.7L430.1 497.4M281.1 239.3L194.1 88.6M331.0 353.7L418.0 504.4M269.0 246.3L182.0 95.6M318.9 360.7L405.9 511.4M256.9 253.3L169.9 102.6"/></g><g class="ray" data-h="6" tabindex="0" role="button" aria-pressed="false" aria-label="6시와 12시를 잇는 줄"><path class="hit-a" d="M300.0 540.0L300.0 60.0"/><path class="r" d="M314.0 362.0L314.0 536.0M314.0 238.0L314.0 64.0M300.0 362.0L300.0 536.0M300.0 238.0L300.0 64.0M286.0 362.0L286.0 536.0M286.0 238.0L286.0 64.0"/></g><circle cx="300" cy="300" r="7"/></svg></section>
-<section class="fix" id="fix" data-ground="ink" aria-label="수리와 피팅">
-<figure class="par"><img src="assets/img/pad.webp" srcset="assets/img/pad-s.webp 820w, assets/img/pad.webp 1600w" sizes="100vw" alt="검은 바탕에 매달린 금속테. 코받침과 가는 다리가 또렷합니다" width="1600" height="1067" loading="lazy" decoding="async"></figure>
-<div class="fx-t"><p class="zero" aria-hidden="true"><span class="fo" data-b=".04">0원</span></p><h2><span class="fo">코받침, 나사, 피팅은</span> <span class="fo">값을 받지 않습니다.</span></h2>
-<p class="fo">다른 데서 산 안경도 같습니다. 5분이면 됩니다.</p><a class="ln" href="repair/index.html">수리 값표</a></div></section>
-<section class="kids" id="kids" data-ground="paper" aria-label="아이 안경">
-<figure class="par"><img src="assets/img/read.webp" srcset="assets/img/read-s.webp 820w, assets/img/read.webp 1600w" sizes="(max-width:900px) 100vw, 62vw" alt="책을 얼굴 가까이 들고 읽는 아이" width="1600" height="1067" loading="lazy" decoding="async"></figure>
-<div class="kd-t"><h2><span class="fo">책이 코에</span> <span class="fo">닿습니다.</span></h2>
-<ul><li class="fo">텔레비전 앞으로 자꾸 다가갑니다</li><li class="fo">눈을 찡그리고 봅니다</li><li class="fo">고개를 한쪽으로 기울입니다</li><li class="fo">책을 코앞에 대고 읽습니다</li><li class="fo">눈을 자주 비빕니다</li></ul>
-<p class="fo">하나라도 맞으면 한번 재 보십시오. 만 7세부터 잽니다.</p><a class="ln" href="kids/index.html">아이 안경</a></div></section>
-<section class="end" id="end" data-ground="paper" aria-label="끝"><div class="en-w"><h2 id="en-h"><span>잘 보여야</span> <span>고릅니다.</span></h2><img class="en-gl" id="en-gl" src="assets/img/glasses.webp" alt="" width="2280" height="1020" loading="lazy"></div>
-<div class="en-b"><p class="lead">눈을 먼저 재고, 테는 그다음에 고릅니다.<br>안경을 안 맞추셔도 검안비는 없습니다.</p><p class="en-s"><small>가장 빠른 자리</small><b id="slot2">오늘 16:30 비어 있음</b></p><a class="go" id="slot-go2" href="exam/index.html#book">이 시간 잡기 →</a></div></section>
+<ol class="fields">
+<li id="q1">
+<div class="up"><label class="q" for="power"><span class="qt">도수를 아십니까?</span></label></div>
+<div class="low" id="power-box"><div class="dial"><input class="line" id="power" name="power" type="text" inputmode="text" maxlength="6" placeholder="숫자를 적거나 막대를 미십시오" autocomplete="off"><input id="slide" type="range" min="-8" max="4" step="0.25" value="-2.5" aria-label="도수 막대"></div><p class="under"><span id="seen"></span><button type="button" class="txt" id="unknown">모르겠습니다</button></p></div>
+</li>
+<li id="q2">
+<div class="up"><p class="info">검안 30분, 검안비는 없습니다.</p><label class="q" for="blurry"><span class="qt">무엇이 흐리게 보이십니까?</span></label></div>
+<div class="low" id="blurry-box"><input class="line" id="blurry" name="blurry" type="text" maxlength="40" placeholder="밤에 신호등" autocomplete="off" required></div>
+</li>
+<li id="q3">
+<div class="up"><p class="info">쓰시던 안경이 있으면 가져오십시오.</p><p class="q" id="wear-q"><span class="qt">안경을 쓰고 계십니까?</span></p></div>
+<div class="low" id="wear-box"><div class="pick " role="radiogroup" aria-labelledby="wear-q"><span class="opt"><input type="radio" name="wear" id="wear-always" value="always"><label for="wear-always"><i class="disc"><img src="assets/img/wear-always.webp" width="480" height="480" alt=""></i><b>늘 씁니다</b></label></span><span class="opt"><input type="radio" name="wear" id="wear-some" value="some"><label for="wear-some"><i class="disc"><img src="assets/img/wear-some.webp" width="480" height="480" alt=""></i><b>가끔 씁니다</b></label></span><span class="opt"><input type="radio" name="wear" id="wear-never" value="never"><label for="wear-never"><i class="disc"><img src="assets/img/wear-never.webp" width="480" height="480" alt=""></i><b>안 씁니다</b></label></span></div></div>
+</li>
+<li id="q4">
+<div class="up"><p class="info">컴퓨터와 휴대전화를 더한 시간입니다.</p><label class="q" for="hours-n"><span class="qt">하루에 화면을 몇 시간 보십니까?</span></label></div>
+<div class="low" id="hours-box"><div class="line unit"><input id="hours-n" name="hours" type="number" inputmode="numeric" min="0" max="16" step="1" placeholder="몇"><span>시간</span></div></div>
+</li>
+<li id="q5">
+<div class="up"><p class="info">예상 가격을 계산할 때 씁니다. 가게에서 바꾸셔도 됩니다.</p><p class="q" id="frame-q"><span class="qt">어떤 테를 생각하고 계십니까?</span></p></div>
+<div class="low" id="frame-box"><div class="pick four" role="radiogroup" aria-labelledby="frame-q"><span class="opt"><input type="radio" name="frame" id="frame-horn" value="horn"><label for="frame-horn"><i class="disc"><img src="assets/img/fr-boston.webp" width="840" height="560" alt=""></i><b>뿔테</b></label></span><span class="opt"><input type="radio" name="frame" id="frame-metal" value="metal"><label for="frame-metal"><i class="disc"><img src="assets/img/fr-round.webp" width="840" height="560" alt=""></i><b>금속테</b></label></span><span class="opt"><input type="radio" name="frame" id="frame-semi" value="semi"><label for="frame-semi"><i class="disc name"><b>반무테</b></i></label></span><span class="opt"><input type="radio" name="frame" id="frame-rimless" value="rimless"><label for="frame-rimless"><i class="disc name"><b>무테</b></i></label></span></div></div>
+</li>
+<li id="q6">
+<div class="up"><p class="info">일요일과 공휴일은 쉽니다.</p><p class="q" id="when-q"><span class="qt">언제 오시겠습니까?</span></p></div>
+<div class="low" id="when-box"><button type="button" class="box" id="when" aria-haspopup="dialog" aria-describedby="when-q"><i></i><span>시간 고르기</span></button></div>
+</li>
+</ol>
+</form>
 </main>
-<footer class="ft">
-<p class="ft-name"><span class="fo" data-b=".05">잘보이는집</span></p>
-<div class="ft-g">
-<div><h2>오시는 길</h2><p>서울 은평구 새터시장길 12, 1층<br>새터시장 입구에서 두 번째 집. 노란 C 자 간판.</p><p class="tel">02-000-0130</p></div>
-<div><h2>여는 시간</h2><dl><div><dt>월~금</dt><dd>10:30~20:00</dd></div><div><dt>토요일</dt><dd>10:30~18:00</dd></div><div><dt>일요일 · 공휴일</dt><dd>쉽니다</dd></div></dl></div>
-<nav aria-label="꼬리말 메뉴"><h2>둘러보기</h2><a href="exam/index.html">검안</a><a href="frames/index.html">안경테</a><a href="lens/index.html">렌즈 값</a><a href="repair/index.html">수리 · 피팅</a><a href="visit/index.html">오시는 길</a><a href="kids/index.html">아이 안경</a><a href="faq/index.html">자주 묻는 말</a><a href="about/index.html">가게 소개</a><a href="terms/index.html">약관</a></nav>
+<div class="ctrl" id="ctrl">
+<p class="err" id="err" role="alert"></p>
+<button type="button" class="btn next" id="next"><span>다음</span></button>
+<nav class="dots" id="dots" aria-label="질문 순서"><button type="button" aria-label="1번 질문" class="on" aria-current="step"></button><button type="button" aria-label="2번 질문" disabled></button><button type="button" aria-label="3번 질문" disabled></button><button type="button" aria-label="4번 질문" disabled></button><button type="button" aria-label="5번 질문" disabled></button><button type="button" aria-label="6번 질문" disabled></button></nav>
+<p class="num" id="num"><span class="a">1</span><span class="s">/</span><span class="t">6</span></p>
+<div class="bar" id="bar"></div>
 </div>
-<p class="ft-note">잘보이는집은 디자인 연습으로 만든 가상의 안경원입니다. 주소 · 전화번호 · 값은 지어낸 것이고, 예약과 주문은 실제로 접수되지 않습니다. 이 사이트의 시표와 계산은 진료가 아닙니다. 눈이 아프거나 갑자기 흐려졌으면 안과가 먼저입니다. 사진은 Unsplash에서 받았습니다.</p>
+</div>
+<div class="grid" id="grid" role="dialog" aria-modal="true" aria-labelledby="grid-h" hidden><p id="grid-h">언제 오시겠습니까?</p><button type="button" class="txt" id="grid-x">닫기</button><div class="tiles" id="tiles"></div></div>
+<div class="shop">
+<section id="frames"><h2>안경테</h2>
+<ul class="shelf"><li><img src="assets/img/fr-boston.webp" width="840" height="560" alt="보스턴 뿔테 49 앞모습" loading="lazy"><b>보스턴 뿔테 49</b><span>뿔테, 전체 폭 136mm</span><strong>72,000원</strong></li><li><img src="assets/img/fr-square.webp" width="840" height="560" alt="스퀘어 뿔테 52 앞모습" loading="lazy"><b>스퀘어 뿔테 52</b><span>뿔테, 전체 폭 142mm</span><strong>68,000원</strong></li><li><img src="assets/img/fr-round.webp" width="840" height="560" alt="라운드 메탈 49 앞모습" loading="lazy"><b>라운드 메탈 49</b><span>금속테, 전체 폭 138mm</span><strong>89,000원</strong></li><li><img src="assets/img/fr-cat.webp" width="840" height="560" alt="캣아이 메탈 52 앞모습" loading="lazy"><b>캣아이 메탈 52</b><span>금속테, 전체 폭 142mm</span><strong>98,000원</strong></li></ul><p><a href="frames/index.html">안경테 14가지 모두 보기</a></p></section>
+<section id="lens"><h2>렌즈 가격</h2>
+<table><thead><tr><th scope="col">렌즈</th><th scope="col">도수</th><th scope="col">제작 시간</th><th scope="col">가격(두 장)</th></tr></thead><tbody><tr><th scope="row"><b>1.56</b> <span>기본</span></th><td>−2.00까지</td><td>당일 40분</td><td><strong>30,000원</strong></td></tr><tr><th scope="row"><b>1.60</b> <span>한 단계 얇음</span></th><td>−4.00까지</td><td>당일 40분</td><td><strong>60,000원</strong></td></tr><tr><th scope="row"><b>1.67</b> <span>두 단계 얇음</span></th><td>−6.00까지</td><td>2일</td><td><strong>100,000원</strong></td></tr><tr><th scope="row"><b>1.74</b> <span>가장 얇음</span></th><td>−6.00 초과</td><td>2일</td><td><strong>170,000원</strong></td></tr></tbody></table>
+<p>반무테는 10,000원, 무테는 20,000원이 더 듭니다. 난시가 2.00을 넘으면 렌즈를 주문하고 5~7일 걸립니다.</p><p><a href="lens/index.html">난시와 처방전까지 넣어 계산하기</a></p></section>
+<section id="exam" class="half"><img src="assets/img/phoropter.webp" width="1600" height="1275" alt="검안실에서 도수를 재는 기계, 포롭터" loading="lazy"><div><h2>검안 30분</h2>
+<ol><li><b>0분</b><div><strong>문진</strong><span>생활 습관, 지금 안경의 도수</span></div></li><li><b>5분</b><div><strong>자동 굴절 검사</strong><span>대략의 도수, 각막 곡률</span></div></li><li><b>12분</b><div><strong>자각식 굴절 검사</strong><span>근시와 원시 도수, 난시 도수와 축</span></div></li><li><b>22분</b><div><strong>양안 균형 검사</strong><span>두 눈의 균형, 동공 거리(PD), 가까운 거리 시력</span></div></li><li><b>30분</b><div><strong>처방전</strong><span>처방전을 드리고 나서 테를 고릅니다.</span></div></li></ol>
+<p>검안비는 없습니다. 검안만 받고 가셔도 처방전을 드립니다.</p><p><a href="exam/index.html#book">검안 예약하기</a></p></div></section>
+<section id="way" class="half"><svg viewBox="0 0 480 340" role="img" aria-label="약도. 새터시장 앞 정류장에서 새터시장길로 들어와 왼쪽 두 번째 집입니다"><path fill="#dff0f9" d="M0 0h480v340H0z"/><path fill="#fff" d="M0 44h480v46H0zM92 44h50v296H92zM92 212h388v44H92z"/><path fill="#bfe0f2" d="M156 104h78v94h-78zM386 104h94v94h-94zM156 270h324v70H156zM0 104h78v236H0z"/><path fill="#3a1d12" d="M246 104h128v94H246z"/><path fill="none" stroke="#3a1d12" stroke-width="5" stroke-dasharray="1 11" stroke-linecap="round" d="M117 72v162h193v-28"/><circle cx="117" cy="67" r="9" fill="#3a1d12"/><g><text x="136" y="74">새터시장 앞 정류장</text><text x="334" y="241">새터시장길</text><text x="310" y="158" fill="#fff" text-anchor="middle">잘보이는집</text><text x="39" y="226" text-anchor="middle">시장</text><text x="318" y="312" text-anchor="middle">공영 주차장</text></g></svg>
+<div><h2>오시는 길</h2><p class="addr">서울 은평구 새터시장길 12, 1층</p><p>새터시장 앞 정류장에서 걸어서 2분, 왼쪽 두 번째 집입니다. 공영 주차장에 세우시면 1시간 주차권을 드립니다.</p>
+<dl id="hours"><div data-h="0"><dt>월~금</dt><dd>10:30~20:00</dd></div><div data-h="1"><dt>토요일</dt><dd>10:30~18:00</dd></div><div data-h="2"><dt>일요일 · 공휴일</dt><dd>쉽니다</dd></div><div><dt>전화</dt><dd>02-000-0130</dd></div></dl><p><a href="repair/index.html">수리 가격 보기</a></p></div></section>
+</div>
+<footer class="more"><small>디자인 연습으로 만든 가상의 가게입니다. 가격, 주소, 전화번호는 지어낸 것입니다.<br><a href="kids/index.html">아이 안경</a> <a href="faq/index.html">자주 묻는 질문</a> <a href="about/index.html">가게 소개</a> <a href="terms/index.html">약관</a> <a href="about/LICENSE-template.txt">템플릿 사용 조건</a></small>
 </footer>
-<section class="ask" id="ask" role="dialog" aria-label="물어보기" hidden>
-<header><b>물어보기</b><button type="button" id="ask-x">닫기</button></header>
-<div class="ask-log" id="ask-log" aria-live="polite"><p class="ask-a">이 사이트의 표에 있는 것만 답합니다. 값을 물으실 때는 도수를 적어 주십시오.</p></div>
-<div class="ask-chips"><button type="button">검안비는 정말 없습니까</button><button type="button">마이너스 4에 난시 0.75면 얼마입니까</button><button type="button">토요일은 몇 시까지입니까</button></div>
-<form id="ask-f"><label class="vh" for="ask-q">물을 것</label><input id="ask-q" type="text" autocomplete="off" placeholder="−4.00에 난시 0.75면 얼마입니까"><button type="submit">묻기</button></form>
-</section>
 <script src="assets/data.js"></script>
 <script src="assets/calc.js"></script>
-<script src="assets/site.js"></script>
-<script src="assets/home.js"></script>
+<script src="assets/ask.js"></script>
 <script src="assets/tour.js"></script>
 </body>
 </html>
