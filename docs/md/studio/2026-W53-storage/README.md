@@ -22,7 +22,7 @@
 ## 쓴 템플릿
 
 - **Interactive 3D Mall Map**, Codrops. https://github.com/codrops/Interactive3DMallMap (커밋 `0e41a531`)
-- 라이선스 MIT. 전문은 `about/LICENSE-template.txt`, 화면에서는 소개 쪽에 이름과 고리를 적었습니다.
+- 사용 조건: 원본 README 는 「개인 · 상업 작업에 넣거나 고쳐 쓰는 것은 무료, 받은 그대로 다시 배포하거나 팔지 말 것」이라고 적습니다. Codrops 사용 조건 쪽은 따로 적힌 것이 없으면 MIT 라고 적습니다. 여기서는 고쳐서 썼고, 두 조건을 모두 `about/LICENSE-template.txt` 에 옮겼습니다. 소개 쪽에 이름과 고리가 있습니다.
 - 그대로 둔 것: 화면 나눔(왼쪽 겹친 층, 오른쪽 찾기 칸과 목록), 기울기와 층 간격의 비율, 층을 고르면 나머지가 흩어지는 차례, 핀, 아래에서 올라오는 설명 칸, 층 옮기기 단추.
 - 데모의 그림 · 아이콘 · 글꼴 파일은 하나도 쓰지 않았습니다. 스크립트는 라이브러리(classie · List.js) 없이 다시 썼습니다.
 
@@ -127,7 +127,7 @@
 ```json
 {
   "one": "한 건물의 짐 보관 방을 층이 겹친 도면으로 보여 주는 사이트. 빨간 칸이 빈방이고, 오른쪽 목록은 국내 방 찾기 사이트처럼 월 값, 크기 · 층, 들어가는 짐 차례로 적는다.",
-  "how": "Codrops 의 Interactive 3D Mall Map(MIT)을 바탕으로 짜임과 움직임을 그대로 두고 도면 · 글 · 사진 · 색 · 글꼴을 바꿨다. 프레임워크 없이 build.mjs 가 쪽을 만들고, 셈(assets/calc.js) 하나를 빌드와 브라우저가 같이 쓴다. 층은 CSS 3D 로 겹쳤다. 벽돌색 하나, Do Hyeon 과 Gowun Dodum.",
+  "how": "Codrops 의 Interactive 3D Mall Map 을 바탕으로 짜임과 움직임을 그대로 두고 도면 · 글 · 사진 · 색 · 글꼴을 바꿨다. 프레임워크 없이 build.mjs 가 쪽을 만들고, 셈(assets/calc.js) 하나를 빌드와 브라우저가 같이 쓴다. 층은 CSS 3D 로 겹쳤다. 벽돌색 하나, Do Hyeon 과 Gowun Dodum.",
   "use": "건물 하나에 칸이 여럿인 업종(보관 · 공유 사무실 · 주차 · 전시 부스)에서 빈 칸의 자리와 값을 한 화면에 보일 때.",
   "limit": "가게와 값, 도면 배치, 둘레 건물은 지어낸 것이다. 물어보기와 한 줄 읽기는 낱말을 맞추는 규칙이다. 머리 없는 크로뮴으로만 확인했다.",
   "template": "https://github.com/codrops/Interactive3DMallMap",

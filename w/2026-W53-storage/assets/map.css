@@ -1,4 +1,4 @@
-/* 빈방 — 첫 화면. 짜임 · 비율 · 움직임은 Codrops 「Interactive 3D Mall Map」(MIT, about/LICENSE-template.txt)의 style.css 를 따른다.
+/* 빈방 — 첫 화면. 짜임 · 비율 · 움직임은 Codrops 「Interactive 3D Mall Map」(조건은 about/LICENSE-template.txt)의 style.css 를 따른다.
    바꾼 것: 층 네 개 → 다섯 개(사이 10 → 8), 목록 폭 300 → 360, 색 · 글꼴 · 핀 모양. --u 는 도면의 자(1u = 10cm) */
 @font-face { font-family: 'Do Hyeon'; src: url('fonts/do-hyeon.woff2') format('woff2'); font-display: swap; }
 @font-face { font-family: 'Gowun Dodum'; src: url('fonts/gowun-dodum.woff2') format('woff2'); font-display: swap; }
