@@ -3,121 +3,31 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>가격 | 한권공장</title>
-<meta name="description" content="판형 · 쪽수 · 제본 · 부수로 값을 세는 식과 표, 그리고 견적서.">
+<title>값 | 한권공장</title>
+<meta name="description" content="쪽수, 판형, 제본, 부수로 값을 계산하는 식과 표.">
 <link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
-<link rel="preload" href="../assets/fonts/Pretendard-900.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/site.css">
-<script>document.documentElement.classList.add('js')</script>
+<link rel="preload" href="../assets/fonts/MaruBuri-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/shelf.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
-<body data-page="price" data-rel="../">
-<a class="skip" href="#main">본문으로 건너뛰기</a>
-<header class="hd" id="hd" data-ground="blue">
-  <a class="logo" href="../index.html" aria-label="한권공장 첫 화면"><i aria-hidden="true"></i>한권공장</a>
-  <nav class="nav" aria-label="주 메뉴"><a href="../books/index.html">만들 수 있는 책</a><a href="../paper/index.html">종이와 제본</a><a href="../price/index.html" aria-current="page">가격</a><a href="../files/index.html">파일 준비</a><a href="../works/index.html">찍어 드린 책</a></nav>
-  <div class="hd-r">
-    <button class="hd-ask" type="button" id="ask-open" aria-haspopup="dialog" aria-controls="ask" aria-expanded="false">물어보기</button>
-    <a class="hd-cta" href="../price/index.html">한 권 주문하기</a>
-    <button class="hd-menu" type="button" id="menu-open" aria-controls="mnav" aria-expanded="false">메뉴</button>
-  </div>
-</header>
-<div class="mnav" id="mnav" hidden>
-  <nav aria-label="전체 메뉴"><a href="../books/index.html">만들 수 있는 책</a><a href="../paper/index.html">종이와 제본</a><a href="../price/index.html" aria-current="page">가격</a><a href="../files/index.html">파일 준비</a><a href="../works/index.html">찍어 드린 책</a><a href="../order/index.html">주문과 배송</a><a href="../faq/index.html">자주 묻는 말</a><a href="../about/index.html">가게 소개</a><a href="../terms/index.html">약관</a></nav>
-  <button class="mnav-ask" type="button" data-ask aria-haspopup="dialog" aria-controls="ask" aria-expanded="false">물어보기</button>
-  <a class="mnav-cta" href="../price/index.html">한 권 주문하기</a>
-</div>
-<main id="main">
-
-<section class="ph ph-price" data-ground="blue">
-  <p class="lab">가격</p>
-  <h1><span class="sp " data-rv><span class="ln"><span class="w"><span style="--i:0">값부터</span></span> <span class="w"><span style="--i:1">말씀드립니다.</span></span></span></span></h1>
-  <p class="ph-num" aria-live="polite"><span>권당</span><b id="q-per" data-roll>9,800</b><i>원</i></p>
-  <p class="ph-lead" id="q-head">A5 · 120쪽 · 무선 제본 · 1부 · 내일 출고</p>
-</section>
-<section class="qz" id="quote" data-ground="paper" aria-label="견적 내기">
-  <div class="qz-in">
-    <form class="q-say" id="q-say">
-      <label class="qz-t" for="q-text">한 줄로 적으셔도 됩니다</label>
-      <div class="q-say-r"><input id="q-text" autocomplete="off" placeholder="A5 120쪽 무선 제본 3부 내일까지"><button type="submit">읽기</button></div>
-      <p class="q-read" id="q-read" aria-live="polite"></p>
-    </form>
-    <form class="q-form" id="q-form" aria-label="규격 고르기">
-      <h2 class="qz-t">하나씩 고르셔도 됩니다</h2>
-      <div class="qf" role="group" aria-labelledby="q-size-l"><span class="qf-l" id="q-size-l">판형</span><div class="seg"><label><input type="radio" name="size" value="b6"><span>B6</span></label><label><input type="radio" name="size" value="a5" checked><span>A5</span></label><label><input type="radio" name="size" value="b5"><span>B5</span></label><label><input type="radio" name="size" value="a4"><span>A4</span></label></div></div>
-      <div class="qf"><label class="qf-l" for="q-pages">쪽수</label><div class="qn"><button type="button" data-n="q-pages" data-d="-1" aria-label="쪽수 줄이기">−</button><input id="q-pages" type="number" inputmode="numeric" min="2" max="600" step="2" value="120"><span>쪽</span><button type="button" data-n="q-pages" data-d="1" aria-label="쪽수 늘리기">+</button></div></div>
-      <div class="qf" role="group" aria-labelledby="q-bind-l"><span class="qf-l" id="q-bind-l">제본</span><div class="seg"><label><input type="radio" name="bind" value="musun" checked><span>무선</span></label><label><input type="radio" name="bind" value="jung"><span>중철</span></label><label><input type="radio" name="bind" value="yang"><span>양장</span></label><label><input type="radio" name="bind" value="ring"><span>스프링</span></label></div></div>
-      <div class="qf"><label class="qf-l" for="q-qty">부수</label><div class="qn"><button type="button" data-n="q-qty" data-d="-1" aria-label="부수 줄이기">−</button><input id="q-qty" type="number" inputmode="numeric" min="1" max="999" step="1" value="1"><span>부</span><button type="button" data-n="q-qty" data-d="1" aria-label="부수 늘리기">+</button></div></div>
-      <div class="qf" role="group" aria-labelledby="q-ink-l"><span class="qf-l" id="q-ink-l">인쇄</span><div class="seg"><label><input type="radio" name="ink" value="bw" checked><span>흑백</span></label><label><input type="radio" name="ink" value="color"><span>컬러</span></label></div></div>
-      <div class="qf" role="group" aria-labelledby="q-paper-l"><span class="qf-l" id="q-paper-l">내지</span><div class="seg pick"><label><input type="radio" name="paper" value="mi80" checked><span>미색모조 80g</span></label><label><input type="radio" name="paper" value="baek100"><span>백색모조 100g</span></label><label><input type="radio" name="paper" value="snow120"><span>스노우 120g</span></label></div></div>
-      <div class="qf" role="group" aria-labelledby="q-cover-l"><span class="qf-l" id="q-cover-l">표지</span><div class="seg pick"><label><input type="radio" name="cover" value="snow250" checked><span>스노우 250g</span></label><label><input type="radio" name="cover" value="rende240"><span>랑데뷰 240g</span></label><label><input type="radio" name="cover" value="kraft300"><span>크라프트 300g</span></label></div></div>
-      <div class="qf" role="group" aria-labelledby="q-ship-l"><span class="qf-l" id="q-ship-l">받는 방법</span><div class="seg pick"><label><input type="radio" name="ship" value="parcel" checked><span>택배</span></label><label><input type="radio" name="ship" value="pickup"><span>충무로 방문 수령</span></label></div></div>
-      <div class="qf" role="group" aria-labelledby="q-due-l"><span class="qf-l" id="q-due-l">받고 싶은 날</span><div class="seg"><label><input type="radio" name="due" value="" checked><span>상관없음</span></label><label><input type="radio" name="due" value="1"><span>내일</span></label><label><input type="radio" name="due" value="2"><span>모레</span></label><label><input type="radio" name="due" value="4"><span>나흘 안</span></label></div></div>
-      <label class="q-chk"><input type="checkbox" name="proof"><span>교정쇄 한 부 먼저 받기 <small>+4,000원 · 2일 더</small></span></label>
-    </form>
-    <section class="q-paste" id="q-paste" aria-labelledby="q-paste-t">
-      <h2 class="qz-t" id="q-paste-t">여러 권이면 목록째 붙여넣으십시오</h2>
-      <p>한 줄에 한 권씩 적은 메모를 그대로 붙이면 줄마다 읽습니다. 쪽수를 찾지 못한 줄은 짐작하지 않고 표시만 합니다.</p>
-      <label class="vh" for="q-list">붙여넣을 주문 목록</label>
-      <textarea id="q-list" rows="5" placeholder="시집, B6 88쪽 무선 12부&#10;악보 A4 64p 스프링 30권"></textarea>
-      <div class="q-paste-b"><button type="button" id="q-paste-go">목록 읽기</button><button type="button" id="q-paste-ex" class="q-ghost">보기 목록 넣기</button></div>
-      <ol class="q-rows" id="q-rows" aria-live="polite"></ol>
-    </section>
-  </div>
-  <aside class="qz-out" aria-label="견적서">
-    <div class="q-state" id="q-state" data-state="draft"><p><b id="q-badge">임시 견적</b><span id="q-no">아직 확정하지 않았습니다. 고칠 수 있습니다.</span></p></div>
-    <ol class="q-steps" id="q-steps" aria-label="지금 하는 일"></ol>
-    <ul class="q-warn" id="q-warn" aria-live="polite"></ul>
-    <div class="tw"><table class="t q-lines" id="q-lines"><caption>견적 내역. 줄마다 근거가 되는 표로 갑니다</caption><thead><tr><th scope="col">항목</th><th scope="col">셈</th><th scope="col">금액</th><th scope="col">근거</th></tr></thead><tbody></tbody></table></div>
-    <dl class="q-sum"><div><dt>합계</dt><dd id="q-total">9,800원</dd></div><div><dt id="q-shipname">택배</dt><dd id="q-shipfee"></dd></div><div><dt>내실 돈</dt><dd id="q-grand"></dd></div><div><dt>출고</dt><dd id="q-lead"></dd></div><div><dt>책등</dt><dd id="q-spine"></dd></div></dl>
-    <div class="q-act"><button class="go" type="button" id="q-confirm">이 견적 확정하기</button><a class="q-ghost" id="q-slip" href="../order/index.html#slip" hidden>작업 전표 보기</a><button class="q-ghost" type="button" id="q-edit" hidden>다시 고치기</button></div>
-    <p class="q-fine">이 사이트에서는 아무것도 보내지지 않고 결제도 없습니다. 견적은 아래 표와 규칙으로만 셉니다(규칙 기반 안내).</p>
-    <section class="q-log" aria-labelledby="q-log-t"><h2 id="q-log-t">바꾼 기록</h2><ol id="q-log" aria-live="polite"></ol><p class="q-log-0" id="q-log-0">아직 바꾼 것이 없습니다. 바꾸면 줄마다 되돌릴 수 있습니다.</p></section>
-  </aside>
-</section>
-<section class="sec" data-ground="paper" aria-labelledby="tf-t">
-  <div class="sec-h"><h2 id="tf-t">값은 이렇게 셉니다</h2><p>숨긴 줄이 없습니다. 위 견적의 줄마다 아래 표 가운데 하나에서 옵니다.</p></div>
-  <div class="formula" id="t-formula">
-    <p><b>권당 제작비</b> = (쪽수 × 쪽당 값 × 판형 + 표지 × 판형 + 제본) × (1 − 부수 할인)</p>
-    <p><b>합계</b> = 권당 제작비 × 부수 + 준비비 3,000원</p>
-    <p class="formula-eg">권당 제작비는 10원 단위로 반올림합니다. 견적서의 「권당」은 준비비까지 넣은 합계를 부수로 나눈 값입니다.</p>
-    <p class="formula-eg">A5 120쪽 흑백 무선 제본 1부: 120 × 25 × 1 + 1,500 × 1 + 2,300 = 6,800원, 준비비 3,000원을 더해 <b>9,800원</b></p>
-  </div>
-  <div class="tgrid">
-    <div class="tw" tabindex="0" role="group" aria-label="내지 쪽당 값(원)"><table class="t " id="t-inner"><caption>내지 쪽당 값(원)</caption><thead><tr><th scope="col">내지</th><th scope="col">흑백</th><th scope="col">컬러</th></tr></thead><tbody><tr><th scope="row">미색모조 80g</th><td>25원</td><td>70원</td></tr><tr><th scope="row">백색모조 100g</th><td>28원</td><td>73원</td></tr><tr><th scope="row">스노우 120g</th><td>33원</td><td>78원</td></tr></tbody></table></div>
-    <div class="tw" tabindex="0" role="group" aria-label="표지와 제본 값"><table class="t " id="t-bind"><caption>표지와 제본 값</caption><thead><tr><th scope="col">제본</th><th scope="col">표지 한 벌</th><th scope="col">묶는 값</th></tr></thead><tbody><tr><th scope="row">무선 제본</th><td>1,500원</td><td>2,300원</td></tr><tr><th scope="row">중철</th><td>600원</td><td>500원</td></tr><tr><th scope="row">양장</th><td>6,500원</td><td>5,500원</td></tr><tr><th scope="row">스프링 제본</th><td>1,800원</td><td>2,600원</td></tr></tbody></table></div>
-    <div class="tw" tabindex="0" role="group" aria-label="부수 할인(A5 120쪽 무선 제본 기준 값)"><table class="t " id="t-tier"><caption>부수 할인(A5 120쪽 무선 제본 기준 값)</caption><thead><tr><th scope="col">부수</th><th scope="col">할인</th><th scope="col">권당</th><th scope="col">합계</th></tr></thead><tbody><tr><th scope="row">1~9부</th><td>없음</td><td>9,800원</td><td>9,800원</td></tr><tr><th scope="row">10~29부</th><td>10%</td><td>6,420원</td><td>64,200원</td></tr><tr><th scope="row">30~99부</th><td>18%</td><td>5,680원</td><td>170,400원</td></tr><tr><th scope="row">100~199부</th><td>30%</td><td>4,790원</td><td>479,000원</td></tr><tr><th scope="row">200~300부</th><td>36%</td><td>4,370원</td><td>873,000원</td></tr></tbody></table></div>
-    <div class="tw" tabindex="0" role="group" aria-label="덧붙는 값"><table class="t " id="t-extra"><caption>덧붙는 값</caption><thead><tr><th scope="col">항목</th><th scope="col">값</th><th scope="col">언제</th></tr></thead><tbody><tr><th scope="row">준비비</th><td>3,000원</td><td>주문 한 건에 한 번</td></tr><tr><th scope="row">교정쇄</th><td>4,000원</td><td>고르신 분만 · 2일 더</td></tr><tr><th scope="row">표지 랑데뷰 240g</th><td>+400원</td><td>표지 한 벌마다</td></tr><tr><th scope="row">표지 크라프트 300g</th><td>+300원</td><td>표지 한 벌마다</td></tr></tbody></table></div>
-    <div class="tw" tabindex="0" role="group" aria-label="배송비"><table class="t " id="t-ship"><caption>배송비</caption><thead><tr><th scope="col">받는 방법</th><th scope="col">값</th><th scope="col">비고</th></tr></thead><tbody><tr><th scope="row">택배</th><td>3,500원</td><td>5만 원 이상은 무료</td></tr><tr><th scope="row">충무로 방문 수령</th><td>없음</td><td>평일 9:00~18:00</td></tr></tbody></table></div>
-    <div class="tw" tabindex="0" role="group" aria-label="판형에 곱하는 수"><table class="t " id="t-k"><caption>판형에 곱하는 수</caption><thead><tr><th scope="col">판형</th><th scope="col">곱</th></tr></thead><tbody><tr><th scope="row">B6</th><td>× 0.9</td></tr><tr><th scope="row">A5</th><td>× 1</td></tr><tr><th scope="row">B5</th><td>× 1.4</td></tr><tr><th scope="row">A4</th><td>× 1.8</td></tr></tbody></table></div>
-  </div>
-  <p class="sec-note">300부가 넘으면 받지 않습니다. 그 부수부터는 판을 만들어 찍는 오프셋 인쇄소가 권당 값이 더 낮습니다.</p>
-</section>
+<body data-rel="../" data-page="price">
+<main class="bb-custom-wrapper still" id="book-price">
+      <div class="bb-bookblock">
+        <div class="bb-item"><div class="bb-custom-side page-text page-front"><div><h1>값</h1><p><span data-my="price"></span> <a href="../index.html#m-quote">견적 보기</a></p><ol class="toc"><li><a href="#t-formula">계산하는 식</a></li><li><a href="#t-inner">내지와 판형</a></li><li><a href="#t-bind">표지와 제본</a></li><li><a href="#t-extra">덧붙는 값과 배송비</a></li><li><a href="#t-tier">부수 할인</a></li></ol><p class="else"><a href="../paper/index.html">종이와 제본</a> <a href="../files/index.html">원고 만드는 법</a> <a href="../order/index.html">주문과 배송</a> <a href="../about/index.html">소개</a></p></div></div><div class="bb-custom-side page-mine" data-mine aria-hidden="true"><p class="t"></p><p class="b"></p></div></div>
+        <div class="bb-item"><div class="bb-custom-side page-text"><div><h2 id="t-formula">계산하는 식</h2><p>권당 제작비 = (쪽수 × 쪽당 값 × 판형 + 표지 × 판형 + 제본) × (1 − 부수 할인)</p><p>합계 = 권당 제작비 × 부수 + 준비비 3,000원</p><p>권당 제작비는 10원 단위로 맞춥니다.</p><h3>한 권을 세어 보면</h3><p>A5 120쪽 흑백 무선 제본이면 120 × 25 + 1,500 + 2,300 = 6,800원입니다. 준비비 3,000원을 더해 9,800원입니다.</p></div></div><div class="bb-custom-side page-text"><div><h2>내지와 판형</h2><table id="t-inner"><caption>내지 한 쪽 값</caption><thead><tr><th scope="col">내지</th><th scope="col">흑백</th><th scope="col">컬러</th></tr></thead><tbody><tr><th scope="row">미색모조 80g</th><td>25원</td><td>70원</td></tr><tr><th scope="row">백색모조 100g</th><td>28원</td><td>73원</td></tr><tr><th scope="row">스노우 120g</th><td>33원</td><td>78원</td></tr></tbody></table><table id="t-k"><caption>판형에 곱하는 수</caption><thead><tr><th scope="col">판형</th><th scope="col">곱</th></tr></thead><tbody><tr><th scope="row">B6</th><td>0.9</td></tr><tr><th scope="row">A5</th><td>1</td></tr><tr><th scope="row">B5</th><td>1.4</td></tr><tr><th scope="row">A4</th><td>1.8</td></tr></tbody></table></div></div></div>
+        <div class="bb-item"><div class="bb-custom-side page-text"><div><h2>표지와 제본</h2><table id="t-bind"><caption>제본별 값</caption><thead><tr><th scope="col">제본</th><th scope="col">표지 한 벌</th><th scope="col">묶는 값</th></tr></thead><tbody><tr><th scope="row">무선 제본</th><td>1,500원</td><td>2,300원</td></tr><tr><th scope="row">중철</th><td>600원</td><td>500원</td></tr><tr><th scope="row">양장</th><td>6,500원</td><td>5,500원</td></tr><tr><th scope="row">스프링 제본</th><td>1,800원</td><td>2,600원</td></tr></tbody></table><table id="t-cover"><caption>표지 종이에 더하는 값</caption><thead><tr><th scope="col">종이</th><th scope="col">표지 한 벌마다</th></tr></thead><tbody><tr><th scope="row">스노우 250g</th><td>없음</td></tr><tr><th scope="row">랑데뷰 240g</th><td>400원</td></tr><tr><th scope="row">크라프트 300g</th><td>300원</td></tr></tbody></table></div></div><div class="bb-custom-side page-text"><div><h2>덧붙는 값</h2><table id="t-extra"><caption>주문 한 건에 한 번입니다</caption><thead><tr><th scope="col">항목</th><th scope="col">값</th><th scope="col">내용</th></tr></thead><tbody><tr><th scope="row">준비비</th><td>3,000원</td><td>파일 검수와 기계 준비</td></tr><tr><th scope="row">교정쇄</th><td>4,000원</td><td>고르신 분만. 2일 더 걸립니다</td></tr></tbody></table><table id="t-ship"><caption>배송비</caption><thead><tr><th scope="col">받는 방법</th><th scope="col">값</th><th scope="col">내용</th></tr></thead><tbody><tr><th scope="row">택배</th><td>3,500원</td><td>5만 원 이상은 무료</td></tr><tr><th scope="row">충무로 방문 수령</th><td>없음</td><td>평일 9:00~18:00</td></tr></tbody></table></div></div></div>
+        <div class="bb-item"><div class="bb-custom-side page-text"><div><h2>부수 할인</h2><table id="t-tier"><caption data-my="tier">부수 할인</caption><thead><tr><th scope="col">부수</th><th scope="col">할인</th><th scope="col">권당</th><th scope="col">합계</th></tr></thead><tbody><tr data-tier="1"><th scope="row">1~9부</th><td>없음</td><td>9,800원</td><td>9,800원</td></tr><tr data-tier="10"><th scope="row">10~29부</th><td>10%</td><td>6,420원</td><td>64,200원</td></tr><tr data-tier="30"><th scope="row">30~99부</th><td>18%</td><td>5,680원</td><td>170,400원</td></tr><tr data-tier="100"><th scope="row">100~199부</th><td>30%</td><td>4,790원</td><td>479,000원</td></tr><tr data-tier="200"><th scope="row">200~300부</th><td>36%</td><td>4,370원</td><td>873,000원</td></tr></tbody></table><p>권당과 합계는 줄마다 가장 적은 부수로 계산했습니다. 권당은 준비비까지 넣은 값입니다.</p></div></div><div class="bb-custom-side page-text"><div><h2>300부까지 받습니다</h2><p>그보다 많으면 판을 만들어 찍는 오프셋 인쇄소가 권당 값이 더 낮습니다.</p><p>견적은 이 표로만 계산합니다. AI를 쓰지 않습니다.</p></div></div></div>
+      </div>
+      <nav aria-label="책장 넘기기">
+        <button type="button" class="bb-nav-prev">앞 장</button>
+        <button type="button" class="bb-nav-next">다음 장</button>
+        <a class="bb-nav-close" href="../index.html">책장으로</a>
+      </nav>
+      <p class="vh" role="status"></p>
 </main>
-<footer class="ft" data-ground="ink">
-  <div class="ft-top">
-    <div class="ft-cols">
-      <div><h2>찍기 전에</h2><a href="../books/index.html">만들 수 있는 책</a><a href="../paper/index.html">종이와 제본</a><a href="../price/index.html" aria-current="page">가격</a><a href="../files/index.html">파일 준비</a><a href="../works/index.html">찍어 드린 책</a></div>
-      <div><h2>찍고 나서</h2><a href="../order/index.html">주문과 배송</a><a href="../faq/index.html">자주 묻는 말</a><a href="../about/index.html">가게 소개</a><a href="../terms/index.html">약관</a></div>
-      <div><h2>공장</h2><p>서울 중구 충무로 인쇄골목 (가상의 주소)</p><p>평일 9:00~18:00 · 당일 접수 마감 14:00</p><p>02-0000-0100 · han@hangwon.example</p></div>
-    </div>
-  </div>
-  <p class="ft-big" aria-hidden="true"><span>한</span><span>권</span><span>공</span><span>장</span></p>
-  <div class="ft-note">
-    <p><b>가상의 가게입니다.</b> 한권공장은 디자인 연습으로 만든 가게이고, 주소 · 전화번호 · 찍어 드린 책은 모두 지어낸 보기입니다. 이 사이트에서는 아무것도 보내지지 않고 결제도 없습니다.</p>
-    <p>견적과 도우미는 이 사이트의 표와 규칙으로만 셉니다(규칙 기반 안내). 사진: Unsplash · 글꼴: Pretendard(OFL)</p>
-  </div>
-</footer>
-<div class="ask" id="ask" role="dialog" aria-modal="false" aria-labelledby="ask-t" hidden>
-  <div class="ask-h"><h2 id="ask-t">물어보기</h2><button type="button" id="ask-close" aria-label="물어보기 닫기">닫기</button></div>
-  <p class="ask-note">이 사이트의 표와 규칙으로만 답합니다(규칙 기반 안내). 표에 없는 것은 모른다고 말씀드립니다.</p>
-  <div class="ask-log" id="ask-log" aria-live="polite"></div>
-  <div class="ask-chips" id="ask-chips"></div>
-  <form class="ask-f" id="ask-f"><label class="vh" for="ask-q">물어볼 말</label><input id="ask-q" autocomplete="off" placeholder="A5 120쪽 무선 제본 3부 내일까지"><button type="submit">묻기</button></form>
-</div>
 <script src="../assets/data.js"></script>
 <script src="../assets/price.js"></script>
-<script src="../assets/site.js"></script>
-<script src="../assets/quote.js"></script>
-<script src="../assets/tour.js"></script>
+<script src="../assets/mine.js"></script>
+<script src="../assets/shelf.js"></script>
 </body>
 </html>

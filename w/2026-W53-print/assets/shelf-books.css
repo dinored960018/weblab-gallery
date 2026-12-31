@@ -1,0 +1,9 @@
+/* src/shelf-books.mjs 에서 만든 파일이다. 손으로 고치지 않는다. */
+.book[data-book="recipe"]{--c:url(img/cover-recipe.webp);--s:url(img/spine-recipe.webp);--e:#1f4f86}#book-recipe{--e:#1f4f86;--tone:#1f4f86;--bf:"Shelf recipe"}
+.book[data-book="kids"]{--c:url(img/cover-kids.webp);--s:url(img/spine-kids.webp);--e:#ffcf33}#book-kids{--e:#ffcf33;--tone:#c22f20;--bf:"Shelf kids"}
+.book[data-book="walk"]{--c:url(img/cover-walk.webp);--s:url(img/spine-walk.webp);--e:#0f6e4d}#book-walk{--e:#0f6e4d;--tone:#0f6e4d;--bf:"Shelf walk"}
+.book[data-book="poem"]{--c:url(img/cover-poem.webp);--s:url(img/spine-poem.webp);--e:#f2b8ae}#book-poem{--e:#f2b8ae;--tone:#5b2b2a;--page:#fbf6ea;--bf:"Shelf poem"}
+.book[data-book="roof"]{--c:url(img/cover-roof.webp);--s:url(img/spine-roof.webp);--e:#3d8df0}#book-roof{--e:#3d8df0;--tone:#c43d1b;--bf:"Shelf roof"}
+.book[data-book="thesis"]{--c:url(img/cover-thesis.webp);--s:url(img/spine-thesis.webp);--e:#17233f}#book-thesis{--e:#17233f;--tone:#17233f;--bf:"Shelf thesis"}
+.book[data-book="decade"]{--c:url(img/cover-decade.webp);--s:url(img/spine-decade.webp);--e:#c9c6c1}#book-decade{--e:#c9c6c1;--tone:#4a4e52;--bf:"Shelf decade"}
+.book[data-book="draft"]{--c:url(img/cover-draft.webp);--s:url(img/spine-draft.webp);--e:#d8361f}#book-draft{--e:#d8361f;--tone:#1d1a19;--page:#fbf6ea;--bf:"Shelf draft"}

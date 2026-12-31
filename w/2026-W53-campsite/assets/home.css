@@ -1,0 +1,80 @@
+/* Pitch Black — the home page. One scene follows the scroll (the same field); the rest is a page you can read and use. */
+.is-home main h2{font-weight:700;font-size:44px;line-height:1.12;letter-spacing:-.015em;text-wrap:balance}
+
+/* the first screen: sky, and one quiet block above the trees */
+.open{position:relative;height:100vh;min-height:600px;overflow:clip}
+.open .bg,.open .bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.open .bg img{object-position:50% 100%}
+.open .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(7,9,13,.42),rgba(7,9,13,0) 24%,rgba(7,9,13,0) 48%,rgba(7,9,13,.4) 66%,rgba(7,9,13,.3) 82%,rgba(7,9,13,.35))}
+.open-t{position:absolute;z-index:2;left:24px;right:24px;bottom:23.5vh;text-align:center}
+.open h1{font-weight:600;font-size:64px;line-height:1.08;letter-spacing:-.01em}
+.open-s{margin-top:8px;font-size:22px;line-height:1.4}
+.note{margin-top:14px;font-size:17px;line-height:1.5}.note small{font-size:inherit}.note b{font-weight:inherit}.note>*{white-space:nowrap}.note>*+*{margin-left:26px}
+
+/* the booking: a sentence, the field it's about, and the pitch in your hand */
+.pick{display:grid;grid-template-columns:minmax(0,1fr) 380px;grid-template-rows:auto minmax(0,1fr);gap:20px 56px;min-height:100vh;padding:44px 56px 28px;align-items:center}
+.pick .bar{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 40px;text-align:left}
+.pick .bar .ask-l{font-size:min(calc(38*var(--u)),44px);line-height:1.36}.pick .bar .res{margin:0;font-size:19px}
+.pick-m .map svg{width:auto;max-width:100%;height:calc(100vh - 226px);min-height:440px;margin:0 auto}.pick-m .key{justify-content:center;margin-top:8px}
+.pick .facts dl{gap:12px 24px;margin-top:16px;padding-top:16px}
+
+/* the same field. The picture is laid out once and the sky sits on top of it, so looking up is only moving */
+.same{position:relative}
+.same .pin{position:relative;overflow:clip}
+.js:not(.still) .same{height:560vh}.js:not(.still) .same .pin{position:sticky;top:0;height:100vh;min-height:600px;--h:max(100vh,600px)}
+.js:not(.still) .same-pics{--w:max(100vw,calc(var(--h)*1.5));position:absolute;left:50%;width:var(--w);height:calc(var(--w)/1.5);top:calc((var(--h) - var(--w)/1.5)*.78);transform:translate3d(-50%,0,0);transform-origin:50% 66%;will-change:transform}
+.js:not(.still) .same .f,.js:not(.still) .same .f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.js:not(.still) .same .f2{opacity:var(--b,0)}.js:not(.still) .same .f3{opacity:var(--c,0)}
+.js:not(.still) .same .look{position:absolute;left:0;bottom:82%;width:100%;opacity:var(--c,0);filter:brightness(calc(.6 + var(--e,0)*.85));-webkit-mask-image:linear-gradient(#000 79%,transparent);mask-image:linear-gradient(#000 79%,transparent)}.look img{display:block;width:100%;height:auto}
+.js:not(.still) .same .f3,.js:not(.still) .same .look,.js:not(.still) .same .dr-meteor{visibility:hidden}.js:not(.still) .same.night .f3,.js:not(.still) .same.night .look,.js:not(.still) .same.up .dr-meteor{visibility:visible}.same.night .dr-bird{visibility:hidden}
+.js:not(.still) .same .pin::after{content:"";position:absolute;inset:58% 0 0;background:linear-gradient(transparent,rgba(7,9,13,.82));pointer-events:none;transition:opacity .4s}.js:not(.still) .same .pin::before{content:"";position:absolute;z-index:1;inset:auto 0 0;height:190px;background:linear-gradient(transparent,rgba(7,9,13,.86) 40%);opacity:0;transition:opacity .4s;pointer-events:none}.js:not(.still) .same.up .pin::before{opacity:1}
+.js:not(.still) .same-pics::after{content:"";position:absolute;inset:-40% 0 0;background:linear-gradient(rgba(7,9,13,0),rgba(7,9,13,.36) 29%,rgba(7,9,13,.36) 47%,rgba(7,9,13,0) 63%);opacity:0;transition:opacity .3s}.js:not(.still) .same.dark .same-pics::after{opacity:1}
+.clock{position:absolute;z-index:2;left:46px;top:4vh;font-weight:700;font-stretch:75%;font-size:min(calc(330*var(--u)),48vh);line-height:.9;letter-spacing:-.015em;color:var(--night);transition:color .3s}.clock i{display:inline-block;font-style:normal;width:.45em;text-align:center}.same.dark .clock{color:var(--paper)}
+.says{position:absolute;z-index:2;left:56px;right:56px;bottom:48px}.says li{text-wrap:balance;font-weight:700;font-size:44px;line-height:1.1;letter-spacing:-.015em}.says b{display:none}
+.js:not(.still) .says li{position:absolute;left:0;bottom:0;opacity:0;transform:translateY(18px);transition:opacity .35s,transform .35s var(--ease)}.js:not(.still) .says li.on{opacity:1;transform:none}
+.js:not(.still) .says{transition:transform .5s var(--ease)}.js:not(.still) .up .says{transform:translateY(-124px)}
+.eyes{position:absolute;z-index:2;left:56px;right:56px;bottom:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}.eyes li{font-size:20px;line-height:1.4;padding-top:12px;border-top:3px solid rgba(244,243,240,.4);color:var(--dim);transition:color .4s,border-color .4s}.eyes b{display:block;font-weight:700;font-size:26px;line-height:1.3}.eyes li.on{color:var(--paper);border-color:var(--paper)}
+.js:not(.still) .eyes{opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}.js:not(.still) .up .eyes{opacity:1;visibility:visible}
+/* without the scroll: four pictures and what's said, in order */
+.still .clock,html:not(.js) .clock{display:none}
+.still .same-pics,html:not(.js) .same-pics{display:grid;grid-template-columns:1fr 1fr 1fr}.still .same .f img,html:not(.js) .same .f img{width:100%;height:56vh;object-fit:cover;object-position:88% 78%}.still .look,html:not(.js) .look{grid-column:1/-1}.still .look img,html:not(.js) .look img{height:56vh;object-fit:cover;object-position:50% 60%}
+.still .says,html:not(.js) .says,.still .eyes,html:not(.js) .eyes{position:static;padding:32px 56px}.still .says,html:not(.js) .says{display:grid;gap:8px}.still .says b,html:not(.js) .says b{display:inline;margin-right:14px}.still .says li,html:not(.js) .says li{font-size:28px}.still .eyes li,html:not(.js) .eyes li{color:var(--paper)}
+
+/* the moons: a whole month on one page, no sliding */
+.moons{padding:88px 56px 96px}
+.moons-t{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px 48px}.is-home main .moons h2{font-size:32px;line-height:1.25}.moons-t p{font-size:19px;line-height:1.5}
+.reel{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:36px 0;margin:44px -10px 0}
+.reel button{display:grid;justify-items:center;width:100%;background:none;border:0;padding:8px 0;color:var(--paper);transition:transform .3s var(--ease)}.reel button:hover{transform:translateY(-5px)}
+.reel .moon{width:min(76%,84px);height:auto;aspect-ratio:1}.reel b{margin-top:14px;font-weight:700;font-size:16px;line-height:1.35;white-space:nowrap}.reel span{font-size:15px;line-height:1.35;color:var(--dim)}.reel button:hover b,.reel [aria-pressed=true] b{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}.reel [aria-pressed=true] .moon{outline:2px solid var(--paper);outline-offset:6px;border-radius:50%}
+
+/* the prices and the rules, side by side on paper */
+.cost{background:var(--paper);color:var(--night);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0 88px;padding:88px 56px 96px;align-items:start}
+.cost .q{display:block;font-stretch:75%;font-size:132px;line-height:.86;letter-spacing:-.02em;margin:0 0 14px -4px}
+.is-home main .cost h2{font-size:34px;line-height:1.2}.cost-r h2{max-width:14em}
+.plain{margin:28px 0 30px}.plain li{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:10px 0;border-top:1px solid var(--ink-line);font-size:19px;line-height:1.4}.plain li b{font-size:24px;line-height:1.2}.plain a,.seven a{text-decoration:none}.plain a:hover,.seven a:hover{text-decoration:underline}
+.seven{margin:28px 0 24px}.seven li{display:grid;grid-template-columns:minmax(0,13.5em) minmax(0,1fr);gap:4px 28px;padding:15px 0;border-top:1px solid var(--ink-line);font-size:18px;line-height:1.45}.seven a{font-weight:700;font-size:21px;line-height:1.25}.cost-r>p{font-size:18px;line-height:1.5;max-width:38em}.cost-r>p a{font-weight:700}
+
+@media(max-width:1240px){.pick{grid-template-columns:minmax(0,1fr) 330px;padding:36px 32px 24px;gap:16px 32px}.clock{left:26px}.says,.eyes{left:32px;right:32px}.moons,.cost{padding-left:32px;padding-right:32px}.cost{gap:0 56px}.seven li{grid-template-columns:1fr}}
+@media(max-width:1000px){.pick{grid-template-columns:1fr;grid-template-rows:none;min-height:0}.pick-m .map svg{height:auto;max-height:62vh;width:100%}.pick .facts dl{grid-template-columns:repeat(3,1fr)}.reel{grid-template-columns:repeat(10,minmax(0,1fr));gap:28px 0}.cost{grid-template-columns:1fr;gap:64px}.eyes{gap:16px}.eyes li{font-size:17px}.eyes b{font-size:22px}
+.js:not(.still) .same-pics{--w:max(100vw,calc(var(--h)*.4651));height:calc(var(--w)/.4651);top:calc((var(--h) - var(--w)/.4651)*.52)}}
+@media(max-width:700px){
+.open-t{left:20px;right:20px;bottom:22vh}.open h1{font-size:44px}.open-s{font-size:19px}.note{font-size:16px;margin-top:12px}.note>*+*{margin-left:0}.note>*{display:inline-block;margin:0 7px!important}
+.pick{padding:28px 16px 32px;gap:10px}.pick .bar .ask-l{font-size:25px;line-height:1.44}.pick .bar .res{font-size:17px}.pick-m .map svg{max-height:max(50vh,424px);min-height:0}.pick-m .key{justify-content:flex-start;gap:2px 18px}.pick .facts{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 14px;align-items:center}.pick .facts>*{grid-column:1/-1}.pick .facts h3{font-size:34px}.pick .facts .ln1{margin-top:2px;font-size:17px}.pick .facts .sum{grid-column:1;grid-row:auto;margin-top:8px;font-size:16px}.pick .facts .sum b{display:block;font-size:30px}.pick .facts .sum~.act{grid-column:2;margin-top:8px}.pick .facts .act .line{display:none}.pick .facts dl{order:9;gap:8px 14px;margin-top:14px;padding-top:12px}
+.same .dr-bird{top:20%}.js:not(.still) .same .pin::before{height:300px;background:linear-gradient(transparent,rgba(7,9,13,.9) 34%)}
+.js:not(.still) .same-pics{top:calc(var(--h) - var(--w)/.4651)}
+.clock{left:12px;top:64px;font-size:39vw}.says{left:16px;right:16px;bottom:32px}.says li{font-size:32px}.js:not(.still) .up .says{transform:translateY(-196px)}
+.eyes{left:16px;right:16px;bottom:24px;grid-template-columns:1fr 1fr;gap:12px 16px}.eyes li{font-size:16px;padding-top:8px}.eyes b{font-size:21px}
+.still .same-pics,html:not(.js) .same-pics{grid-template-columns:1fr}.still .says,html:not(.js) .says,.still .eyes,html:not(.js) .eyes{padding:24px 16px}.still .says li,html:not(.js) .says li{font-size:21px}.still .same .f img,html:not(.js) .same .f img{object-position:50% 100%}
+.moons{padding:56px 16px 60px}.is-home main .moons h2{font-size:26px}.moons-t p{font-size:17px}.reel{grid-template-columns:repeat(5,minmax(0,1fr));gap:18px 0;margin:28px -6px 0}.reel .moon{width:52px}.reel b{margin-top:8px}
+.cost{padding:56px 16px 60px;gap:56px}.is-home main .cost h2{font-size:28px}.cost .q{font-size:104px}.seven a{font-size:20px}.seven li{padding:12px 0}
+}
+
+/* things that move by themselves */
+.dr{position:absolute;inset:0;pointer-events:none;z-index:1}.dr i{position:absolute;display:block}
+.dr-meteor i{width:calc(var(--s)*150px);height:2px;margin-left:-75px;background:linear-gradient(90deg,transparent,#fff);opacity:0;animation:meteor calc(var(--s)*13s) var(--d) linear infinite}@keyframes meteor{0%,84%{opacity:0;transform:rotate(152deg)}87%{opacity:.95}94%,100%{opacity:0;transform:rotate(152deg) translateX(34vw)}}
+.dr-bird i{width:calc(var(--s)*30px);animation:bird calc(var(--s)*16s) var(--d) linear infinite}@keyframes bird{0%{transform:translate(-16vw,5vh)}30%{transform:translate(-3vw,-3vh)}60%{transform:translate(9vw,4vh)}100%{transform:translate(26vw,-6vh)}}
+.dr-bird svg{width:100%;height:auto;animation:flap .5s var(--d) ease-in-out infinite alternate}@keyframes flap{to{transform:scaleY(.25)}}
+.still .dr{display:none}
+@media(max-width:700px){.dr-bird i{width:calc(var(--s)*20px)}}
+/* short laptops */
+@media(min-width:1001px) and (max-height:800px){.pick{padding-top:28px;padding-bottom:16px;row-gap:10px}.pick-m .map svg{height:calc(100vh - 178px)}.pick .facts h3{font-size:36px}.pick .facts dl{gap:6px 20px;margin-top:10px;padding-top:10px}.pick .facts dd b{font-size:19px}.pick .facts .act{margin-top:12px}}
