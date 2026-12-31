@@ -1,0 +1,21 @@
+GRUPO TERRAZGO
+Formulario para pedir, corregir o borrar tus datos
+
+Nombre y apellido:
+Correo desde el que nos escribiste:
+País:
+
+Marca lo que necesitas:
+[ ] Una copia de mis datos
+[ ] Corregir un dato
+[ ] Borrar mis datos
+[ ] Limitar su uso
+[ ] Retirar un permiso que di antes
+
+Explícalo con tus palabras:
+
+
+Fecha:
+
+Envíalo a datos@terrazgo.example. Contestamos en un máximo de diez días hábiles.
+Terrazgo es una empresa inventada para esta muestra: la dirección no recibe mensajes.
